@@ -15,7 +15,7 @@
  *   pinned     : true 면 항상 상단 고정
  *
  * 원본: C:\Users\jinhong\Desktop\jmp-platform\데이터관리\알림창\공지사항.xlsx
- * 생성 시각: 2026-12-02 10:37:00
+ * 생성 시각: 2026-12-03 10:08:29
  */
 let SITE_NOTICES = [
    {
@@ -100,6 +100,17 @@ let SITE_NOTICES = [
     body: "자세한 내용은 이미지를 참고해주세요.",
     startDate: "2026-11-01",
     endDate: "2026-11-30",
+    pinned: false
+   },
+   {
+    id: "9",
+    team: "관리팀",
+    level: "info",
+    title: "Family Day 알림",
+    image: "assets/notice/family_day_202612.png",
+    body: "자세한 내용은 이미지를 참고해주세요.",
+    startDate: "2026-12-01",
+    endDate: "2026-12-31",
     pinned: false
    },
    {
