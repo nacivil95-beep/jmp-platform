@@ -85731,7 +85731,7 @@ let DAILY_REPORTS = {
     "progress": {
       "plan": 9.09,
       "actual": 13.54,
-      "diff": 149.04
+      "diff": 149.05
     },
     "earth": {
       "토사": {
@@ -85751,15 +85751,15 @@ let DAILY_REPORTS = {
       "발파암깎기": {
         "design": 3794908,
         "prev": 882694,
-        "today": 0,
-        "cum": 882694,
+        "today": 8,
+        "cum": 882702,
         "start": "2025-04-05"
       },
       "흙쌓기(성토)": {
         "design": 7742307,
         "prev": 1580040.919999999,
-        "today": 0,
-        "cum": 1580040.919999999,
+        "today": 10.24,
+        "cum": 1580051.159999999,
         "start": "2025-02-01"
       }
     },
@@ -85781,6 +85781,8 @@ let DAILY_REPORTS = {
       "   - 관리자-1, 화약주임-1, 장약공-2",
       " 8. 비탈면보호(녹생토) [섬유망설치 및 앙카링] (BL.2)",
       "   - 관리자-1, 작업반장-1, 법면보호공-4",
+      " 9. 법면정리 및 정지작업",
+      "   - B/H0.6w-1",
       "◆부대공",
       " 1. 현장살수 (임목파쇄장 및 현장 전구간)",
       "   - 살수차-1"
@@ -85805,12 +85807,12 @@ let DAILY_REPORTS = {
       "   - 그레이더-1, 진동롤러-1",
       " 9. 발파암 천공 및 작업면 평탄화 (BL.5, 6)",
       "   - 천공기-3, B/H1.0-1, 신호수-1",
-      " 10. 발파 (BL.5, 6)",
-      "   - 관리자-1, 화약주임-1, 장약공-2",
-      " 11. 비탈면보호(녹생토) [섬유망설치 및 앙카링] (BL.2)",
-      "   - 관리자-1, 법면보호공-6, 신호수-1",
+      " 10. 발파 (BL.5, 6)                [248공, 2회]",
+      "   - 관리자-1, 화약주임-1, 장약공-3",
+      " 11. 비탈면보호(녹생토) [식생기반재 및 종자살포] (BL.2)",
+      "   - 카고크레인-1, 관리자-1, 법면보호공-5, 신호수-1",
       " 12. 발파암 노출 (BL.6, 12, 13, 소로(집)2-08, 중로(보)1-02)",
-      "   - B/H1.0-1, B/H0.2-1",
+      "   - B/H1.0-1",
       "◆부대공",
       " 1. 현장살수 (임목파쇄장 및 현장 전구간)",
       "   - 살수차-1",
@@ -86043,8 +86045,8 @@ let DAILY_REPORTS = {
         "type": "B/H",
         "spec": "0.6",
         "prev": 262,
-        "today": 0,
-        "cum": 262
+        "today": 1,
+        "cum": 263
       },
       {
         "type": "B/H",
@@ -86176,8 +86178,8 @@ let DAILY_REPORTS = {
       {
         "type": "B/H",
         "prev": 1590,
-        "today": 4,
-        "cum": 1594
+        "today": 5,
+        "cum": 1595
       },
       {
         "type": "D/T",
@@ -86242,12 +86244,12 @@ let DAILY_REPORTS = {
     ],
     "equipment_total": {
       "prev": 4426,
-      "today": 12,
-      "cum": 4438
+      "today": 13,
+      "cum": 4439
     },
     "item_actuals": {
       "토공": {
-        "cum": 20241112869,
+        "cum": 20241279115,
         "total": 104325080885,
         "pct": 19.4
       },
@@ -86297,20 +86299,20 @@ let DAILY_REPORTS = {
         "pct": 0.0
       },
       "부대공": {
-        "cum": 276895664,
+        "cum": 277246664,
         "total": 3806661020,
-        "pct": 7.27
+        "pct": 7.28
       },
       "폐기물처리용역": {
-        "cum": 180108876,
+        "cum": 187254340,
         "total": 1113009593,
-        "pct": 16.18
+        "pct": 16.82
       }
     }
   },
   "2026-12-04": {
     "date": "2026-12-04",
-    "weather": "맑음",
+    "weather": "흐림",
     "progress": {
       "plan": 9.16,
       "actual": 13.54,
@@ -86333,94 +86335,100 @@ let DAILY_REPORTS = {
       },
       "발파암깎기": {
         "design": 3794908,
-        "prev": 882694,
+        "prev": 882702,
         "today": 0,
-        "cum": 882694,
+        "cum": 882702,
         "start": "2025-04-05"
       },
       "흙쌓기(성토)": {
         "design": 7742307,
-        "prev": 1580040.919999999,
+        "prev": 1580051.159999999,
         "today": 0,
-        "cum": 1580040.919999999,
+        "cum": 1580051.159999999,
         "start": "2025-02-01"
       }
     },
     "work_today": [
       "◆토공",
-      " 1. 흙깍기 및 흙쌓기(토사) (BL.2)",
-      "   - D/Z5K-1, B/H480-1, D/T15-3, 신호수-1",
-      " 2. 흙깍기 및 흙쌓기(토사, 발파암) (BL.5, 6)",
-      "   - D/Z10N-1, D/Z6H-1, B/H500-2, B/H480-2, B/H400-1, D/T25-6, D/T15-3, 신호수-3",
-      " 3. 흙깍기 및 흙쌓기(토사) (BL.10, BL.매립장(가이식장))",
-      "   - D/Z11R-1, B/H500-1, D/T25-4, 신호수-1",
+      " 1. 흙깍기 및 흙쌓기(토사, 발파암) (BL.5)",
+      "   - D/Z11N-1, D/Z10N-1, D/Z6H-1, B/H500-1, B/H480-2, D/T25-6, D/T15-4, 신호수-2",
+      " 2. 흙깍기 및 흙쌓기(토사, 발파암) (BL.6)",
+      "   - D/Z11R-1, D/Z3K-1, B/H480-1, B/H400-1, D/T25-6, D/T15-3, 신호수-2",
+      " 3. 흙깍기 및 흙쌓기(토사) (BL.10, 11)",
+      "   - B/H500-1, D/T25-1, 신호수-1",
       " 4. 흙깍기 및 흙쌓기(발파암) (BL.13)",
-      "   - D/Z11T-1, D/Z3K-1, D/ZD1-1, B/H480-1, B/H380-1,B/H0.6w-1, D/T25-6, D/T15-3, 신호수-2",
-      " 5. 법면정리 및 발파암 소할 (BL.5)",
+      "   - D/Z11T-1, D/ZD1-1, B/H480-2, B/H380-1, D/T25-5, D/T15-2, 신호수-2",
+      " 5. 법면정리 및 발파암 소할 (중로(집)3-16, BL.05, 10, 13)",
       "   - B/H1.0-2",
       " 6. 정지작업 (중로(집)3-12, 중로(집)3-16)",
-      "   - D/Z5K-1",
-      " 7. 기존구조물 깨기",
+      "   - D/Z5K-2",
+      " 7. 정지작업 (BL.5, 6)",
       "   - B/H0.6w-1",
       " 8. 정지작업 및 노면정리 (현장 전구간)",
       "   - 그레이더-1, 진동롤러-1",
-      " 9. 발파암 천공 및 작업면 평탄화 (BL.13)",
-      "   - 천공기-2, B/H1.0-1, 신호수-2",
-      " 10. 발파 (BL.13)          [152공, 8회]",
-      "   - 관리자-1, 화약주임-1, 장약공-1",
-      " 11. 발파암 노출 (BL.5, 6, 소로(집)2-08, 중로(집)3-16)",
-      "   - B/H1.0-1, B/H0.2-2",
-      " 12. 기존구조물 철거 (은탄리 503)",
-      "   - B/H0.2-1, 철거공-1",
-      " 13. 벌개제근, 임목폐기물 파쇄 (BL.6)",
-      "   - B/H0.8-1, B/H0.6-2, B/H0.2-1, 임목파쇄기-1",
-      "◆부대공",
-      " 1. 현장살수 (임목파쇄장 및 현장 전구간)",
-      "   - 살수차-3",
-      "◆기타",
-      " 1. 주간공정회의",
-      " 2. 거주자 이주지원 및 현장 정리",
-      "   - 보통인부-3",
-      " 3. 암판정 검측"
-    ],
-    "work_tomorrow": [
-      "◆토공",
-      " 1. 흙깍기 및 흙쌓기(토사, 발파암) (BL.5, 6)",
-      "   - D/Z10N-1",
-      " 2. 흙깍기 및 흙쌓기(토사) (BL.10, BL.매립장(가이식장))",
-      "   - D/Z11R-1",
-      " 3. 흙깍기 및 흙쌓기(발파암) (BL.13)",
-      "   - D/Z11T-1",
-      " 4. 발파암 소할 (BL.5)",
-      "   - B/H1.0-1",
+      " 9. 발파암 천공 및 작업면 평탄화 (BL.5, 6)",
+      "   - 천공기-3, B/H1.0-1, 신호수-1",
+      " 10. 발파 (BL.5, 6)                [248공, 2회]",
+      "   - 관리자-1, 화약주임-1, 장약공-3",
+      " 11. 비탈면보호(녹생토) [식생기반재 및 종자살포] (BL.2)",
+      "   - 카고크레인-1, 관리자-1, 법면보호공-5, 신호수-1",
+      " 12. 발파암 노출 (BL.6, 12, 13, 소로(집)2-08, 중로(보)1-02)",
+      "   - B/H1.0-1, B/H0.2-1",
       "◆부대공",
       " 1. 현장살수 (임목파쇄장 및 현장 전구간)",
       "   - 살수차-1",
-      "◆폐기물처리용역",
-      " 1. 폐기물 반출",
-      "   - 폐콘크리트 16대",
       "◆기타",
-      " 1. 폐기물 적재 및 법면정리",
-      "   -B/H1.0-1"
+      " 1. 비옥토 천막덮기 보수작업 (BL.10)",
+      "   - 보통인부-1",
+      " 2. 충북도청 국장 현장방문",
+      " 3. 대전지방국토관리청 현장방문"
+    ],
+    "work_tomorrow": [
+      "◆토공",
+      " 1. 흙깍기 및 흙쌓기(토사, 발파암) (BL.5)",
+      "   - D/Z11N-1, D/Z10N-1, D/Z6H-1, B/H500-1, B/H480-2, D/T25-6, D/T15-4, 신호수-2",
+      " 2. 흙깍기 및 흙쌓기(토사, 발파암) (BL.6)",
+      "   - D/Z11R-1, D/Z3K-1, B/H480-1, B/H400-1, D/T25-6, D/T15-3, 신호수-2",
+      " 3. 흙깍기 및 흙쌓기(토사) (BL.10, 11)",
+      "   - B/H500-1, D/T25-1, 신호수-1",
+      " 4. 흙깍기 및 흙쌓기(발파암) (BL.13)",
+      "   - D/Z11T-1, D/ZD1-1, B/H480-2, B/H380-1, D/T25-5, D/T15-2, 신호수-2",
+      " 5. 법면정리 및 발파암 소할 (중로(집)3-16, BL.05, 10, 13)",
+      "   - B/H1.0-2",
+      " 6. 정지작업 (중로(집)3-12, 중로(집)3-16)",
+      "   - D/Z5K-2",
+      " 7. 정지작업 (BL.5, 6)",
+      "   - B/H0.6w-1",
+      " 8. 정지작업 및 노면정리 (현장 전구간)",
+      "   - 그레이더-1, 진동롤러-1",
+      " 9. 발파암 천공 및 작업면 평탄화 (BL.5, 6)",
+      "   - 천공기-3, B/H1.0-1, 관리자-1, 신호수-1",
+      " 10. 비탈면보호(녹생토) [식생기반재 및 종자살포] (BL.2)",
+      "   - 카고크레인-1, 관리자-1, 법면보호공-5, 신호수-1",
+      " 11. 발파암 노출 (BL.6, 12, 13, 소로(집)2-08, 중로(보)1-02)",
+      "   - B/H1.0-1",
+      "◆부대공",
+      " 1. 현장살수 (임목파쇄장 및 현장 전구간)",
+      "   - 살수차-1"
     ],
     "personnel": [
       {
         "role": "직    원",
         "prev": 5073,
-        "today": 0,
-        "cum": 5073
+        "today": 24,
+        "cum": 5097
       },
       {
         "role": "하도급직원",
         "prev": 190,
-        "today": 0,
-        "cum": 190
+        "today": 2,
+        "cum": 192
       },
       {
         "role": "작업반장",
         "prev": 231,
-        "today": 0,
-        "cum": 231
+        "today": 2,
+        "cum": 233
       },
       {
         "role": "보통인부",
@@ -86461,8 +86469,8 @@ let DAILY_REPORTS = {
       {
         "role": "신 호 수",
         "prev": 549,
-        "today": 0,
-        "cum": 549
+        "today": 9,
+        "cum": 558
       },
       {
         "role": "조 적 공",
@@ -86473,8 +86481,8 @@ let DAILY_REPORTS = {
       {
         "role": "법면보호공",
         "prev": 40,
-        "today": 0,
-        "cum": 40
+        "today": 5,
+        "cum": 45
       },
       {
         "role": "상수도공",
@@ -86545,91 +86553,91 @@ let DAILY_REPORTS = {
       {
         "role": "화약주임",
         "prev": 80,
-        "today": 0,
-        "cum": 80
+        "today": 1,
+        "cum": 81
       },
       {
         "role": "장약공",
         "prev": 105,
-        "today": 0,
-        "cum": 105
+        "today": 3,
+        "cum": 108
       }
     ],
     "personnel_total": {
       "prev": 6612,
-      "today": 0,
-      "cum": 6612
+      "today": 46,
+      "cum": 6658
     },
     "equipment_detail": [
       {
         "type": "D/Z",
         "spec": "D1",
         "prev": 107,
-        "today": 0,
-        "cum": 107
+        "today": 1,
+        "cum": 108
       },
       {
         "type": "D/Z",
         "spec": "3K",
         "prev": 41,
-        "today": 0,
-        "cum": 41
+        "today": 1,
+        "cum": 42
       },
       {
         "type": "D/Z",
         "spec": "5K",
         "prev": 121,
-        "today": 0,
-        "cum": 121
+        "today": 2,
+        "cum": 123
       },
       {
         "type": "D/Z",
         "spec": "6H",
         "prev": 58,
-        "today": 0,
-        "cum": 58
+        "today": 1,
+        "cum": 59
       },
       {
         "type": "D/Z",
         "spec": "10N",
         "prev": 42,
-        "today": 0,
-        "cum": 42
+        "today": 1,
+        "cum": 43
       },
       {
         "type": "D/Z",
         "spec": "11N",
         "prev": 25,
-        "today": 0,
-        "cum": 25
+        "today": 1,
+        "cum": 26
       },
       {
         "type": "D/Z",
         "spec": "11R",
         "prev": 52,
-        "today": 0,
-        "cum": 52
+        "today": 1,
+        "cum": 53
       },
       {
         "type": "D/Z",
         "spec": "11T",
         "prev": 119,
-        "today": 0,
-        "cum": 119
+        "today": 1,
+        "cum": 120
       },
       {
         "type": "B/H",
         "spec": "0.2",
         "prev": 272,
-        "today": 4,
-        "cum": 276
+        "today": 1,
+        "cum": 273
       },
       {
         "type": "B/H",
         "spec": "0.6",
-        "prev": 262,
-        "today": 0,
-        "cum": 262
+        "prev": 263,
+        "today": 1,
+        "cum": 264
       },
       {
         "type": "B/H",
@@ -86642,50 +86650,50 @@ let DAILY_REPORTS = {
         "type": "B/H",
         "spec": "1",
         "prev": 375,
-        "today": 0,
-        "cum": 375
+        "today": 4,
+        "cum": 379
       },
       {
         "type": "B/H",
         "spec": "380(1.8)",
         "prev": 111,
-        "today": 0,
-        "cum": 111
+        "today": 1,
+        "cum": 112
       },
       {
         "type": "B/H",
         "spec": "400(1.8)",
         "prev": 44,
-        "today": 0,
-        "cum": 44
+        "today": 1,
+        "cum": 45
       },
       {
         "type": "B/H",
         "spec": "480(2.4)",
         "prev": 184,
-        "today": 0,
-        "cum": 184
+        "today": 5,
+        "cum": 189
       },
       {
         "type": "B/H",
         "spec": "500(2.4)",
         "prev": 275,
-        "today": 0,
-        "cum": 275
+        "today": 2,
+        "cum": 277
       },
       {
         "type": "D/T",
         "spec": "15t",
         "prev": 722,
-        "today": 0,
-        "cum": 722
+        "today": 9,
+        "cum": 731
       },
       {
         "type": "D/T",
         "spec": "25t",
         "prev": 892,
-        "today": 0,
-        "cum": 892
+        "today": 18,
+        "cum": 910
       },
       {
         "type": "암롤(22t)",
@@ -86698,15 +86706,15 @@ let DAILY_REPORTS = {
         "type": "크로라드릴",
         "spec": "1식",
         "prev": 195,
-        "today": 0,
-        "cum": 195
+        "today": 3,
+        "cum": 198
       },
       {
         "type": "살수차",
         "spec": "1식",
         "prev": 188,
-        "today": 0,
-        "cum": 188
+        "today": 1,
+        "cum": 189
       },
       {
         "type": "오거",
@@ -86719,8 +86727,8 @@ let DAILY_REPORTS = {
         "type": "카고크레인",
         "spec": "3.5T",
         "prev": 9,
-        "today": 0,
-        "cum": 9
+        "today": 1,
+        "cum": 10
       },
       {
         "type": "고소작업차",
@@ -86740,8 +86748,8 @@ let DAILY_REPORTS = {
         "type": "그레이더",
         "spec": "1식",
         "prev": 51,
-        "today": 0,
-        "cum": 51
+        "today": 1,
+        "cum": 52
       },
       {
         "type": "진동로라",
@@ -86755,20 +86763,20 @@ let DAILY_REPORTS = {
       {
         "type": "D/Z",
         "prev": 565,
-        "today": 0,
-        "cum": 565
+        "today": 9,
+        "cum": 574
       },
       {
         "type": "B/H",
-        "prev": 1594,
-        "today": 4,
-        "cum": 1598
+        "prev": 1595,
+        "today": 15,
+        "cum": 1610
       },
       {
         "type": "D/T",
         "prev": 1614,
-        "today": 0,
-        "cum": 1614
+        "today": 27,
+        "cum": 1641
       },
       {
         "type": "암롤(22t)",
@@ -86779,14 +86787,14 @@ let DAILY_REPORTS = {
       {
         "type": "크로라드릴",
         "prev": 195,
-        "today": 0,
-        "cum": 195
+        "today": 3,
+        "cum": 198
       },
       {
         "type": "살수차",
         "prev": 188,
-        "today": 0,
-        "cum": 188
+        "today": 1,
+        "cum": 189
       },
       {
         "type": "오거",
@@ -86797,8 +86805,8 @@ let DAILY_REPORTS = {
       {
         "type": "카고크레인",
         "prev": 9,
-        "today": 0,
-        "cum": 9
+        "today": 1,
+        "cum": 10
       },
       {
         "type": "고소작업차",
@@ -86815,8 +86823,8 @@ let DAILY_REPORTS = {
       {
         "type": "그레이더",
         "prev": 51,
-        "today": 0,
-        "cum": 51
+        "today": 1,
+        "cum": 52
       },
       {
         "type": "진동로라",
@@ -86826,13 +86834,13 @@ let DAILY_REPORTS = {
       }
     ],
     "equipment_total": {
-      "prev": 4438,
-      "today": 5,
-      "cum": 4443
+      "prev": 4439,
+      "today": 58,
+      "cum": 4497
     },
     "item_actuals": {
       "토공": {
-        "cum": 20241112869,
+        "cum": 20241279115,
         "total": 104325080885,
         "pct": 19.4
       },
@@ -86882,14 +86890,14 @@ let DAILY_REPORTS = {
         "pct": 0.0
       },
       "부대공": {
-        "cum": 277354879,
+        "cum": 277705879,
         "total": 3806661020,
-        "pct": 7.29
+        "pct": 7.3
       },
       "폐기물처리용역": {
-        "cum": 180108876,
+        "cum": 187254340,
         "total": 1113009593,
-        "pct": 16.18
+        "pct": 16.82
       }
     }
   },
@@ -86918,16 +86926,16 @@ let DAILY_REPORTS = {
       },
       "발파암깎기": {
         "design": 3794908,
-        "prev": 882694,
+        "prev": 882702,
         "today": 0,
-        "cum": 882694,
+        "cum": 882702,
         "start": "2025-04-05"
       },
       "흙쌓기(성토)": {
         "design": 7742307,
-        "prev": 1580040.919999999,
+        "prev": 1580051.159999999,
         "today": 0,
-        "cum": 1580040.919999999,
+        "cum": 1580051.159999999,
         "start": "2025-02-01"
       }
     },
@@ -86995,21 +87003,21 @@ let DAILY_REPORTS = {
     "personnel": [
       {
         "role": "직    원",
-        "prev": 5073,
+        "prev": 5097,
         "today": 0,
-        "cum": 5073
+        "cum": 5097
       },
       {
         "role": "하도급직원",
-        "prev": 190,
+        "prev": 192,
         "today": 0,
-        "cum": 190
+        "cum": 192
       },
       {
         "role": "작업반장",
-        "prev": 231,
+        "prev": 233,
         "today": 0,
-        "cum": 231
+        "cum": 233
       },
       {
         "role": "보통인부",
@@ -87049,9 +87057,9 @@ let DAILY_REPORTS = {
       },
       {
         "role": "신 호 수",
-        "prev": 549,
+        "prev": 558,
         "today": 0,
-        "cum": 549
+        "cum": 558
       },
       {
         "role": "조 적 공",
@@ -87061,9 +87069,9 @@ let DAILY_REPORTS = {
       },
       {
         "role": "법면보호공",
-        "prev": 40,
+        "prev": 45,
         "today": 0,
-        "cum": 40
+        "cum": 45
       },
       {
         "role": "상수도공",
@@ -87133,92 +87141,92 @@ let DAILY_REPORTS = {
       },
       {
         "role": "화약주임",
-        "prev": 80,
+        "prev": 81,
         "today": 0,
-        "cum": 80
+        "cum": 81
       },
       {
         "role": "장약공",
-        "prev": 105,
+        "prev": 108,
         "today": 0,
-        "cum": 105
+        "cum": 108
       }
     ],
     "personnel_total": {
-      "prev": 6612,
+      "prev": 6658,
       "today": 0,
-      "cum": 6612
+      "cum": 6658
     },
     "equipment_detail": [
       {
         "type": "D/Z",
         "spec": "D1",
-        "prev": 107,
+        "prev": 108,
         "today": 0,
-        "cum": 107
+        "cum": 108
       },
       {
         "type": "D/Z",
         "spec": "3K",
-        "prev": 41,
-        "today": 0,
-        "cum": 41
-      },
-      {
-        "type": "D/Z",
-        "spec": "5K",
-        "prev": 121,
-        "today": 0,
-        "cum": 121
-      },
-      {
-        "type": "D/Z",
-        "spec": "6H",
-        "prev": 58,
-        "today": 0,
-        "cum": 58
-      },
-      {
-        "type": "D/Z",
-        "spec": "10N",
         "prev": 42,
         "today": 0,
         "cum": 42
       },
       {
         "type": "D/Z",
-        "spec": "11N",
-        "prev": 25,
+        "spec": "5K",
+        "prev": 123,
         "today": 0,
-        "cum": 25
+        "cum": 123
+      },
+      {
+        "type": "D/Z",
+        "spec": "6H",
+        "prev": 59,
+        "today": 0,
+        "cum": 59
+      },
+      {
+        "type": "D/Z",
+        "spec": "10N",
+        "prev": 43,
+        "today": 0,
+        "cum": 43
+      },
+      {
+        "type": "D/Z",
+        "spec": "11N",
+        "prev": 26,
+        "today": 0,
+        "cum": 26
       },
       {
         "type": "D/Z",
         "spec": "11R",
-        "prev": 52,
+        "prev": 53,
         "today": 0,
-        "cum": 52
+        "cum": 53
       },
       {
         "type": "D/Z",
         "spec": "11T",
-        "prev": 119,
+        "prev": 120,
         "today": 0,
-        "cum": 119
+        "cum": 120
       },
       {
         "type": "B/H",
         "spec": "0.2",
-        "prev": 276,
+        "prev": 273,
         "today": 0,
-        "cum": 276
+        "cum": 273
       },
       {
         "type": "B/H",
         "spec": "0.6",
-        "prev": 262,
+        "prev": 264,
         "today": 0,
-        "cum": 262
+        "cum": 264
       },
       {
         "type": "B/H",
@@ -87230,51 +87238,51 @@ let DAILY_REPORTS = {
       {
         "type": "B/H",
         "spec": "1",
-        "prev": 375,
+        "prev": 379,
         "today": 0,
-        "cum": 375
+        "cum": 379
       },
       {
         "type": "B/H",
         "spec": "380(1.8)",
-        "prev": 111,
+        "prev": 112,
         "today": 0,
-        "cum": 111
+        "cum": 112
       },
       {
         "type": "B/H",
         "spec": "400(1.8)",
-        "prev": 44,
+        "prev": 45,
         "today": 0,
-        "cum": 44
+        "cum": 45
       },
       {
         "type": "B/H",
         "spec": "480(2.4)",
-        "prev": 184,
+        "prev": 189,
         "today": 0,
-        "cum": 184
+        "cum": 189
       },
       {
         "type": "B/H",
         "spec": "500(2.4)",
-        "prev": 275,
+        "prev": 277,
         "today": 0,
-        "cum": 275
+        "cum": 277
       },
       {
         "type": "D/T",
         "spec": "15t",
-        "prev": 722,
+        "prev": 731,
         "today": 0,
-        "cum": 722
+        "cum": 731
       },
       {
         "type": "D/T",
         "spec": "25t",
-        "prev": 892,
+        "prev": 910,
         "today": 0,
-        "cum": 892
+        "cum": 910
       },
       {
         "type": "암롤(22t)",
@@ -87286,16 +87294,16 @@ let DAILY_REPORTS = {
       {
         "type": "크로라드릴",
         "spec": "1식",
-        "prev": 195,
+        "prev": 198,
         "today": 0,
-        "cum": 195
+        "cum": 198
       },
       {
         "type": "살수차",
         "spec": "1식",
-        "prev": 188,
+        "prev": 189,
         "today": 0,
-        "cum": 188
+        "cum": 189
       },
       {
         "type": "오거",
@@ -87307,9 +87315,9 @@ let DAILY_REPORTS = {
       {
         "type": "카고크레인",
         "spec": "3.5T",
-        "prev": 9,
+        "prev": 10,
         "today": 0,
-        "cum": 9
+        "cum": 10
       },
       {
         "type": "고소작업차",
@@ -87328,9 +87336,9 @@ let DAILY_REPORTS = {
       {
         "type": "그레이더",
         "spec": "1식",
-        "prev": 51,
+        "prev": 52,
         "today": 0,
-        "cum": 51
+        "cum": 52
       },
       {
         "type": "진동로라",
@@ -87343,21 +87351,21 @@ let DAILY_REPORTS = {
     "equipment": [
       {
         "type": "D/Z",
-        "prev": 565,
+        "prev": 574,
         "today": 0,
-        "cum": 565
+        "cum": 574
       },
       {
         "type": "B/H",
-        "prev": 1598,
+        "prev": 1610,
         "today": 0,
-        "cum": 1598
+        "cum": 1610
       },
       {
         "type": "D/T",
-        "prev": 1614,
+        "prev": 1641,
         "today": 0,
-        "cum": 1614
+        "cum": 1641
       },
       {
         "type": "암롤(22t)",
@@ -87367,15 +87375,15 @@ let DAILY_REPORTS = {
       },
       {
         "type": "크로라드릴",
-        "prev": 195,
+        "prev": 198,
         "today": 0,
-        "cum": 195
+        "cum": 198
       },
       {
         "type": "살수차",
-        "prev": 188,
+        "prev": 189,
         "today": 0,
-        "cum": 188
+        "cum": 189
       },
       {
         "type": "오거",
@@ -87385,9 +87393,9 @@ let DAILY_REPORTS = {
       },
       {
         "type": "카고크레인",
-        "prev": 9,
+        "prev": 10,
         "today": 0,
-        "cum": 9
+        "cum": 10
       },
       {
         "type": "고소작업차",
@@ -87403,9 +87411,9 @@ let DAILY_REPORTS = {
       },
       {
         "type": "그레이더",
-        "prev": 51,
+        "prev": 52,
         "today": 0,
-        "cum": 51
+        "cum": 52
       },
       {
         "type": "진동로라",
@@ -87415,13 +87423,13 @@ let DAILY_REPORTS = {
       }
     ],
     "equipment_total": {
-      "prev": 4443,
+      "prev": 4497,
       "today": 0,
-      "cum": 4443
+      "cum": 4497
     },
     "item_actuals": {
       "토공": {
-        "cum": 20241112869,
+        "cum": 20241279115,
         "total": 104325080885,
         "pct": 19.4
       },
@@ -87471,14 +87479,14 @@ let DAILY_REPORTS = {
         "pct": 0.0
       },
       "부대공": {
-        "cum": 277814094,
+        "cum": 278165094,
         "total": 3806661020,
-        "pct": 7.3
+        "pct": 7.31
       },
       "폐기물처리용역": {
-        "cum": 180108876,
+        "cum": 187254340,
         "total": 1113009593,
-        "pct": 16.18
+        "pct": 16.82
       }
     }
   },
@@ -87487,7 +87495,7 @@ let DAILY_REPORTS = {
     "weather": "흐림",
     "progress": {
       "plan": 9.3,
-      "actual": 13.54,
+      "actual": 13.55,
       "diff": 145.63
     },
     "earth": {
@@ -87507,16 +87515,16 @@ let DAILY_REPORTS = {
       },
       "발파암깎기": {
         "design": 3794908,
-        "prev": 882694,
+        "prev": 882702,
         "today": 0,
-        "cum": 882694,
+        "cum": 882702,
         "start": "2025-04-05"
       },
       "흙쌓기(성토)": {
         "design": 7742307,
-        "prev": 1580040.919999999,
+        "prev": 1580051.159999999,
         "today": 0,
-        "cum": 1580040.919999999,
+        "cum": 1580051.159999999,
         "start": "2025-02-01"
       }
     },
@@ -87591,21 +87599,21 @@ let DAILY_REPORTS = {
     "personnel": [
       {
         "role": "직    원",
-        "prev": 5073,
+        "prev": 5097,
         "today": 0,
-        "cum": 5073
+        "cum": 5097
       },
       {
         "role": "하도급직원",
-        "prev": 190,
+        "prev": 192,
         "today": 0,
-        "cum": 190
+        "cum": 192
       },
       {
         "role": "작업반장",
-        "prev": 231,
+        "prev": 233,
         "today": 0,
-        "cum": 231
+        "cum": 233
       },
       {
         "role": "보통인부",
@@ -87645,9 +87653,9 @@ let DAILY_REPORTS = {
       },
       {
         "role": "신 호 수",
-        "prev": 549,
+        "prev": 558,
         "today": 0,
-        "cum": 549
+        "cum": 558
       },
       {
         "role": "조 적 공",
@@ -87657,9 +87665,9 @@ let DAILY_REPORTS = {
       },
       {
         "role": "법면보호공",
-        "prev": 40,
+        "prev": 45,
         "today": 0,
-        "cum": 40
+        "cum": 45
       },
       {
         "role": "상수도공",
@@ -87729,92 +87737,92 @@ let DAILY_REPORTS = {
       },
       {
         "role": "화약주임",
-        "prev": 80,
+        "prev": 81,
         "today": 0,
-        "cum": 80
+        "cum": 81
       },
       {
         "role": "장약공",
-        "prev": 105,
+        "prev": 108,
         "today": 0,
-        "cum": 105
+        "cum": 108
       }
     ],
     "personnel_total": {
-      "prev": 6612,
+      "prev": 6658,
       "today": 0,
-      "cum": 6612
+      "cum": 6658
     },
     "equipment_detail": [
       {
         "type": "D/Z",
         "spec": "D1",
-        "prev": 107,
+        "prev": 108,
         "today": 0,
-        "cum": 107
+        "cum": 108
       },
       {
         "type": "D/Z",
         "spec": "3K",
-        "prev": 41,
-        "today": 0,
-        "cum": 41
-      },
-      {
-        "type": "D/Z",
-        "spec": "5K",
-        "prev": 121,
-        "today": 0,
-        "cum": 121
-      },
-      {
-        "type": "D/Z",
-        "spec": "6H",
-        "prev": 58,
-        "today": 0,
-        "cum": 58
-      },
-      {
-        "type": "D/Z",
-        "spec": "10N",
         "prev": 42,
         "today": 0,
         "cum": 42
       },
       {
         "type": "D/Z",
-        "spec": "11N",
-        "prev": 25,
+        "spec": "5K",
+        "prev": 123,
         "today": 0,
-        "cum": 25
+        "cum": 123
+      },
+      {
+        "type": "D/Z",
+        "spec": "6H",
+        "prev": 59,
+        "today": 0,
+        "cum": 59
+      },
+      {
+        "type": "D/Z",
+        "spec": "10N",
+        "prev": 43,
+        "today": 0,
+        "cum": 43
+      },
+      {
+        "type": "D/Z",
+        "spec": "11N",
+        "prev": 26,
+        "today": 0,
+        "cum": 26
       },
       {
         "type": "D/Z",
         "spec": "11R",
-        "prev": 52,
+        "prev": 53,
         "today": 0,
-        "cum": 52
+        "cum": 53
       },
       {
         "type": "D/Z",
         "spec": "11T",
-        "prev": 119,
+        "prev": 120,
         "today": 0,
-        "cum": 119
+        "cum": 120
       },
       {
         "type": "B/H",
         "spec": "0.2",
-        "prev": 276,
-        "today": 3,
-        "cum": 279
+        "prev": 273,
+        "today": 0,
+        "cum": 273
       },
       {
         "type": "B/H",
         "spec": "0.6",
-        "prev": 262,
+        "prev": 264,
         "today": 0,
-        "cum": 262
+        "cum": 264
       },
       {
         "type": "B/H",
@@ -87826,51 +87834,51 @@ let DAILY_REPORTS = {
       {
         "type": "B/H",
         "spec": "1",
-        "prev": 375,
+        "prev": 379,
         "today": 0,
-        "cum": 375
+        "cum": 379
       },
       {
         "type": "B/H",
         "spec": "380(1.8)",
-        "prev": 111,
+        "prev": 112,
         "today": 0,
-        "cum": 111
+        "cum": 112
       },
       {
         "type": "B/H",
         "spec": "400(1.8)",
-        "prev": 44,
+        "prev": 45,
         "today": 0,
-        "cum": 44
+        "cum": 45
       },
       {
         "type": "B/H",
         "spec": "480(2.4)",
-        "prev": 184,
+        "prev": 189,
         "today": 0,
-        "cum": 184
+        "cum": 189
       },
       {
         "type": "B/H",
         "spec": "500(2.4)",
-        "prev": 275,
+        "prev": 277,
         "today": 0,
-        "cum": 275
+        "cum": 277
       },
       {
         "type": "D/T",
         "spec": "15t",
-        "prev": 722,
+        "prev": 731,
         "today": 0,
-        "cum": 722
+        "cum": 731
       },
       {
         "type": "D/T",
         "spec": "25t",
-        "prev": 892,
+        "prev": 910,
         "today": 0,
-        "cum": 892
+        "cum": 910
       },
       {
         "type": "암롤(22t)",
@@ -87882,16 +87890,16 @@ let DAILY_REPORTS = {
       {
         "type": "크로라드릴",
         "spec": "1식",
-        "prev": 195,
+        "prev": 198,
         "today": 0,
-        "cum": 195
+        "cum": 198
       },
       {
         "type": "살수차",
         "spec": "1식",
-        "prev": 188,
+        "prev": 189,
         "today": 0,
-        "cum": 188
+        "cum": 189
       },
       {
         "type": "오거",
@@ -87903,9 +87911,9 @@ let DAILY_REPORTS = {
       {
         "type": "카고크레인",
         "spec": "3.5T",
-        "prev": 9,
+        "prev": 10,
         "today": 0,
-        "cum": 9
+        "cum": 10
       },
       {
         "type": "고소작업차",
@@ -87924,36 +87932,36 @@ let DAILY_REPORTS = {
       {
         "type": "그레이더",
         "spec": "1식",
-        "prev": 51,
+        "prev": 52,
         "today": 0,
-        "cum": 51
+        "cum": 52
       },
       {
         "type": "진동로라",
         "spec": "1식",
         "prev": 100,
-        "today": 1,
-        "cum": 101
+        "today": 0,
+        "cum": 100
       }
     ],
     "equipment": [
       {
         "type": "D/Z",
-        "prev": 565,
+        "prev": 574,
         "today": 0,
-        "cum": 565
+        "cum": 574
       },
       {
         "type": "B/H",
-        "prev": 1598,
-        "today": 3,
-        "cum": 1601
+        "prev": 1610,
+        "today": 0,
+        "cum": 1610
       },
       {
         "type": "D/T",
-        "prev": 1614,
+        "prev": 1641,
         "today": 0,
-        "cum": 1614
+        "cum": 1641
       },
       {
         "type": "암롤(22t)",
@@ -87963,15 +87971,15 @@ let DAILY_REPORTS = {
       },
       {
         "type": "크로라드릴",
-        "prev": 195,
+        "prev": 198,
         "today": 0,
-        "cum": 195
+        "cum": 198
       },
       {
         "type": "살수차",
-        "prev": 188,
+        "prev": 189,
         "today": 0,
-        "cum": 188
+        "cum": 189
       },
       {
         "type": "오거",
@@ -87981,9 +87989,9 @@ let DAILY_REPORTS = {
       },
       {
         "type": "카고크레인",
-        "prev": 9,
+        "prev": 10,
         "today": 0,
-        "cum": 9
+        "cum": 10
       },
       {
         "type": "고소작업차",
@@ -87999,25 +88007,25 @@ let DAILY_REPORTS = {
       },
       {
         "type": "그레이더",
-        "prev": 51,
+        "prev": 52,
         "today": 0,
-        "cum": 51
+        "cum": 52
       },
       {
         "type": "진동로라",
         "prev": 100,
-        "today": 1,
-        "cum": 101
+        "today": 0,
+        "cum": 100
       }
     ],
     "equipment_total": {
-      "prev": 4443,
-      "today": 4,
-      "cum": 4447
+      "prev": 4497,
+      "today": 0,
+      "cum": 4497
     },
     "item_actuals": {
       "토공": {
-        "cum": 20241112869,
+        "cum": 20241279115,
         "total": 104325080885,
         "pct": 19.4
       },
@@ -88067,14 +88075,14 @@ let DAILY_REPORTS = {
         "pct": 0.0
       },
       "부대공": {
-        "cum": 278273309,
+        "cum": 278624309,
         "total": 3806661020,
-        "pct": 7.31
+        "pct": 7.32
       },
       "폐기물처리용역": {
-        "cum": 180108876,
+        "cum": 187254340,
         "total": 1113009593,
-        "pct": 16.18
+        "pct": 16.82
       }
     }
   },
@@ -88084,7 +88092,7 @@ let DAILY_REPORTS = {
     "progress": {
       "plan": 9.37,
       "actual": 13.55,
-      "diff": 144.52
+      "diff": 144.53
     },
     "earth": {
       "토사": {
@@ -88103,16 +88111,16 @@ let DAILY_REPORTS = {
       },
       "발파암깎기": {
         "design": 3794908,
-        "prev": 882694,
+        "prev": 882702,
         "today": 0,
-        "cum": 882694,
+        "cum": 882702,
         "start": "2025-04-05"
       },
       "흙쌓기(성토)": {
         "design": 7742307,
-        "prev": 1580040.919999999,
+        "prev": 1580051.159999999,
         "today": 0,
-        "cum": 1580040.919999999,
+        "cum": 1580051.159999999,
         "start": "2025-02-01"
       }
     },
@@ -88156,21 +88164,21 @@ let DAILY_REPORTS = {
     "personnel": [
       {
         "role": "직    원",
-        "prev": 5073,
+        "prev": 5097,
         "today": 0,
-        "cum": 5073
+        "cum": 5097
       },
       {
         "role": "하도급직원",
-        "prev": 190,
+        "prev": 192,
         "today": 0,
-        "cum": 190
+        "cum": 192
       },
       {
         "role": "작업반장",
-        "prev": 231,
+        "prev": 233,
         "today": 0,
-        "cum": 231
+        "cum": 233
       },
       {
         "role": "보통인부",
@@ -88210,9 +88218,9 @@ let DAILY_REPORTS = {
       },
       {
         "role": "신 호 수",
-        "prev": 549,
+        "prev": 558,
         "today": 0,
-        "cum": 549
+        "cum": 558
       },
       {
         "role": "조 적 공",
@@ -88222,9 +88230,9 @@ let DAILY_REPORTS = {
       },
       {
         "role": "법면보호공",
-        "prev": 40,
+        "prev": 45,
         "today": 0,
-        "cum": 40
+        "cum": 45
       },
       {
         "role": "상수도공",
@@ -88294,92 +88302,92 @@ let DAILY_REPORTS = {
       },
       {
         "role": "화약주임",
-        "prev": 80,
+        "prev": 81,
         "today": 0,
-        "cum": 80
+        "cum": 81
       },
       {
         "role": "장약공",
-        "prev": 105,
+        "prev": 108,
         "today": 0,
-        "cum": 105
+        "cum": 108
       }
     ],
     "personnel_total": {
-      "prev": 6612,
+      "prev": 6658,
       "today": 0,
-      "cum": 6612
+      "cum": 6658
     },
     "equipment_detail": [
       {
         "type": "D/Z",
         "spec": "D1",
-        "prev": 107,
+        "prev": 108,
         "today": 0,
-        "cum": 107
+        "cum": 108
       },
       {
         "type": "D/Z",
         "spec": "3K",
-        "prev": 41,
-        "today": 0,
-        "cum": 41
-      },
-      {
-        "type": "D/Z",
-        "spec": "5K",
-        "prev": 121,
-        "today": 0,
-        "cum": 121
-      },
-      {
-        "type": "D/Z",
-        "spec": "6H",
-        "prev": 58,
-        "today": 0,
-        "cum": 58
-      },
-      {
-        "type": "D/Z",
-        "spec": "10N",
         "prev": 42,
         "today": 0,
         "cum": 42
       },
       {
         "type": "D/Z",
-        "spec": "11N",
-        "prev": 25,
+        "spec": "5K",
+        "prev": 123,
         "today": 0,
-        "cum": 25
+        "cum": 123
+      },
+      {
+        "type": "D/Z",
+        "spec": "6H",
+        "prev": 59,
+        "today": 0,
+        "cum": 59
+      },
+      {
+        "type": "D/Z",
+        "spec": "10N",
+        "prev": 43,
+        "today": 0,
+        "cum": 43
+      },
+      {
+        "type": "D/Z",
+        "spec": "11N",
+        "prev": 26,
+        "today": 0,
+        "cum": 26
       },
       {
         "type": "D/Z",
         "spec": "11R",
-        "prev": 52,
+        "prev": 53,
         "today": 0,
-        "cum": 52
+        "cum": 53
       },
       {
         "type": "D/Z",
         "spec": "11T",
-        "prev": 119,
+        "prev": 120,
         "today": 0,
-        "cum": 119
+        "cum": 120
       },
       {
         "type": "B/H",
         "spec": "0.2",
-        "prev": 279,
-        "today": 3,
-        "cum": 282
+        "prev": 273,
+        "today": 0,
+        "cum": 273
       },
       {
         "type": "B/H",
         "spec": "0.6",
-        "prev": 262,
+        "prev": 264,
         "today": 0,
-        "cum": 262
+        "cum": 264
       },
       {
         "type": "B/H",
@@ -88391,51 +88399,51 @@ let DAILY_REPORTS = {
       {
         "type": "B/H",
         "spec": "1",
-        "prev": 375,
+        "prev": 379,
         "today": 0,
-        "cum": 375
+        "cum": 379
       },
       {
         "type": "B/H",
         "spec": "380(1.8)",
-        "prev": 111,
+        "prev": 112,
         "today": 0,
-        "cum": 111
+        "cum": 112
       },
       {
         "type": "B/H",
         "spec": "400(1.8)",
-        "prev": 44,
+        "prev": 45,
         "today": 0,
-        "cum": 44
+        "cum": 45
       },
       {
         "type": "B/H",
         "spec": "480(2.4)",
-        "prev": 184,
+        "prev": 189,
         "today": 0,
-        "cum": 184
+        "cum": 189
       },
       {
         "type": "B/H",
         "spec": "500(2.4)",
-        "prev": 275,
+        "prev": 277,
         "today": 0,
-        "cum": 275
+        "cum": 277
       },
       {
         "type": "D/T",
         "spec": "15t",
-        "prev": 722,
+        "prev": 731,
         "today": 0,
-        "cum": 722
+        "cum": 731
       },
       {
         "type": "D/T",
         "spec": "25t",
-        "prev": 892,
+        "prev": 910,
         "today": 0,
-        "cum": 892
+        "cum": 910
       },
       {
         "type": "암롤(22t)",
@@ -88447,16 +88455,16 @@ let DAILY_REPORTS = {
       {
         "type": "크로라드릴",
         "spec": "1식",
-        "prev": 195,
+        "prev": 198,
         "today": 0,
-        "cum": 195
+        "cum": 198
       },
       {
         "type": "살수차",
         "spec": "1식",
-        "prev": 188,
+        "prev": 189,
         "today": 0,
-        "cum": 188
+        "cum": 189
       },
       {
         "type": "오거",
@@ -88468,9 +88476,9 @@ let DAILY_REPORTS = {
       {
         "type": "카고크레인",
         "spec": "3.5T",
-        "prev": 9,
+        "prev": 10,
         "today": 0,
-        "cum": 9
+        "cum": 10
       },
       {
         "type": "고소작업차",
@@ -88489,36 +88497,36 @@ let DAILY_REPORTS = {
       {
         "type": "그레이더",
         "spec": "1식",
-        "prev": 51,
+        "prev": 52,
         "today": 0,
-        "cum": 51
+        "cum": 52
       },
       {
         "type": "진동로라",
         "spec": "1식",
-        "prev": 101,
-        "today": 1,
-        "cum": 102
+        "prev": 100,
+        "today": 0,
+        "cum": 100
       }
     ],
     "equipment": [
       {
         "type": "D/Z",
-        "prev": 565,
+        "prev": 574,
         "today": 0,
-        "cum": 565
+        "cum": 574
       },
       {
         "type": "B/H",
-        "prev": 1601,
-        "today": 3,
-        "cum": 1604
+        "prev": 1610,
+        "today": 0,
+        "cum": 1610
       },
       {
         "type": "D/T",
-        "prev": 1614,
+        "prev": 1641,
         "today": 0,
-        "cum": 1614
+        "cum": 1641
       },
       {
         "type": "암롤(22t)",
@@ -88528,15 +88536,15 @@ let DAILY_REPORTS = {
       },
       {
         "type": "크로라드릴",
-        "prev": 195,
+        "prev": 198,
         "today": 0,
-        "cum": 195
+        "cum": 198
       },
       {
         "type": "살수차",
-        "prev": 188,
+        "prev": 189,
         "today": 0,
-        "cum": 188
+        "cum": 189
       },
       {
         "type": "오거",
@@ -88546,9 +88554,9 @@ let DAILY_REPORTS = {
       },
       {
         "type": "카고크레인",
-        "prev": 9,
+        "prev": 10,
         "today": 0,
-        "cum": 9
+        "cum": 10
       },
       {
         "type": "고소작업차",
@@ -88564,25 +88572,25 @@ let DAILY_REPORTS = {
       },
       {
         "type": "그레이더",
-        "prev": 51,
+        "prev": 52,
         "today": 0,
-        "cum": 51
+        "cum": 52
       },
       {
         "type": "진동로라",
-        "prev": 101,
-        "today": 1,
-        "cum": 102
+        "prev": 100,
+        "today": 0,
+        "cum": 100
       }
     ],
     "equipment_total": {
-      "prev": 4447,
-      "today": 4,
-      "cum": 4451
+      "prev": 4497,
+      "today": 0,
+      "cum": 4497
     },
     "item_actuals": {
       "토공": {
-        "cum": 20241112869,
+        "cum": 20241279115,
         "total": 104325080885,
         "pct": 19.4
       },
@@ -88632,14 +88640,14 @@ let DAILY_REPORTS = {
         "pct": 0.0
       },
       "부대공": {
-        "cum": 278732524,
+        "cum": 279083524,
         "total": 3806661020,
-        "pct": 7.32
+        "pct": 7.33
       },
       "폐기물처리용역": {
-        "cum": 180108876,
+        "cum": 187254340,
         "total": 1113009593,
-        "pct": 16.18
+        "pct": 16.82
       }
     }
   },
@@ -88668,16 +88676,16 @@ let DAILY_REPORTS = {
       },
       "발파암깎기": {
         "design": 3794908,
-        "prev": 882694,
+        "prev": 882702,
         "today": 0,
-        "cum": 882694,
+        "cum": 882702,
         "start": "2025-04-05"
       },
       "흙쌓기(성토)": {
         "design": 7742307,
-        "prev": 1580040.919999999,
+        "prev": 1580051.159999999,
         "today": 0,
-        "cum": 1580040.919999999,
+        "cum": 1580051.159999999,
         "start": "2025-02-01"
       }
     },
@@ -88721,21 +88729,21 @@ let DAILY_REPORTS = {
     "personnel": [
       {
         "role": "직    원",
-        "prev": 5073,
+        "prev": 5097,
         "today": 0,
-        "cum": 5073
+        "cum": 5097
       },
       {
         "role": "하도급직원",
-        "prev": 190,
+        "prev": 192,
         "today": 0,
-        "cum": 190
+        "cum": 192
       },
       {
         "role": "작업반장",
-        "prev": 231,
+        "prev": 233,
         "today": 0,
-        "cum": 231
+        "cum": 233
       },
       {
         "role": "보통인부",
@@ -88775,9 +88783,9 @@ let DAILY_REPORTS = {
       },
       {
         "role": "신 호 수",
-        "prev": 549,
+        "prev": 558,
         "today": 0,
-        "cum": 549
+        "cum": 558
       },
       {
         "role": "조 적 공",
@@ -88787,9 +88795,9 @@ let DAILY_REPORTS = {
       },
       {
         "role": "법면보호공",
-        "prev": 40,
+        "prev": 45,
         "today": 0,
-        "cum": 40
+        "cum": 45
       },
       {
         "role": "상수도공",
@@ -88859,92 +88867,92 @@ let DAILY_REPORTS = {
       },
       {
         "role": "화약주임",
-        "prev": 80,
+        "prev": 81,
         "today": 0,
-        "cum": 80
+        "cum": 81
       },
       {
         "role": "장약공",
-        "prev": 105,
+        "prev": 108,
         "today": 0,
-        "cum": 105
+        "cum": 108
       }
     ],
     "personnel_total": {
-      "prev": 6612,
+      "prev": 6658,
       "today": 0,
-      "cum": 6612
+      "cum": 6658
     },
     "equipment_detail": [
       {
         "type": "D/Z",
         "spec": "D1",
-        "prev": 107,
+        "prev": 108,
         "today": 0,
-        "cum": 107
+        "cum": 108
       },
       {
         "type": "D/Z",
         "spec": "3K",
-        "prev": 41,
-        "today": 0,
-        "cum": 41
-      },
-      {
-        "type": "D/Z",
-        "spec": "5K",
-        "prev": 121,
-        "today": 0,
-        "cum": 121
-      },
-      {
-        "type": "D/Z",
-        "spec": "6H",
-        "prev": 58,
-        "today": 0,
-        "cum": 58
-      },
-      {
-        "type": "D/Z",
-        "spec": "10N",
         "prev": 42,
         "today": 0,
         "cum": 42
       },
       {
         "type": "D/Z",
-        "spec": "11N",
-        "prev": 25,
+        "spec": "5K",
+        "prev": 123,
         "today": 0,
-        "cum": 25
+        "cum": 123
+      },
+      {
+        "type": "D/Z",
+        "spec": "6H",
+        "prev": 59,
+        "today": 0,
+        "cum": 59
+      },
+      {
+        "type": "D/Z",
+        "spec": "10N",
+        "prev": 43,
+        "today": 0,
+        "cum": 43
+      },
+      {
+        "type": "D/Z",
+        "spec": "11N",
+        "prev": 26,
+        "today": 0,
+        "cum": 26
       },
       {
         "type": "D/Z",
         "spec": "11R",
-        "prev": 52,
+        "prev": 53,
         "today": 0,
-        "cum": 52
+        "cum": 53
       },
       {
         "type": "D/Z",
         "spec": "11T",
-        "prev": 119,
+        "prev": 120,
         "today": 0,
-        "cum": 119
+        "cum": 120
       },
       {
         "type": "B/H",
         "spec": "0.2",
-        "prev": 282,
+        "prev": 273,
         "today": 0,
-        "cum": 282
+        "cum": 273
       },
       {
         "type": "B/H",
         "spec": "0.6",
-        "prev": 262,
+        "prev": 264,
         "today": 0,
-        "cum": 262
+        "cum": 264
       },
       {
         "type": "B/H",
@@ -88956,51 +88964,51 @@ let DAILY_REPORTS = {
       {
         "type": "B/H",
         "spec": "1",
-        "prev": 375,
+        "prev": 379,
         "today": 0,
-        "cum": 375
+        "cum": 379
       },
       {
         "type": "B/H",
         "spec": "380(1.8)",
-        "prev": 111,
+        "prev": 112,
         "today": 0,
-        "cum": 111
+        "cum": 112
       },
       {
         "type": "B/H",
         "spec": "400(1.8)",
-        "prev": 44,
+        "prev": 45,
         "today": 0,
-        "cum": 44
+        "cum": 45
       },
       {
         "type": "B/H",
         "spec": "480(2.4)",
-        "prev": 184,
+        "prev": 189,
         "today": 0,
-        "cum": 184
+        "cum": 189
       },
       {
         "type": "B/H",
         "spec": "500(2.4)",
-        "prev": 275,
+        "prev": 277,
         "today": 0,
-        "cum": 275
+        "cum": 277
       },
       {
         "type": "D/T",
         "spec": "15t",
-        "prev": 722,
+        "prev": 731,
         "today": 0,
-        "cum": 722
+        "cum": 731
       },
       {
         "type": "D/T",
         "spec": "25t",
-        "prev": 892,
+        "prev": 910,
         "today": 0,
-        "cum": 892
+        "cum": 910
       },
       {
         "type": "암롤(22t)",
@@ -89012,16 +89020,16 @@ let DAILY_REPORTS = {
       {
         "type": "크로라드릴",
         "spec": "1식",
-        "prev": 195,
+        "prev": 198,
         "today": 0,
-        "cum": 195
+        "cum": 198
       },
       {
         "type": "살수차",
         "spec": "1식",
-        "prev": 188,
+        "prev": 189,
         "today": 0,
-        "cum": 188
+        "cum": 189
       },
       {
         "type": "오거",
@@ -89033,9 +89041,9 @@ let DAILY_REPORTS = {
       {
         "type": "카고크레인",
         "spec": "3.5T",
-        "prev": 9,
+        "prev": 10,
         "today": 0,
-        "cum": 9
+        "cum": 10
       },
       {
         "type": "고소작업차",
@@ -89054,36 +89062,36 @@ let DAILY_REPORTS = {
       {
         "type": "그레이더",
         "spec": "1식",
-        "prev": 51,
+        "prev": 52,
         "today": 0,
-        "cum": 51
+        "cum": 52
       },
       {
         "type": "진동로라",
         "spec": "1식",
-        "prev": 102,
+        "prev": 100,
         "today": 0,
-        "cum": 102
+        "cum": 100
       }
     ],
     "equipment": [
       {
         "type": "D/Z",
-        "prev": 565,
+        "prev": 574,
         "today": 0,
-        "cum": 565
+        "cum": 574
       },
       {
         "type": "B/H",
-        "prev": 1604,
+        "prev": 1610,
         "today": 0,
-        "cum": 1604
+        "cum": 1610
       },
       {
         "type": "D/T",
-        "prev": 1614,
+        "prev": 1641,
         "today": 0,
-        "cum": 1614
+        "cum": 1641
       },
       {
         "type": "암롤(22t)",
@@ -89093,15 +89101,15 @@ let DAILY_REPORTS = {
       },
       {
         "type": "크로라드릴",
-        "prev": 195,
+        "prev": 198,
         "today": 0,
-        "cum": 195
+        "cum": 198
       },
       {
         "type": "살수차",
-        "prev": 188,
+        "prev": 189,
         "today": 0,
-        "cum": 188
+        "cum": 189
       },
       {
         "type": "오거",
@@ -89111,9 +89119,9 @@ let DAILY_REPORTS = {
       },
       {
         "type": "카고크레인",
-        "prev": 9,
+        "prev": 10,
         "today": 0,
-        "cum": 9
+        "cum": 10
       },
       {
         "type": "고소작업차",
@@ -89129,25 +89137,25 @@ let DAILY_REPORTS = {
       },
       {
         "type": "그레이더",
-        "prev": 51,
+        "prev": 52,
         "today": 0,
-        "cum": 51
+        "cum": 52
       },
       {
         "type": "진동로라",
-        "prev": 102,
+        "prev": 100,
         "today": 0,
-        "cum": 102
+        "cum": 100
       }
     ],
     "equipment_total": {
-      "prev": 4451,
+      "prev": 4497,
       "today": 0,
-      "cum": 4451
+      "cum": 4497
     },
     "item_actuals": {
       "토공": {
-        "cum": 20241112869,
+        "cum": 20241279115,
         "total": 104325080885,
         "pct": 19.4
       },
@@ -89197,14 +89205,14 @@ let DAILY_REPORTS = {
         "pct": 0.0
       },
       "부대공": {
-        "cum": 279191739,
+        "cum": 279542739,
         "total": 3806661020,
-        "pct": 7.33
+        "pct": 7.34
       },
       "폐기물처리용역": {
-        "cum": 180108876,
+        "cum": 187254340,
         "total": 1113009593,
-        "pct": 16.18
+        "pct": 16.82
       }
     }
   },
@@ -89233,16 +89241,16 @@ let DAILY_REPORTS = {
       },
       "발파암깎기": {
         "design": 3794908,
-        "prev": 882694,
+        "prev": 882702,
         "today": 0,
-        "cum": 882694,
+        "cum": 882702,
         "start": "2025-04-05"
       },
       "흙쌓기(성토)": {
         "design": 7742307,
-        "prev": 1580040.919999999,
+        "prev": 1580051.159999999,
         "today": 0,
-        "cum": 1580040.919999999,
+        "cum": 1580051.159999999,
         "start": "2025-02-01"
       }
     },
@@ -89317,21 +89325,21 @@ let DAILY_REPORTS = {
     "personnel": [
       {
         "role": "직    원",
-        "prev": 5073,
+        "prev": 5097,
         "today": 0,
-        "cum": 5073
+        "cum": 5097
       },
       {
         "role": "하도급직원",
-        "prev": 190,
+        "prev": 192,
         "today": 0,
-        "cum": 190
+        "cum": 192
       },
       {
         "role": "작업반장",
-        "prev": 231,
+        "prev": 233,
         "today": 0,
-        "cum": 231
+        "cum": 233
       },
       {
         "role": "보통인부",
@@ -89371,9 +89379,9 @@ let DAILY_REPORTS = {
       },
       {
         "role": "신 호 수",
-        "prev": 549,
+        "prev": 558,
         "today": 0,
-        "cum": 549
+        "cum": 558
       },
       {
         "role": "조 적 공",
@@ -89383,9 +89391,9 @@ let DAILY_REPORTS = {
       },
       {
         "role": "법면보호공",
-        "prev": 40,
+        "prev": 45,
         "today": 0,
-        "cum": 40
+        "cum": 45
       },
       {
         "role": "상수도공",
@@ -89455,92 +89463,92 @@ let DAILY_REPORTS = {
       },
       {
         "role": "화약주임",
-        "prev": 80,
+        "prev": 81,
         "today": 0,
-        "cum": 80
+        "cum": 81
       },
       {
         "role": "장약공",
-        "prev": 105,
+        "prev": 108,
         "today": 0,
-        "cum": 105
+        "cum": 108
       }
     ],
     "personnel_total": {
-      "prev": 6612,
+      "prev": 6658,
       "today": 0,
-      "cum": 6612
+      "cum": 6658
     },
     "equipment_detail": [
       {
         "type": "D/Z",
         "spec": "D1",
-        "prev": 107,
+        "prev": 108,
         "today": 0,
-        "cum": 107
+        "cum": 108
       },
       {
         "type": "D/Z",
         "spec": "3K",
-        "prev": 41,
-        "today": 0,
-        "cum": 41
-      },
-      {
-        "type": "D/Z",
-        "spec": "5K",
-        "prev": 121,
-        "today": 0,
-        "cum": 121
-      },
-      {
-        "type": "D/Z",
-        "spec": "6H",
-        "prev": 58,
-        "today": 0,
-        "cum": 58
-      },
-      {
-        "type": "D/Z",
-        "spec": "10N",
         "prev": 42,
         "today": 0,
         "cum": 42
       },
       {
         "type": "D/Z",
-        "spec": "11N",
-        "prev": 25,
+        "spec": "5K",
+        "prev": 123,
         "today": 0,
-        "cum": 25
+        "cum": 123
+      },
+      {
+        "type": "D/Z",
+        "spec": "6H",
+        "prev": 59,
+        "today": 0,
+        "cum": 59
+      },
+      {
+        "type": "D/Z",
+        "spec": "10N",
+        "prev": 43,
+        "today": 0,
+        "cum": 43
+      },
+      {
+        "type": "D/Z",
+        "spec": "11N",
+        "prev": 26,
+        "today": 0,
+        "cum": 26
       },
       {
         "type": "D/Z",
         "spec": "11R",
-        "prev": 52,
+        "prev": 53,
         "today": 0,
-        "cum": 52
+        "cum": 53
       },
       {
         "type": "D/Z",
         "spec": "11T",
-        "prev": 119,
+        "prev": 120,
         "today": 0,
-        "cum": 119
+        "cum": 120
       },
       {
         "type": "B/H",
         "spec": "0.2",
-        "prev": 282,
-        "today": 3,
-        "cum": 285
+        "prev": 273,
+        "today": 0,
+        "cum": 273
       },
       {
         "type": "B/H",
         "spec": "0.6",
-        "prev": 262,
+        "prev": 264,
         "today": 0,
-        "cum": 262
+        "cum": 264
       },
       {
         "type": "B/H",
@@ -89552,51 +89560,51 @@ let DAILY_REPORTS = {
       {
         "type": "B/H",
         "spec": "1",
-        "prev": 375,
+        "prev": 379,
         "today": 0,
-        "cum": 375
+        "cum": 379
       },
       {
         "type": "B/H",
         "spec": "380(1.8)",
-        "prev": 111,
+        "prev": 112,
         "today": 0,
-        "cum": 111
+        "cum": 112
       },
       {
         "type": "B/H",
         "spec": "400(1.8)",
-        "prev": 44,
+        "prev": 45,
         "today": 0,
-        "cum": 44
+        "cum": 45
       },
       {
         "type": "B/H",
         "spec": "480(2.4)",
-        "prev": 184,
+        "prev": 189,
         "today": 0,
-        "cum": 184
+        "cum": 189
       },
       {
         "type": "B/H",
         "spec": "500(2.4)",
-        "prev": 275,
+        "prev": 277,
         "today": 0,
-        "cum": 275
+        "cum": 277
       },
       {
         "type": "D/T",
         "spec": "15t",
-        "prev": 722,
+        "prev": 731,
         "today": 0,
-        "cum": 722
+        "cum": 731
       },
       {
         "type": "D/T",
         "spec": "25t",
-        "prev": 892,
+        "prev": 910,
         "today": 0,
-        "cum": 892
+        "cum": 910
       },
       {
         "type": "암롤(22t)",
@@ -89608,16 +89616,16 @@ let DAILY_REPORTS = {
       {
         "type": "크로라드릴",
         "spec": "1식",
-        "prev": 195,
+        "prev": 198,
         "today": 0,
-        "cum": 195
+        "cum": 198
       },
       {
         "type": "살수차",
         "spec": "1식",
-        "prev": 188,
+        "prev": 189,
         "today": 0,
-        "cum": 188
+        "cum": 189
       },
       {
         "type": "오거",
@@ -89629,9 +89637,9 @@ let DAILY_REPORTS = {
       {
         "type": "카고크레인",
         "spec": "3.5T",
-        "prev": 9,
+        "prev": 10,
         "today": 0,
-        "cum": 9
+        "cum": 10
       },
       {
         "type": "고소작업차",
@@ -89650,36 +89658,36 @@ let DAILY_REPORTS = {
       {
         "type": "그레이더",
         "spec": "1식",
-        "prev": 51,
+        "prev": 52,
         "today": 0,
-        "cum": 51
+        "cum": 52
       },
       {
         "type": "진동로라",
         "spec": "1식",
-        "prev": 102,
-        "today": 1,
-        "cum": 103
+        "prev": 100,
+        "today": 0,
+        "cum": 100
       }
     ],
     "equipment": [
       {
         "type": "D/Z",
-        "prev": 565,
+        "prev": 574,
         "today": 0,
-        "cum": 565
+        "cum": 574
       },
       {
         "type": "B/H",
-        "prev": 1604,
-        "today": 3,
-        "cum": 1607
+        "prev": 1610,
+        "today": 0,
+        "cum": 1610
       },
       {
         "type": "D/T",
-        "prev": 1614,
+        "prev": 1641,
         "today": 0,
-        "cum": 1614
+        "cum": 1641
       },
       {
         "type": "암롤(22t)",
@@ -89689,15 +89697,15 @@ let DAILY_REPORTS = {
       },
       {
         "type": "크로라드릴",
-        "prev": 195,
+        "prev": 198,
         "today": 0,
-        "cum": 195
+        "cum": 198
       },
       {
         "type": "살수차",
-        "prev": 188,
+        "prev": 189,
         "today": 0,
-        "cum": 188
+        "cum": 189
       },
       {
         "type": "오거",
@@ -89707,9 +89715,9 @@ let DAILY_REPORTS = {
       },
       {
         "type": "카고크레인",
-        "prev": 9,
+        "prev": 10,
         "today": 0,
-        "cum": 9
+        "cum": 10
       },
       {
         "type": "고소작업차",
@@ -89725,25 +89733,25 @@ let DAILY_REPORTS = {
       },
       {
         "type": "그레이더",
-        "prev": 51,
+        "prev": 52,
         "today": 0,
-        "cum": 51
+        "cum": 52
       },
       {
         "type": "진동로라",
-        "prev": 102,
-        "today": 1,
-        "cum": 103
+        "prev": 100,
+        "today": 0,
+        "cum": 100
       }
     ],
     "equipment_total": {
-      "prev": 4451,
-      "today": 4,
-      "cum": 4455
+      "prev": 4497,
+      "today": 0,
+      "cum": 4497
     },
     "item_actuals": {
       "토공": {
-        "cum": 20241112869,
+        "cum": 20241279115,
         "total": 104325080885,
         "pct": 19.4
       },
@@ -89793,14 +89801,14 @@ let DAILY_REPORTS = {
         "pct": 0.0
       },
       "부대공": {
-        "cum": 279650954,
+        "cum": 280001954,
         "total": 3806661020,
-        "pct": 7.35
+        "pct": 7.36
       },
       "폐기물처리용역": {
-        "cum": 180108876,
+        "cum": 187254340,
         "total": 1113009593,
-        "pct": 16.18
+        "pct": 16.82
       }
     }
   },
@@ -89810,7 +89818,7 @@ let DAILY_REPORTS = {
     "progress": {
       "plan": 9.59,
       "actual": 13.55,
-      "diff": 141.31
+      "diff": 141.32
     },
     "earth": {
       "토사": {
@@ -89829,16 +89837,16 @@ let DAILY_REPORTS = {
       },
       "발파암깎기": {
         "design": 3794908,
-        "prev": 882694,
+        "prev": 882702,
         "today": 0,
-        "cum": 882694,
+        "cum": 882702,
         "start": "2025-04-05"
       },
       "흙쌓기(성토)": {
         "design": 7742307,
-        "prev": 1580040.919999999,
+        "prev": 1580051.159999999,
         "today": 0,
-        "cum": 1580040.919999999,
+        "cum": 1580051.159999999,
         "start": "2025-02-01"
       }
     },
@@ -89924,21 +89932,21 @@ let DAILY_REPORTS = {
     "personnel": [
       {
         "role": "직    원",
-        "prev": 5073,
+        "prev": 5097,
         "today": 0,
-        "cum": 5073
+        "cum": 5097
       },
       {
         "role": "하도급직원",
-        "prev": 190,
+        "prev": 192,
         "today": 0,
-        "cum": 190
+        "cum": 192
       },
       {
         "role": "작업반장",
-        "prev": 231,
+        "prev": 233,
         "today": 0,
-        "cum": 231
+        "cum": 233
       },
       {
         "role": "보통인부",
@@ -89978,9 +89986,9 @@ let DAILY_REPORTS = {
       },
       {
         "role": "신 호 수",
-        "prev": 549,
+        "prev": 558,
         "today": 0,
-        "cum": 549
+        "cum": 558
       },
       {
         "role": "조 적 공",
@@ -89990,9 +89998,9 @@ let DAILY_REPORTS = {
       },
       {
         "role": "법면보호공",
-        "prev": 40,
+        "prev": 45,
         "today": 0,
-        "cum": 40
+        "cum": 45
       },
       {
         "role": "상수도공",
@@ -90062,92 +90070,92 @@ let DAILY_REPORTS = {
       },
       {
         "role": "화약주임",
-        "prev": 80,
+        "prev": 81,
         "today": 0,
-        "cum": 80
+        "cum": 81
       },
       {
         "role": "장약공",
-        "prev": 105,
+        "prev": 108,
         "today": 0,
-        "cum": 105
+        "cum": 108
       }
     ],
     "personnel_total": {
-      "prev": 6612,
+      "prev": 6658,
       "today": 0,
-      "cum": 6612
+      "cum": 6658
     },
     "equipment_detail": [
       {
         "type": "D/Z",
         "spec": "D1",
-        "prev": 107,
+        "prev": 108,
         "today": 0,
-        "cum": 107
+        "cum": 108
       },
       {
         "type": "D/Z",
         "spec": "3K",
-        "prev": 41,
-        "today": 0,
-        "cum": 41
-      },
-      {
-        "type": "D/Z",
-        "spec": "5K",
-        "prev": 121,
-        "today": 0,
-        "cum": 121
-      },
-      {
-        "type": "D/Z",
-        "spec": "6H",
-        "prev": 58,
-        "today": 0,
-        "cum": 58
-      },
-      {
-        "type": "D/Z",
-        "spec": "10N",
         "prev": 42,
         "today": 0,
         "cum": 42
       },
       {
         "type": "D/Z",
-        "spec": "11N",
-        "prev": 25,
+        "spec": "5K",
+        "prev": 123,
         "today": 0,
-        "cum": 25
+        "cum": 123
+      },
+      {
+        "type": "D/Z",
+        "spec": "6H",
+        "prev": 59,
+        "today": 0,
+        "cum": 59
+      },
+      {
+        "type": "D/Z",
+        "spec": "10N",
+        "prev": 43,
+        "today": 0,
+        "cum": 43
+      },
+      {
+        "type": "D/Z",
+        "spec": "11N",
+        "prev": 26,
+        "today": 0,
+        "cum": 26
       },
       {
         "type": "D/Z",
         "spec": "11R",
-        "prev": 52,
+        "prev": 53,
         "today": 0,
-        "cum": 52
+        "cum": 53
       },
       {
         "type": "D/Z",
         "spec": "11T",
-        "prev": 119,
+        "prev": 120,
         "today": 0,
-        "cum": 119
+        "cum": 120
       },
       {
         "type": "B/H",
         "spec": "0.2",
-        "prev": 285,
-        "today": 3,
-        "cum": 288
+        "prev": 273,
+        "today": 0,
+        "cum": 273
       },
       {
         "type": "B/H",
         "spec": "0.6",
-        "prev": 262,
+        "prev": 264,
         "today": 0,
-        "cum": 262
+        "cum": 264
       },
       {
         "type": "B/H",
@@ -90159,51 +90167,51 @@ let DAILY_REPORTS = {
       {
         "type": "B/H",
         "spec": "1",
-        "prev": 375,
+        "prev": 379,
         "today": 0,
-        "cum": 375
+        "cum": 379
       },
       {
         "type": "B/H",
         "spec": "380(1.8)",
-        "prev": 111,
+        "prev": 112,
         "today": 0,
-        "cum": 111
+        "cum": 112
       },
       {
         "type": "B/H",
         "spec": "400(1.8)",
-        "prev": 44,
+        "prev": 45,
         "today": 0,
-        "cum": 44
+        "cum": 45
       },
       {
         "type": "B/H",
         "spec": "480(2.4)",
-        "prev": 184,
+        "prev": 189,
         "today": 0,
-        "cum": 184
+        "cum": 189
       },
       {
         "type": "B/H",
         "spec": "500(2.4)",
-        "prev": 275,
+        "prev": 277,
         "today": 0,
-        "cum": 275
+        "cum": 277
       },
       {
         "type": "D/T",
         "spec": "15t",
-        "prev": 722,
+        "prev": 731,
         "today": 0,
-        "cum": 722
+        "cum": 731
       },
       {
         "type": "D/T",
         "spec": "25t",
-        "prev": 892,
+        "prev": 910,
         "today": 0,
-        "cum": 892
+        "cum": 910
       },
       {
         "type": "암롤(22t)",
@@ -90215,16 +90223,16 @@ let DAILY_REPORTS = {
       {
         "type": "크로라드릴",
         "spec": "1식",
-        "prev": 195,
+        "prev": 198,
         "today": 0,
-        "cum": 195
+        "cum": 198
       },
       {
         "type": "살수차",
         "spec": "1식",
-        "prev": 188,
+        "prev": 189,
         "today": 0,
-        "cum": 188
+        "cum": 189
       },
       {
         "type": "오거",
@@ -90236,9 +90244,9 @@ let DAILY_REPORTS = {
       {
         "type": "카고크레인",
         "spec": "3.5T",
-        "prev": 9,
+        "prev": 10,
         "today": 0,
-        "cum": 9
+        "cum": 10
       },
       {
         "type": "고소작업차",
@@ -90257,36 +90265,36 @@ let DAILY_REPORTS = {
       {
         "type": "그레이더",
         "spec": "1식",
-        "prev": 51,
+        "prev": 52,
         "today": 0,
-        "cum": 51
+        "cum": 52
       },
       {
         "type": "진동로라",
         "spec": "1식",
-        "prev": 103,
-        "today": 1,
-        "cum": 104
+        "prev": 100,
+        "today": 0,
+        "cum": 100
       }
     ],
     "equipment": [
       {
         "type": "D/Z",
-        "prev": 565,
+        "prev": 574,
         "today": 0,
-        "cum": 565
+        "cum": 574
       },
       {
         "type": "B/H",
-        "prev": 1607,
-        "today": 3,
+        "prev": 1610,
+        "today": 0,
         "cum": 1610
       },
       {
         "type": "D/T",
-        "prev": 1614,
+        "prev": 1641,
         "today": 0,
-        "cum": 1614
+        "cum": 1641
       },
       {
         "type": "암롤(22t)",
@@ -90296,15 +90304,15 @@ let DAILY_REPORTS = {
       },
       {
         "type": "크로라드릴",
-        "prev": 195,
+        "prev": 198,
         "today": 0,
-        "cum": 195
+        "cum": 198
       },
       {
         "type": "살수차",
-        "prev": 188,
+        "prev": 189,
         "today": 0,
-        "cum": 188
+        "cum": 189
       },
       {
         "type": "오거",
@@ -90314,9 +90322,9 @@ let DAILY_REPORTS = {
       },
       {
         "type": "카고크레인",
-        "prev": 9,
+        "prev": 10,
         "today": 0,
-        "cum": 9
+        "cum": 10
       },
       {
         "type": "고소작업차",
@@ -90332,25 +90340,25 @@ let DAILY_REPORTS = {
       },
       {
         "type": "그레이더",
-        "prev": 51,
+        "prev": 52,
         "today": 0,
-        "cum": 51
+        "cum": 52
       },
       {
         "type": "진동로라",
-        "prev": 103,
-        "today": 1,
-        "cum": 104
+        "prev": 100,
+        "today": 0,
+        "cum": 100
       }
     ],
     "equipment_total": {
-      "prev": 4455,
-      "today": 4,
-      "cum": 4459
+      "prev": 4497,
+      "today": 0,
+      "cum": 4497
     },
     "item_actuals": {
       "토공": {
-        "cum": 20241112869,
+        "cum": 20241279115,
         "total": 104325080885,
         "pct": 19.4
       },
@@ -90400,14 +90408,14 @@ let DAILY_REPORTS = {
         "pct": 0.0
       },
       "부대공": {
-        "cum": 280110169,
+        "cum": 280461169,
         "total": 3806661020,
-        "pct": 7.36
+        "pct": 7.37
       },
       "폐기물처리용역": {
-        "cum": 180108876,
+        "cum": 187254340,
         "total": 1113009593,
-        "pct": 16.18
+        "pct": 16.82
       }
     }
   },
@@ -90417,7 +90425,7 @@ let DAILY_REPORTS = {
     "progress": {
       "plan": 9.66,
       "actual": 13.55,
-      "diff": 140.27
+      "diff": 140.28
     },
     "earth": {
       "토사": {
@@ -90436,16 +90444,16 @@ let DAILY_REPORTS = {
       },
       "발파암깎기": {
         "design": 3794908,
-        "prev": 882694,
+        "prev": 882702,
         "today": 0,
-        "cum": 882694,
+        "cum": 882702,
         "start": "2025-04-05"
       },
       "흙쌓기(성토)": {
         "design": 7742307,
-        "prev": 1580040.919999999,
+        "prev": 1580051.159999999,
         "today": 0,
-        "cum": 1580040.919999999,
+        "cum": 1580051.159999999,
         "start": "2025-02-01"
       }
     },
@@ -90527,21 +90535,21 @@ let DAILY_REPORTS = {
     "personnel": [
       {
         "role": "직    원",
-        "prev": 5073,
+        "prev": 5097,
         "today": 0,
-        "cum": 5073
+        "cum": 5097
       },
       {
         "role": "하도급직원",
-        "prev": 190,
+        "prev": 192,
         "today": 0,
-        "cum": 190
+        "cum": 192
       },
       {
         "role": "작업반장",
-        "prev": 231,
+        "prev": 233,
         "today": 0,
-        "cum": 231
+        "cum": 233
       },
       {
         "role": "보통인부",
@@ -90581,9 +90589,9 @@ let DAILY_REPORTS = {
       },
       {
         "role": "신 호 수",
-        "prev": 549,
+        "prev": 558,
         "today": 0,
-        "cum": 549
+        "cum": 558
       },
       {
         "role": "조 적 공",
@@ -90593,9 +90601,9 @@ let DAILY_REPORTS = {
       },
       {
         "role": "법면보호공",
-        "prev": 40,
+        "prev": 45,
         "today": 0,
-        "cum": 40
+        "cum": 45
       },
       {
         "role": "상수도공",
@@ -90665,92 +90673,92 @@ let DAILY_REPORTS = {
       },
       {
         "role": "화약주임",
-        "prev": 80,
+        "prev": 81,
         "today": 0,
-        "cum": 80
+        "cum": 81
       },
       {
         "role": "장약공",
-        "prev": 105,
+        "prev": 108,
         "today": 0,
-        "cum": 105
+        "cum": 108
       }
     ],
     "personnel_total": {
-      "prev": 6612,
+      "prev": 6658,
       "today": 0,
-      "cum": 6612
+      "cum": 6658
     },
     "equipment_detail": [
       {
         "type": "D/Z",
         "spec": "D1",
-        "prev": 107,
+        "prev": 108,
         "today": 0,
-        "cum": 107
+        "cum": 108
       },
       {
         "type": "D/Z",
         "spec": "3K",
-        "prev": 41,
-        "today": 0,
-        "cum": 41
-      },
-      {
-        "type": "D/Z",
-        "spec": "5K",
-        "prev": 121,
-        "today": 0,
-        "cum": 121
-      },
-      {
-        "type": "D/Z",
-        "spec": "6H",
-        "prev": 58,
-        "today": 0,
-        "cum": 58
-      },
-      {
-        "type": "D/Z",
-        "spec": "10N",
         "prev": 42,
         "today": 0,
         "cum": 42
       },
       {
         "type": "D/Z",
-        "spec": "11N",
-        "prev": 25,
+        "spec": "5K",
+        "prev": 123,
         "today": 0,
-        "cum": 25
+        "cum": 123
+      },
+      {
+        "type": "D/Z",
+        "spec": "6H",
+        "prev": 59,
+        "today": 0,
+        "cum": 59
+      },
+      {
+        "type": "D/Z",
+        "spec": "10N",
+        "prev": 43,
+        "today": 0,
+        "cum": 43
+      },
+      {
+        "type": "D/Z",
+        "spec": "11N",
+        "prev": 26,
+        "today": 0,
+        "cum": 26
       },
       {
         "type": "D/Z",
         "spec": "11R",
-        "prev": 52,
+        "prev": 53,
         "today": 0,
-        "cum": 52
+        "cum": 53
       },
       {
         "type": "D/Z",
         "spec": "11T",
-        "prev": 119,
+        "prev": 120,
         "today": 0,
-        "cum": 119
+        "cum": 120
       },
       {
         "type": "B/H",
         "spec": "0.2",
-        "prev": 288,
-        "today": 3,
-        "cum": 291
+        "prev": 273,
+        "today": 0,
+        "cum": 273
       },
       {
         "type": "B/H",
         "spec": "0.6",
-        "prev": 262,
+        "prev": 264,
         "today": 0,
-        "cum": 262
+        "cum": 264
       },
       {
         "type": "B/H",
@@ -90762,51 +90770,51 @@ let DAILY_REPORTS = {
       {
         "type": "B/H",
         "spec": "1",
-        "prev": 375,
+        "prev": 379,
         "today": 0,
-        "cum": 375
+        "cum": 379
       },
       {
         "type": "B/H",
         "spec": "380(1.8)",
-        "prev": 111,
+        "prev": 112,
         "today": 0,
-        "cum": 111
+        "cum": 112
       },
       {
         "type": "B/H",
         "spec": "400(1.8)",
-        "prev": 44,
+        "prev": 45,
         "today": 0,
-        "cum": 44
+        "cum": 45
       },
       {
         "type": "B/H",
         "spec": "480(2.4)",
-        "prev": 184,
+        "prev": 189,
         "today": 0,
-        "cum": 184
+        "cum": 189
       },
       {
         "type": "B/H",
         "spec": "500(2.4)",
-        "prev": 275,
+        "prev": 277,
         "today": 0,
-        "cum": 275
+        "cum": 277
       },
       {
         "type": "D/T",
         "spec": "15t",
-        "prev": 722,
+        "prev": 731,
         "today": 0,
-        "cum": 722
+        "cum": 731
       },
       {
         "type": "D/T",
         "spec": "25t",
-        "prev": 892,
+        "prev": 910,
         "today": 0,
-        "cum": 892
+        "cum": 910
       },
       {
         "type": "암롤(22t)",
@@ -90818,16 +90826,16 @@ let DAILY_REPORTS = {
       {
         "type": "크로라드릴",
         "spec": "1식",
-        "prev": 195,
+        "prev": 198,
         "today": 0,
-        "cum": 195
+        "cum": 198
       },
       {
         "type": "살수차",
         "spec": "1식",
-        "prev": 188,
+        "prev": 189,
         "today": 0,
-        "cum": 188
+        "cum": 189
       },
       {
         "type": "오거",
@@ -90839,9 +90847,9 @@ let DAILY_REPORTS = {
       {
         "type": "카고크레인",
         "spec": "3.5T",
-        "prev": 9,
+        "prev": 10,
         "today": 0,
-        "cum": 9
+        "cum": 10
       },
       {
         "type": "고소작업차",
@@ -90860,36 +90868,36 @@ let DAILY_REPORTS = {
       {
         "type": "그레이더",
         "spec": "1식",
-        "prev": 51,
+        "prev": 52,
         "today": 0,
-        "cum": 51
+        "cum": 52
       },
       {
         "type": "진동로라",
         "spec": "1식",
-        "prev": 104,
-        "today": 1,
-        "cum": 105
+        "prev": 100,
+        "today": 0,
+        "cum": 100
       }
     ],
     "equipment": [
       {
         "type": "D/Z",
-        "prev": 565,
+        "prev": 574,
         "today": 0,
-        "cum": 565
+        "cum": 574
       },
       {
         "type": "B/H",
         "prev": 1610,
-        "today": 3,
-        "cum": 1613
+        "today": 0,
+        "cum": 1610
       },
       {
         "type": "D/T",
-        "prev": 1614,
+        "prev": 1641,
         "today": 0,
-        "cum": 1614
+        "cum": 1641
       },
       {
         "type": "암롤(22t)",
@@ -90899,15 +90907,15 @@ let DAILY_REPORTS = {
       },
       {
         "type": "크로라드릴",
-        "prev": 195,
+        "prev": 198,
         "today": 0,
-        "cum": 195
+        "cum": 198
       },
       {
         "type": "살수차",
-        "prev": 188,
+        "prev": 189,
         "today": 0,
-        "cum": 188
+        "cum": 189
       },
       {
         "type": "오거",
@@ -90917,9 +90925,9 @@ let DAILY_REPORTS = {
       },
       {
         "type": "카고크레인",
-        "prev": 9,
+        "prev": 10,
         "today": 0,
-        "cum": 9
+        "cum": 10
       },
       {
         "type": "고소작업차",
@@ -90935,25 +90943,25 @@ let DAILY_REPORTS = {
       },
       {
         "type": "그레이더",
-        "prev": 51,
+        "prev": 52,
         "today": 0,
-        "cum": 51
+        "cum": 52
       },
       {
         "type": "진동로라",
-        "prev": 104,
-        "today": 1,
-        "cum": 105
+        "prev": 100,
+        "today": 0,
+        "cum": 100
       }
     ],
     "equipment_total": {
-      "prev": 4459,
-      "today": 4,
-      "cum": 4463
+      "prev": 4497,
+      "today": 0,
+      "cum": 4497
     },
     "item_actuals": {
       "토공": {
-        "cum": 20241112869,
+        "cum": 20241279115,
         "total": 104325080885,
         "pct": 19.4
       },
@@ -91003,14 +91011,14 @@ let DAILY_REPORTS = {
         "pct": 0.0
       },
       "부대공": {
-        "cum": 280569384,
+        "cum": 280920384,
         "total": 3806661020,
-        "pct": 7.37
+        "pct": 7.38
       },
       "폐기물처리용역": {
-        "cum": 180108876,
+        "cum": 187254340,
         "total": 1113009593,
-        "pct": 16.18
+        "pct": 16.82
       }
     }
   },
@@ -91039,16 +91047,16 @@ let DAILY_REPORTS = {
       },
       "발파암깎기": {
         "design": 3794908,
-        "prev": 882694,
+        "prev": 882702,
         "today": 0,
-        "cum": 882694,
+        "cum": 882702,
         "start": "2025-04-05"
       },
       "흙쌓기(성토)": {
         "design": 7742307,
-        "prev": 1580040.919999999,
+        "prev": 1580051.159999999,
         "today": 0,
-        "cum": 1580040.919999999,
+        "cum": 1580051.159999999,
         "start": "2025-02-01"
       }
     },
@@ -91129,21 +91137,21 @@ let DAILY_REPORTS = {
     "personnel": [
       {
         "role": "직    원",
-        "prev": 5073,
+        "prev": 5097,
         "today": 0,
-        "cum": 5073
+        "cum": 5097
       },
       {
         "role": "하도급직원",
-        "prev": 190,
+        "prev": 192,
         "today": 0,
-        "cum": 190
+        "cum": 192
       },
       {
         "role": "작업반장",
-        "prev": 231,
+        "prev": 233,
         "today": 0,
-        "cum": 231
+        "cum": 233
       },
       {
         "role": "보통인부",
@@ -91183,9 +91191,9 @@ let DAILY_REPORTS = {
       },
       {
         "role": "신 호 수",
-        "prev": 549,
+        "prev": 558,
         "today": 0,
-        "cum": 549
+        "cum": 558
       },
       {
         "role": "조 적 공",
@@ -91195,9 +91203,9 @@ let DAILY_REPORTS = {
       },
       {
         "role": "법면보호공",
-        "prev": 40,
+        "prev": 45,
         "today": 0,
-        "cum": 40
+        "cum": 45
       },
       {
         "role": "상수도공",
@@ -91267,92 +91275,92 @@ let DAILY_REPORTS = {
       },
       {
         "role": "화약주임",
-        "prev": 80,
+        "prev": 81,
         "today": 0,
-        "cum": 80
+        "cum": 81
       },
       {
         "role": "장약공",
-        "prev": 105,
+        "prev": 108,
         "today": 0,
-        "cum": 105
+        "cum": 108
       }
     ],
     "personnel_total": {
-      "prev": 6612,
+      "prev": 6658,
       "today": 0,
-      "cum": 6612
+      "cum": 6658
     },
     "equipment_detail": [
       {
         "type": "D/Z",
         "spec": "D1",
-        "prev": 107,
+        "prev": 108,
         "today": 0,
-        "cum": 107
+        "cum": 108
       },
       {
         "type": "D/Z",
         "spec": "3K",
-        "prev": 41,
-        "today": 0,
-        "cum": 41
-      },
-      {
-        "type": "D/Z",
-        "spec": "5K",
-        "prev": 121,
-        "today": 0,
-        "cum": 121
-      },
-      {
-        "type": "D/Z",
-        "spec": "6H",
-        "prev": 58,
-        "today": 0,
-        "cum": 58
-      },
-      {
-        "type": "D/Z",
-        "spec": "10N",
         "prev": 42,
         "today": 0,
         "cum": 42
       },
       {
         "type": "D/Z",
-        "spec": "11N",
-        "prev": 25,
+        "spec": "5K",
+        "prev": 123,
         "today": 0,
-        "cum": 25
+        "cum": 123
+      },
+      {
+        "type": "D/Z",
+        "spec": "6H",
+        "prev": 59,
+        "today": 0,
+        "cum": 59
+      },
+      {
+        "type": "D/Z",
+        "spec": "10N",
+        "prev": 43,
+        "today": 0,
+        "cum": 43
+      },
+      {
+        "type": "D/Z",
+        "spec": "11N",
+        "prev": 26,
+        "today": 0,
+        "cum": 26
       },
       {
         "type": "D/Z",
         "spec": "11R",
-        "prev": 52,
+        "prev": 53,
         "today": 0,
-        "cum": 52
+        "cum": 53
       },
       {
         "type": "D/Z",
         "spec": "11T",
-        "prev": 119,
+        "prev": 120,
         "today": 0,
-        "cum": 119
+        "cum": 120
       },
       {
         "type": "B/H",
         "spec": "0.2",
-        "prev": 291,
-        "today": 3,
-        "cum": 294
+        "prev": 273,
+        "today": 0,
+        "cum": 273
       },
       {
         "type": "B/H",
         "spec": "0.6",
-        "prev": 262,
+        "prev": 264,
         "today": 0,
-        "cum": 262
+        "cum": 264
       },
       {
         "type": "B/H",
@@ -91364,51 +91372,51 @@ let DAILY_REPORTS = {
       {
         "type": "B/H",
         "spec": "1",
-        "prev": 375,
+        "prev": 379,
         "today": 0,
-        "cum": 375
+        "cum": 379
       },
       {
         "type": "B/H",
         "spec": "380(1.8)",
-        "prev": 111,
+        "prev": 112,
         "today": 0,
-        "cum": 111
+        "cum": 112
       },
       {
         "type": "B/H",
         "spec": "400(1.8)",
-        "prev": 44,
+        "prev": 45,
         "today": 0,
-        "cum": 44
+        "cum": 45
       },
       {
         "type": "B/H",
         "spec": "480(2.4)",
-        "prev": 184,
+        "prev": 189,
         "today": 0,
-        "cum": 184
+        "cum": 189
       },
       {
         "type": "B/H",
         "spec": "500(2.4)",
-        "prev": 275,
+        "prev": 277,
         "today": 0,
-        "cum": 275
+        "cum": 277
       },
       {
         "type": "D/T",
         "spec": "15t",
-        "prev": 722,
+        "prev": 731,
         "today": 0,
-        "cum": 722
+        "cum": 731
       },
       {
         "type": "D/T",
         "spec": "25t",
-        "prev": 892,
+        "prev": 910,
         "today": 0,
-        "cum": 892
+        "cum": 910
       },
       {
         "type": "암롤(22t)",
@@ -91420,16 +91428,16 @@ let DAILY_REPORTS = {
       {
         "type": "크로라드릴",
         "spec": "1식",
-        "prev": 195,
+        "prev": 198,
         "today": 0,
-        "cum": 195
+        "cum": 198
       },
       {
         "type": "살수차",
         "spec": "1식",
-        "prev": 188,
+        "prev": 189,
         "today": 0,
-        "cum": 188
+        "cum": 189
       },
       {
         "type": "오거",
@@ -91441,9 +91449,9 @@ let DAILY_REPORTS = {
       {
         "type": "카고크레인",
         "spec": "3.5T",
-        "prev": 9,
+        "prev": 10,
         "today": 0,
-        "cum": 9
+        "cum": 10
       },
       {
         "type": "고소작업차",
@@ -91462,36 +91470,36 @@ let DAILY_REPORTS = {
       {
         "type": "그레이더",
         "spec": "1식",
-        "prev": 51,
+        "prev": 52,
         "today": 0,
-        "cum": 51
+        "cum": 52
       },
       {
         "type": "진동로라",
         "spec": "1식",
-        "prev": 105,
-        "today": 1,
-        "cum": 106
+        "prev": 100,
+        "today": 0,
+        "cum": 100
       }
     ],
     "equipment": [
       {
         "type": "D/Z",
-        "prev": 565,
+        "prev": 574,
         "today": 0,
-        "cum": 565
+        "cum": 574
       },
       {
         "type": "B/H",
-        "prev": 1613,
-        "today": 3,
-        "cum": 1616
+        "prev": 1610,
+        "today": 0,
+        "cum": 1610
       },
       {
         "type": "D/T",
-        "prev": 1614,
+        "prev": 1641,
         "today": 0,
-        "cum": 1614
+        "cum": 1641
       },
       {
         "type": "암롤(22t)",
@@ -91501,15 +91509,15 @@ let DAILY_REPORTS = {
       },
       {
         "type": "크로라드릴",
-        "prev": 195,
+        "prev": 198,
         "today": 0,
-        "cum": 195
+        "cum": 198
       },
       {
         "type": "살수차",
-        "prev": 188,
+        "prev": 189,
         "today": 0,
-        "cum": 188
+        "cum": 189
       },
       {
         "type": "오거",
@@ -91519,9 +91527,9 @@ let DAILY_REPORTS = {
       },
       {
         "type": "카고크레인",
-        "prev": 9,
+        "prev": 10,
         "today": 0,
-        "cum": 9
+        "cum": 10
       },
       {
         "type": "고소작업차",
@@ -91537,25 +91545,25 @@ let DAILY_REPORTS = {
       },
       {
         "type": "그레이더",
-        "prev": 51,
+        "prev": 52,
         "today": 0,
-        "cum": 51
+        "cum": 52
       },
       {
         "type": "진동로라",
-        "prev": 105,
-        "today": 1,
-        "cum": 106
+        "prev": 100,
+        "today": 0,
+        "cum": 100
       }
     ],
     "equipment_total": {
-      "prev": 4463,
-      "today": 4,
-      "cum": 4467
+      "prev": 4497,
+      "today": 0,
+      "cum": 4497
     },
     "item_actuals": {
       "토공": {
-        "cum": 20241112869,
+        "cum": 20241279115,
         "total": 104325080885,
         "pct": 19.4
       },
@@ -91605,14 +91613,14 @@ let DAILY_REPORTS = {
         "pct": 0.0
       },
       "부대공": {
-        "cum": 281028599,
+        "cum": 281379599,
         "total": 3806661020,
-        "pct": 7.38
+        "pct": 7.39
       },
       "폐기물처리용역": {
-        "cum": 180108876,
+        "cum": 187254340,
         "total": 1113009593,
-        "pct": 16.18
+        "pct": 16.82
       }
     }
   },
@@ -91641,16 +91649,16 @@ let DAILY_REPORTS = {
       },
       "발파암깎기": {
         "design": 3794908,
-        "prev": 882694,
+        "prev": 882702,
         "today": 0,
-        "cum": 882694,
+        "cum": 882702,
         "start": "2025-04-05"
       },
       "흙쌓기(성토)": {
         "design": 7742307,
-        "prev": 1580040.919999999,
+        "prev": 1580051.159999999,
         "today": 0,
-        "cum": 1580040.919999999,
+        "cum": 1580051.159999999,
         "start": "2025-02-01"
       }
     },
@@ -91710,21 +91718,21 @@ let DAILY_REPORTS = {
     "personnel": [
       {
         "role": "직    원",
-        "prev": 5073,
+        "prev": 5097,
         "today": 0,
-        "cum": 5073
+        "cum": 5097
       },
       {
         "role": "하도급직원",
-        "prev": 190,
+        "prev": 192,
         "today": 0,
-        "cum": 190
+        "cum": 192
       },
       {
         "role": "작업반장",
-        "prev": 231,
+        "prev": 233,
         "today": 0,
-        "cum": 231
+        "cum": 233
       },
       {
         "role": "보통인부",
@@ -91764,9 +91772,9 @@ let DAILY_REPORTS = {
       },
       {
         "role": "신 호 수",
-        "prev": 549,
+        "prev": 558,
         "today": 0,
-        "cum": 549
+        "cum": 558
       },
       {
         "role": "조 적 공",
@@ -91776,9 +91784,9 @@ let DAILY_REPORTS = {
       },
       {
         "role": "법면보호공",
-        "prev": 40,
+        "prev": 45,
         "today": 0,
-        "cum": 40
+        "cum": 45
       },
       {
         "role": "상수도공",
@@ -91848,92 +91856,92 @@ let DAILY_REPORTS = {
       },
       {
         "role": "화약주임",
-        "prev": 80,
+        "prev": 81,
         "today": 0,
-        "cum": 80
+        "cum": 81
       },
       {
         "role": "장약공",
-        "prev": 105,
+        "prev": 108,
         "today": 0,
-        "cum": 105
+        "cum": 108
       }
     ],
     "personnel_total": {
-      "prev": 6612,
+      "prev": 6658,
       "today": 0,
-      "cum": 6612
+      "cum": 6658
     },
     "equipment_detail": [
       {
         "type": "D/Z",
         "spec": "D1",
-        "prev": 107,
+        "prev": 108,
         "today": 0,
-        "cum": 107
+        "cum": 108
       },
       {
         "type": "D/Z",
         "spec": "3K",
-        "prev": 41,
-        "today": 0,
-        "cum": 41
-      },
-      {
-        "type": "D/Z",
-        "spec": "5K",
-        "prev": 121,
-        "today": 0,
-        "cum": 121
-      },
-      {
-        "type": "D/Z",
-        "spec": "6H",
-        "prev": 58,
-        "today": 0,
-        "cum": 58
-      },
-      {
-        "type": "D/Z",
-        "spec": "10N",
         "prev": 42,
         "today": 0,
         "cum": 42
       },
       {
         "type": "D/Z",
-        "spec": "11N",
-        "prev": 25,
+        "spec": "5K",
+        "prev": 123,
         "today": 0,
-        "cum": 25
+        "cum": 123
+      },
+      {
+        "type": "D/Z",
+        "spec": "6H",
+        "prev": 59,
+        "today": 0,
+        "cum": 59
+      },
+      {
+        "type": "D/Z",
+        "spec": "10N",
+        "prev": 43,
+        "today": 0,
+        "cum": 43
+      },
+      {
+        "type": "D/Z",
+        "spec": "11N",
+        "prev": 26,
+        "today": 0,
+        "cum": 26
       },
       {
         "type": "D/Z",
         "spec": "11R",
-        "prev": 52,
+        "prev": 53,
         "today": 0,
-        "cum": 52
+        "cum": 53
       },
       {
         "type": "D/Z",
         "spec": "11T",
-        "prev": 119,
+        "prev": 120,
         "today": 0,
-        "cum": 119
+        "cum": 120
       },
       {
         "type": "B/H",
         "spec": "0.2",
-        "prev": 294,
-        "today": 3,
-        "cum": 297
+        "prev": 273,
+        "today": 0,
+        "cum": 273
       },
       {
         "type": "B/H",
         "spec": "0.6",
-        "prev": 262,
+        "prev": 264,
         "today": 0,
-        "cum": 262
+        "cum": 264
       },
       {
         "type": "B/H",
@@ -91945,51 +91953,51 @@ let DAILY_REPORTS = {
       {
         "type": "B/H",
         "spec": "1",
-        "prev": 375,
+        "prev": 379,
         "today": 0,
-        "cum": 375
+        "cum": 379
       },
       {
         "type": "B/H",
         "spec": "380(1.8)",
-        "prev": 111,
+        "prev": 112,
         "today": 0,
-        "cum": 111
+        "cum": 112
       },
       {
         "type": "B/H",
         "spec": "400(1.8)",
-        "prev": 44,
+        "prev": 45,
         "today": 0,
-        "cum": 44
+        "cum": 45
       },
       {
         "type": "B/H",
         "spec": "480(2.4)",
-        "prev": 184,
+        "prev": 189,
         "today": 0,
-        "cum": 184
+        "cum": 189
       },
       {
         "type": "B/H",
         "spec": "500(2.4)",
-        "prev": 275,
+        "prev": 277,
         "today": 0,
-        "cum": 275
+        "cum": 277
       },
       {
         "type": "D/T",
         "spec": "15t",
-        "prev": 722,
+        "prev": 731,
         "today": 0,
-        "cum": 722
+        "cum": 731
       },
       {
         "type": "D/T",
         "spec": "25t",
-        "prev": 892,
+        "prev": 910,
         "today": 0,
-        "cum": 892
+        "cum": 910
       },
       {
         "type": "암롤(22t)",
@@ -92001,16 +92009,16 @@ let DAILY_REPORTS = {
       {
         "type": "크로라드릴",
         "spec": "1식",
-        "prev": 195,
+        "prev": 198,
         "today": 0,
-        "cum": 195
+        "cum": 198
       },
       {
         "type": "살수차",
         "spec": "1식",
-        "prev": 188,
+        "prev": 189,
         "today": 0,
-        "cum": 188
+        "cum": 189
       },
       {
         "type": "오거",
@@ -92022,9 +92030,9 @@ let DAILY_REPORTS = {
       {
         "type": "카고크레인",
         "spec": "3.5T",
-        "prev": 9,
+        "prev": 10,
         "today": 0,
-        "cum": 9
+        "cum": 10
       },
       {
         "type": "고소작업차",
@@ -92043,36 +92051,36 @@ let DAILY_REPORTS = {
       {
         "type": "그레이더",
         "spec": "1식",
-        "prev": 51,
+        "prev": 52,
         "today": 0,
-        "cum": 51
+        "cum": 52
       },
       {
         "type": "진동로라",
         "spec": "1식",
-        "prev": 106,
-        "today": 1,
-        "cum": 107
+        "prev": 100,
+        "today": 0,
+        "cum": 100
       }
     ],
     "equipment": [
       {
         "type": "D/Z",
-        "prev": 565,
+        "prev": 574,
         "today": 0,
-        "cum": 565
+        "cum": 574
       },
       {
         "type": "B/H",
-        "prev": 1616,
-        "today": 3,
-        "cum": 1619
+        "prev": 1610,
+        "today": 0,
+        "cum": 1610
       },
       {
         "type": "D/T",
-        "prev": 1614,
+        "prev": 1641,
         "today": 0,
-        "cum": 1614
+        "cum": 1641
       },
       {
         "type": "암롤(22t)",
@@ -92082,15 +92090,15 @@ let DAILY_REPORTS = {
       },
       {
         "type": "크로라드릴",
-        "prev": 195,
+        "prev": 198,
         "today": 0,
-        "cum": 195
+        "cum": 198
       },
       {
         "type": "살수차",
-        "prev": 188,
+        "prev": 189,
         "today": 0,
-        "cum": 188
+        "cum": 189
       },
       {
         "type": "오거",
@@ -92100,9 +92108,9 @@ let DAILY_REPORTS = {
       },
       {
         "type": "카고크레인",
-        "prev": 9,
+        "prev": 10,
         "today": 0,
-        "cum": 9
+        "cum": 10
       },
       {
         "type": "고소작업차",
@@ -92118,25 +92126,25 @@ let DAILY_REPORTS = {
       },
       {
         "type": "그레이더",
-        "prev": 51,
+        "prev": 52,
         "today": 0,
-        "cum": 51
+        "cum": 52
       },
       {
         "type": "진동로라",
-        "prev": 106,
-        "today": 1,
-        "cum": 107
+        "prev": 100,
+        "today": 0,
+        "cum": 100
       }
     ],
     "equipment_total": {
-      "prev": 4467,
-      "today": 4,
-      "cum": 4471
+      "prev": 4497,
+      "today": 0,
+      "cum": 4497
     },
     "item_actuals": {
       "토공": {
-        "cum": 20241112869,
+        "cum": 20241279115,
         "total": 104325080885,
         "pct": 19.4
       },
@@ -92186,14 +92194,14 @@ let DAILY_REPORTS = {
         "pct": 0.0
       },
       "부대공": {
-        "cum": 281487814,
+        "cum": 281838814,
         "total": 3806661020,
-        "pct": 7.39
+        "pct": 7.4
       },
       "폐기물처리용역": {
-        "cum": 180108876,
+        "cum": 187254340,
         "total": 1113009593,
-        "pct": 16.18
+        "pct": 16.82
       }
     }
   },
@@ -92222,16 +92230,16 @@ let DAILY_REPORTS = {
       },
       "발파암깎기": {
         "design": 3794908,
-        "prev": 882694,
+        "prev": 882702,
         "today": 0,
-        "cum": 882694,
+        "cum": 882702,
         "start": "2025-04-05"
       },
       "흙쌓기(성토)": {
         "design": 7742307,
-        "prev": 1580040.919999999,
+        "prev": 1580051.159999999,
         "today": 0,
-        "cum": 1580040.919999999,
+        "cum": 1580051.159999999,
         "start": "2025-02-01"
       }
     },
@@ -92260,21 +92268,21 @@ let DAILY_REPORTS = {
     "personnel": [
       {
         "role": "직    원",
-        "prev": 5073,
+        "prev": 5097,
         "today": 0,
-        "cum": 5073
+        "cum": 5097
       },
       {
         "role": "하도급직원",
-        "prev": 190,
+        "prev": 192,
         "today": 0,
-        "cum": 190
+        "cum": 192
       },
       {
         "role": "작업반장",
-        "prev": 231,
+        "prev": 233,
         "today": 0,
-        "cum": 231
+        "cum": 233
       },
       {
         "role": "보통인부",
@@ -92314,9 +92322,9 @@ let DAILY_REPORTS = {
       },
       {
         "role": "신 호 수",
-        "prev": 549,
+        "prev": 558,
         "today": 0,
-        "cum": 549
+        "cum": 558
       },
       {
         "role": "조 적 공",
@@ -92326,9 +92334,9 @@ let DAILY_REPORTS = {
       },
       {
         "role": "법면보호공",
-        "prev": 40,
+        "prev": 45,
         "today": 0,
-        "cum": 40
+        "cum": 45
       },
       {
         "role": "상수도공",
@@ -92398,92 +92406,92 @@ let DAILY_REPORTS = {
       },
       {
         "role": "화약주임",
-        "prev": 80,
+        "prev": 81,
         "today": 0,
-        "cum": 80
+        "cum": 81
       },
       {
         "role": "장약공",
-        "prev": 105,
+        "prev": 108,
         "today": 0,
-        "cum": 105
+        "cum": 108
       }
     ],
     "personnel_total": {
-      "prev": 6612,
+      "prev": 6658,
       "today": 0,
-      "cum": 6612
+      "cum": 6658
     },
     "equipment_detail": [
       {
         "type": "D/Z",
         "spec": "D1",
-        "prev": 107,
+        "prev": 108,
         "today": 0,
-        "cum": 107
+        "cum": 108
       },
       {
         "type": "D/Z",
         "spec": "3K",
-        "prev": 41,
-        "today": 0,
-        "cum": 41
-      },
-      {
-        "type": "D/Z",
-        "spec": "5K",
-        "prev": 121,
-        "today": 0,
-        "cum": 121
-      },
-      {
-        "type": "D/Z",
-        "spec": "6H",
-        "prev": 58,
-        "today": 0,
-        "cum": 58
-      },
-      {
-        "type": "D/Z",
-        "spec": "10N",
         "prev": 42,
         "today": 0,
         "cum": 42
       },
       {
         "type": "D/Z",
-        "spec": "11N",
-        "prev": 25,
+        "spec": "5K",
+        "prev": 123,
         "today": 0,
-        "cum": 25
+        "cum": 123
+      },
+      {
+        "type": "D/Z",
+        "spec": "6H",
+        "prev": 59,
+        "today": 0,
+        "cum": 59
+      },
+      {
+        "type": "D/Z",
+        "spec": "10N",
+        "prev": 43,
+        "today": 0,
+        "cum": 43
+      },
+      {
+        "type": "D/Z",
+        "spec": "11N",
+        "prev": 26,
+        "today": 0,
+        "cum": 26
       },
       {
         "type": "D/Z",
         "spec": "11R",
-        "prev": 52,
+        "prev": 53,
         "today": 0,
-        "cum": 52
+        "cum": 53
       },
       {
         "type": "D/Z",
         "spec": "11T",
-        "prev": 119,
+        "prev": 120,
         "today": 0,
-        "cum": 119
+        "cum": 120
       },
       {
         "type": "B/H",
         "spec": "0.2",
-        "prev": 297,
+        "prev": 273,
         "today": 0,
-        "cum": 297
+        "cum": 273
       },
       {
         "type": "B/H",
         "spec": "0.6",
-        "prev": 262,
+        "prev": 264,
         "today": 0,
-        "cum": 262
+        "cum": 264
       },
       {
         "type": "B/H",
@@ -92495,51 +92503,51 @@ let DAILY_REPORTS = {
       {
         "type": "B/H",
         "spec": "1",
-        "prev": 375,
+        "prev": 379,
         "today": 0,
-        "cum": 375
+        "cum": 379
       },
       {
         "type": "B/H",
         "spec": "380(1.8)",
-        "prev": 111,
+        "prev": 112,
         "today": 0,
-        "cum": 111
+        "cum": 112
       },
       {
         "type": "B/H",
         "spec": "400(1.8)",
-        "prev": 44,
+        "prev": 45,
         "today": 0,
-        "cum": 44
+        "cum": 45
       },
       {
         "type": "B/H",
         "spec": "480(2.4)",
-        "prev": 184,
+        "prev": 189,
         "today": 0,
-        "cum": 184
+        "cum": 189
       },
       {
         "type": "B/H",
         "spec": "500(2.4)",
-        "prev": 275,
+        "prev": 277,
         "today": 0,
-        "cum": 275
+        "cum": 277
       },
       {
         "type": "D/T",
         "spec": "15t",
-        "prev": 722,
+        "prev": 731,
         "today": 0,
-        "cum": 722
+        "cum": 731
       },
       {
         "type": "D/T",
         "spec": "25t",
-        "prev": 892,
+        "prev": 910,
         "today": 0,
-        "cum": 892
+        "cum": 910
       },
       {
         "type": "암롤(22t)",
@@ -92551,16 +92559,16 @@ let DAILY_REPORTS = {
       {
         "type": "크로라드릴",
         "spec": "1식",
-        "prev": 195,
+        "prev": 198,
         "today": 0,
-        "cum": 195
+        "cum": 198
       },
       {
         "type": "살수차",
         "spec": "1식",
-        "prev": 188,
+        "prev": 189,
         "today": 0,
-        "cum": 188
+        "cum": 189
       },
       {
         "type": "오거",
@@ -92572,9 +92580,9 @@ let DAILY_REPORTS = {
       {
         "type": "카고크레인",
         "spec": "3.5T",
-        "prev": 9,
+        "prev": 10,
         "today": 0,
-        "cum": 9
+        "cum": 10
       },
       {
         "type": "고소작업차",
@@ -92593,36 +92601,36 @@ let DAILY_REPORTS = {
       {
         "type": "그레이더",
         "spec": "1식",
-        "prev": 51,
+        "prev": 52,
         "today": 0,
-        "cum": 51
+        "cum": 52
       },
       {
         "type": "진동로라",
         "spec": "1식",
-        "prev": 107,
+        "prev": 100,
         "today": 0,
-        "cum": 107
+        "cum": 100
       }
     ],
     "equipment": [
       {
         "type": "D/Z",
-        "prev": 565,
+        "prev": 574,
         "today": 0,
-        "cum": 565
+        "cum": 574
       },
       {
         "type": "B/H",
-        "prev": 1619,
+        "prev": 1610,
         "today": 0,
-        "cum": 1619
+        "cum": 1610
       },
       {
         "type": "D/T",
-        "prev": 1614,
+        "prev": 1641,
         "today": 0,
-        "cum": 1614
+        "cum": 1641
       },
       {
         "type": "암롤(22t)",
@@ -92632,15 +92640,15 @@ let DAILY_REPORTS = {
       },
       {
         "type": "크로라드릴",
-        "prev": 195,
+        "prev": 198,
         "today": 0,
-        "cum": 195
+        "cum": 198
       },
       {
         "type": "살수차",
-        "prev": 188,
+        "prev": 189,
         "today": 0,
-        "cum": 188
+        "cum": 189
       },
       {
         "type": "오거",
@@ -92650,9 +92658,9 @@ let DAILY_REPORTS = {
       },
       {
         "type": "카고크레인",
-        "prev": 9,
+        "prev": 10,
         "today": 0,
-        "cum": 9
+        "cum": 10
       },
       {
         "type": "고소작업차",
@@ -92668,25 +92676,25 @@ let DAILY_REPORTS = {
       },
       {
         "type": "그레이더",
-        "prev": 51,
+        "prev": 52,
         "today": 0,
-        "cum": 51
+        "cum": 52
       },
       {
         "type": "진동로라",
-        "prev": 107,
+        "prev": 100,
         "today": 0,
-        "cum": 107
+        "cum": 100
       }
     ],
     "equipment_total": {
-      "prev": 4471,
+      "prev": 4497,
       "today": 0,
-      "cum": 4471
+      "cum": 4497
     },
     "item_actuals": {
       "토공": {
-        "cum": 20241112869,
+        "cum": 20241279115,
         "total": 104325080885,
         "pct": 19.4
       },
@@ -92736,14 +92744,14 @@ let DAILY_REPORTS = {
         "pct": 0.0
       },
       "부대공": {
-        "cum": 281947029,
+        "cum": 282298029,
         "total": 3806661020,
-        "pct": 7.41
+        "pct": 7.42
       },
       "폐기물처리용역": {
-        "cum": 180108876,
+        "cum": 187254340,
         "total": 1113009593,
-        "pct": 16.18
+        "pct": 16.82
       }
     }
   },
@@ -92772,16 +92780,16 @@ let DAILY_REPORTS = {
       },
       "발파암깎기": {
         "design": 3794908,
-        "prev": 882694,
+        "prev": 882702,
         "today": 0,
-        "cum": 882694,
+        "cum": 882702,
         "start": "2025-04-05"
       },
       "흙쌓기(성토)": {
         "design": 7742307,
-        "prev": 1580040.919999999,
+        "prev": 1580051.159999999,
         "today": 0,
-        "cum": 1580040.919999999,
+        "cum": 1580051.159999999,
         "start": "2025-02-01"
       }
     },
@@ -92827,21 +92835,21 @@ let DAILY_REPORTS = {
     "personnel": [
       {
         "role": "직    원",
-        "prev": 5073,
+        "prev": 5097,
         "today": 0,
-        "cum": 5073
+        "cum": 5097
       },
       {
         "role": "하도급직원",
-        "prev": 190,
+        "prev": 192,
         "today": 0,
-        "cum": 190
+        "cum": 192
       },
       {
         "role": "작업반장",
-        "prev": 231,
+        "prev": 233,
         "today": 0,
-        "cum": 231
+        "cum": 233
       },
       {
         "role": "보통인부",
@@ -92881,9 +92889,9 @@ let DAILY_REPORTS = {
       },
       {
         "role": "신 호 수",
-        "prev": 549,
+        "prev": 558,
         "today": 0,
-        "cum": 549
+        "cum": 558
       },
       {
         "role": "조 적 공",
@@ -92893,9 +92901,9 @@ let DAILY_REPORTS = {
       },
       {
         "role": "법면보호공",
-        "prev": 40,
+        "prev": 45,
         "today": 0,
-        "cum": 40
+        "cum": 45
       },
       {
         "role": "상수도공",
@@ -92965,92 +92973,92 @@ let DAILY_REPORTS = {
       },
       {
         "role": "화약주임",
-        "prev": 80,
+        "prev": 81,
         "today": 0,
-        "cum": 80
+        "cum": 81
       },
       {
         "role": "장약공",
-        "prev": 105,
+        "prev": 108,
         "today": 0,
-        "cum": 105
+        "cum": 108
       }
     ],
     "personnel_total": {
-      "prev": 6612,
+      "prev": 6658,
       "today": 0,
-      "cum": 6612
+      "cum": 6658
     },
     "equipment_detail": [
       {
         "type": "D/Z",
         "spec": "D1",
-        "prev": 107,
+        "prev": 108,
         "today": 0,
-        "cum": 107
+        "cum": 108
       },
       {
         "type": "D/Z",
         "spec": "3K",
-        "prev": 41,
-        "today": 0,
-        "cum": 41
-      },
-      {
-        "type": "D/Z",
-        "spec": "5K",
-        "prev": 121,
-        "today": 0,
-        "cum": 121
-      },
-      {
-        "type": "D/Z",
-        "spec": "6H",
-        "prev": 58,
-        "today": 0,
-        "cum": 58
-      },
-      {
-        "type": "D/Z",
-        "spec": "10N",
         "prev": 42,
         "today": 0,
         "cum": 42
       },
       {
         "type": "D/Z",
-        "spec": "11N",
-        "prev": 25,
+        "spec": "5K",
+        "prev": 123,
         "today": 0,
-        "cum": 25
+        "cum": 123
+      },
+      {
+        "type": "D/Z",
+        "spec": "6H",
+        "prev": 59,
+        "today": 0,
+        "cum": 59
+      },
+      {
+        "type": "D/Z",
+        "spec": "10N",
+        "prev": 43,
+        "today": 0,
+        "cum": 43
+      },
+      {
+        "type": "D/Z",
+        "spec": "11N",
+        "prev": 26,
+        "today": 0,
+        "cum": 26
       },
       {
         "type": "D/Z",
         "spec": "11R",
-        "prev": 52,
+        "prev": 53,
         "today": 0,
-        "cum": 52
+        "cum": 53
       },
       {
         "type": "D/Z",
         "spec": "11T",
-        "prev": 119,
+        "prev": 120,
         "today": 0,
-        "cum": 119
+        "cum": 120
       },
       {
         "type": "B/H",
         "spec": "0.2",
-        "prev": 297,
+        "prev": 273,
         "today": 0,
-        "cum": 297
+        "cum": 273
       },
       {
         "type": "B/H",
         "spec": "0.6",
-        "prev": 262,
+        "prev": 264,
         "today": 0,
-        "cum": 262
+        "cum": 264
       },
       {
         "type": "B/H",
@@ -93062,51 +93070,51 @@ let DAILY_REPORTS = {
       {
         "type": "B/H",
         "spec": "1",
-        "prev": 375,
+        "prev": 379,
         "today": 0,
-        "cum": 375
+        "cum": 379
       },
       {
         "type": "B/H",
         "spec": "380(1.8)",
-        "prev": 111,
+        "prev": 112,
         "today": 0,
-        "cum": 111
+        "cum": 112
       },
       {
         "type": "B/H",
         "spec": "400(1.8)",
-        "prev": 44,
+        "prev": 45,
         "today": 0,
-        "cum": 44
+        "cum": 45
       },
       {
         "type": "B/H",
         "spec": "480(2.4)",
-        "prev": 184,
+        "prev": 189,
         "today": 0,
-        "cum": 184
+        "cum": 189
       },
       {
         "type": "B/H",
         "spec": "500(2.4)",
-        "prev": 275,
+        "prev": 277,
         "today": 0,
-        "cum": 275
+        "cum": 277
       },
       {
         "type": "D/T",
         "spec": "15t",
-        "prev": 722,
+        "prev": 731,
         "today": 0,
-        "cum": 722
+        "cum": 731
       },
       {
         "type": "D/T",
         "spec": "25t",
-        "prev": 892,
+        "prev": 910,
         "today": 0,
-        "cum": 892
+        "cum": 910
       },
       {
         "type": "암롤(22t)",
@@ -93118,16 +93126,16 @@ let DAILY_REPORTS = {
       {
         "type": "크로라드릴",
         "spec": "1식",
-        "prev": 195,
+        "prev": 198,
         "today": 0,
-        "cum": 195
+        "cum": 198
       },
       {
         "type": "살수차",
         "spec": "1식",
-        "prev": 188,
+        "prev": 189,
         "today": 0,
-        "cum": 188
+        "cum": 189
       },
       {
         "type": "오거",
@@ -93139,9 +93147,9 @@ let DAILY_REPORTS = {
       {
         "type": "카고크레인",
         "spec": "3.5T",
-        "prev": 9,
+        "prev": 10,
         "today": 0,
-        "cum": 9
+        "cum": 10
       },
       {
         "type": "고소작업차",
@@ -93160,36 +93168,36 @@ let DAILY_REPORTS = {
       {
         "type": "그레이더",
         "spec": "1식",
-        "prev": 51,
+        "prev": 52,
         "today": 0,
-        "cum": 51
+        "cum": 52
       },
       {
         "type": "진동로라",
         "spec": "1식",
-        "prev": 107,
+        "prev": 100,
         "today": 0,
-        "cum": 107
+        "cum": 100
       }
     ],
     "equipment": [
       {
         "type": "D/Z",
-        "prev": 565,
+        "prev": 574,
         "today": 0,
-        "cum": 565
+        "cum": 574
       },
       {
         "type": "B/H",
-        "prev": 1619,
+        "prev": 1610,
         "today": 0,
-        "cum": 1619
+        "cum": 1610
       },
       {
         "type": "D/T",
-        "prev": 1614,
+        "prev": 1641,
         "today": 0,
-        "cum": 1614
+        "cum": 1641
       },
       {
         "type": "암롤(22t)",
@@ -93199,15 +93207,15 @@ let DAILY_REPORTS = {
       },
       {
         "type": "크로라드릴",
-        "prev": 195,
+        "prev": 198,
         "today": 0,
-        "cum": 195
+        "cum": 198
       },
       {
         "type": "살수차",
-        "prev": 188,
+        "prev": 189,
         "today": 0,
-        "cum": 188
+        "cum": 189
       },
       {
         "type": "오거",
@@ -93217,9 +93225,9 @@ let DAILY_REPORTS = {
       },
       {
         "type": "카고크레인",
-        "prev": 9,
+        "prev": 10,
         "today": 0,
-        "cum": 9
+        "cum": 10
       },
       {
         "type": "고소작업차",
@@ -93235,25 +93243,25 @@ let DAILY_REPORTS = {
       },
       {
         "type": "그레이더",
-        "prev": 51,
+        "prev": 52,
         "today": 0,
-        "cum": 51
+        "cum": 52
       },
       {
         "type": "진동로라",
-        "prev": 107,
+        "prev": 100,
         "today": 0,
-        "cum": 107
+        "cum": 100
       }
     ],
     "equipment_total": {
-      "prev": 4471,
+      "prev": 4497,
       "today": 0,
-      "cum": 4471
+      "cum": 4497
     },
     "item_actuals": {
       "토공": {
-        "cum": 20241112869,
+        "cum": 20241279115,
         "total": 104325080885,
         "pct": 19.4
       },
@@ -93303,14 +93311,14 @@ let DAILY_REPORTS = {
         "pct": 0.0
       },
       "부대공": {
-        "cum": 282406244,
+        "cum": 282757244,
         "total": 3806661020,
-        "pct": 7.42
+        "pct": 7.43
       },
       "폐기물처리용역": {
-        "cum": 180108876,
+        "cum": 187254340,
         "total": 1113009593,
-        "pct": 16.18
+        "pct": 16.82
       }
     }
   },
@@ -93339,16 +93347,16 @@ let DAILY_REPORTS = {
       },
       "발파암깎기": {
         "design": 3794908,
-        "prev": 882694,
+        "prev": 882702,
         "today": 0,
-        "cum": 882694,
+        "cum": 882702,
         "start": "2025-04-05"
       },
       "흙쌓기(성토)": {
         "design": 7742307,
-        "prev": 1580040.919999999,
+        "prev": 1580051.159999999,
         "today": 0,
-        "cum": 1580040.919999999,
+        "cum": 1580051.159999999,
         "start": "2025-02-01"
       }
     },
@@ -93426,21 +93434,21 @@ let DAILY_REPORTS = {
     "personnel": [
       {
         "role": "직    원",
-        "prev": 5073,
+        "prev": 5097,
         "today": 0,
-        "cum": 5073
+        "cum": 5097
       },
       {
         "role": "하도급직원",
-        "prev": 190,
+        "prev": 192,
         "today": 0,
-        "cum": 190
+        "cum": 192
       },
       {
         "role": "작업반장",
-        "prev": 231,
+        "prev": 233,
         "today": 0,
-        "cum": 231
+        "cum": 233
       },
       {
         "role": "보통인부",
@@ -93480,9 +93488,9 @@ let DAILY_REPORTS = {
       },
       {
         "role": "신 호 수",
-        "prev": 549,
+        "prev": 558,
         "today": 0,
-        "cum": 549
+        "cum": 558
       },
       {
         "role": "조 적 공",
@@ -93492,9 +93500,9 @@ let DAILY_REPORTS = {
       },
       {
         "role": "법면보호공",
-        "prev": 40,
+        "prev": 45,
         "today": 0,
-        "cum": 40
+        "cum": 45
       },
       {
         "role": "상수도공",
@@ -93564,92 +93572,92 @@ let DAILY_REPORTS = {
       },
       {
         "role": "화약주임",
-        "prev": 80,
+        "prev": 81,
         "today": 0,
-        "cum": 80
+        "cum": 81
       },
       {
         "role": "장약공",
-        "prev": 105,
+        "prev": 108,
         "today": 0,
-        "cum": 105
+        "cum": 108
       }
     ],
     "personnel_total": {
-      "prev": 6612,
+      "prev": 6658,
       "today": 0,
-      "cum": 6612
+      "cum": 6658
     },
     "equipment_detail": [
       {
         "type": "D/Z",
         "spec": "D1",
-        "prev": 107,
+        "prev": 108,
         "today": 0,
-        "cum": 107
+        "cum": 108
       },
       {
         "type": "D/Z",
         "spec": "3K",
-        "prev": 41,
-        "today": 0,
-        "cum": 41
-      },
-      {
-        "type": "D/Z",
-        "spec": "5K",
-        "prev": 121,
-        "today": 0,
-        "cum": 121
-      },
-      {
-        "type": "D/Z",
-        "spec": "6H",
-        "prev": 58,
-        "today": 0,
-        "cum": 58
-      },
-      {
-        "type": "D/Z",
-        "spec": "10N",
         "prev": 42,
         "today": 0,
         "cum": 42
       },
       {
         "type": "D/Z",
-        "spec": "11N",
-        "prev": 25,
+        "spec": "5K",
+        "prev": 123,
         "today": 0,
-        "cum": 25
+        "cum": 123
+      },
+      {
+        "type": "D/Z",
+        "spec": "6H",
+        "prev": 59,
+        "today": 0,
+        "cum": 59
+      },
+      {
+        "type": "D/Z",
+        "spec": "10N",
+        "prev": 43,
+        "today": 0,
+        "cum": 43
+      },
+      {
+        "type": "D/Z",
+        "spec": "11N",
+        "prev": 26,
+        "today": 0,
+        "cum": 26
       },
       {
         "type": "D/Z",
         "spec": "11R",
-        "prev": 52,
+        "prev": 53,
         "today": 0,
-        "cum": 52
+        "cum": 53
       },
       {
         "type": "D/Z",
         "spec": "11T",
-        "prev": 119,
+        "prev": 120,
         "today": 0,
-        "cum": 119
+        "cum": 120
       },
       {
         "type": "B/H",
         "spec": "0.2",
-        "prev": 297,
-        "today": 1,
-        "cum": 298
+        "prev": 273,
+        "today": 0,
+        "cum": 273
       },
       {
         "type": "B/H",
         "spec": "0.6",
-        "prev": 262,
+        "prev": 264,
         "today": 0,
-        "cum": 262
+        "cum": 264
       },
       {
         "type": "B/H",
@@ -93661,51 +93669,51 @@ let DAILY_REPORTS = {
       {
         "type": "B/H",
         "spec": "1",
-        "prev": 375,
+        "prev": 379,
         "today": 0,
-        "cum": 375
+        "cum": 379
       },
       {
         "type": "B/H",
         "spec": "380(1.8)",
-        "prev": 111,
+        "prev": 112,
         "today": 0,
-        "cum": 111
+        "cum": 112
       },
       {
         "type": "B/H",
         "spec": "400(1.8)",
-        "prev": 44,
+        "prev": 45,
         "today": 0,
-        "cum": 44
+        "cum": 45
       },
       {
         "type": "B/H",
         "spec": "480(2.4)",
-        "prev": 184,
+        "prev": 189,
         "today": 0,
-        "cum": 184
+        "cum": 189
       },
       {
         "type": "B/H",
         "spec": "500(2.4)",
-        "prev": 275,
+        "prev": 277,
         "today": 0,
-        "cum": 275
+        "cum": 277
       },
       {
         "type": "D/T",
         "spec": "15t",
-        "prev": 722,
+        "prev": 731,
         "today": 0,
-        "cum": 722
+        "cum": 731
       },
       {
         "type": "D/T",
         "spec": "25t",
-        "prev": 892,
+        "prev": 910,
         "today": 0,
-        "cum": 892
+        "cum": 910
       },
       {
         "type": "암롤(22t)",
@@ -93717,16 +93725,16 @@ let DAILY_REPORTS = {
       {
         "type": "크로라드릴",
         "spec": "1식",
-        "prev": 195,
+        "prev": 198,
         "today": 0,
-        "cum": 195
+        "cum": 198
       },
       {
         "type": "살수차",
         "spec": "1식",
-        "prev": 188,
+        "prev": 189,
         "today": 0,
-        "cum": 188
+        "cum": 189
       },
       {
         "type": "오거",
@@ -93738,9 +93746,9 @@ let DAILY_REPORTS = {
       {
         "type": "카고크레인",
         "spec": "3.5T",
-        "prev": 9,
+        "prev": 10,
         "today": 0,
-        "cum": 9
+        "cum": 10
       },
       {
         "type": "고소작업차",
@@ -93759,36 +93767,36 @@ let DAILY_REPORTS = {
       {
         "type": "그레이더",
         "spec": "1식",
-        "prev": 51,
+        "prev": 52,
         "today": 0,
-        "cum": 51
+        "cum": 52
       },
       {
         "type": "진동로라",
         "spec": "1식",
-        "prev": 107,
-        "today": 1,
-        "cum": 108
+        "prev": 100,
+        "today": 0,
+        "cum": 100
       }
     ],
     "equipment": [
       {
         "type": "D/Z",
-        "prev": 565,
+        "prev": 574,
         "today": 0,
-        "cum": 565
+        "cum": 574
       },
       {
         "type": "B/H",
-        "prev": 1619,
-        "today": 1,
-        "cum": 1620
+        "prev": 1610,
+        "today": 0,
+        "cum": 1610
       },
       {
         "type": "D/T",
-        "prev": 1614,
+        "prev": 1641,
         "today": 0,
-        "cum": 1614
+        "cum": 1641
       },
       {
         "type": "암롤(22t)",
@@ -93798,15 +93806,15 @@ let DAILY_REPORTS = {
       },
       {
         "type": "크로라드릴",
-        "prev": 195,
+        "prev": 198,
         "today": 0,
-        "cum": 195
+        "cum": 198
       },
       {
         "type": "살수차",
-        "prev": 188,
+        "prev": 189,
         "today": 0,
-        "cum": 188
+        "cum": 189
       },
       {
         "type": "오거",
@@ -93816,9 +93824,9 @@ let DAILY_REPORTS = {
       },
       {
         "type": "카고크레인",
-        "prev": 9,
+        "prev": 10,
         "today": 0,
-        "cum": 9
+        "cum": 10
       },
       {
         "type": "고소작업차",
@@ -93834,25 +93842,25 @@ let DAILY_REPORTS = {
       },
       {
         "type": "그레이더",
-        "prev": 51,
+        "prev": 52,
         "today": 0,
-        "cum": 51
+        "cum": 52
       },
       {
         "type": "진동로라",
-        "prev": 107,
-        "today": 1,
-        "cum": 108
+        "prev": 100,
+        "today": 0,
+        "cum": 100
       }
     ],
     "equipment_total": {
-      "prev": 4471,
-      "today": 2,
-      "cum": 4473
+      "prev": 4497,
+      "today": 0,
+      "cum": 4497
     },
     "item_actuals": {
       "토공": {
-        "cum": 20241112869,
+        "cum": 20241279115,
         "total": 104325080885,
         "pct": 19.4
       },
@@ -93902,14 +93910,14 @@ let DAILY_REPORTS = {
         "pct": 0.0
       },
       "부대공": {
-        "cum": 282865459,
+        "cum": 283216459,
         "total": 3806661020,
-        "pct": 7.43
+        "pct": 7.44
       },
       "폐기물처리용역": {
-        "cum": 180108876,
+        "cum": 187254340,
         "total": 1113009593,
-        "pct": 16.18
+        "pct": 16.82
       }
     }
   },
@@ -93938,16 +93946,16 @@ let DAILY_REPORTS = {
       },
       "발파암깎기": {
         "design": 3794908,
-        "prev": 882694,
+        "prev": 882702,
         "today": 0,
-        "cum": 882694,
+        "cum": 882702,
         "start": "2025-04-05"
       },
       "흙쌓기(성토)": {
         "design": 7742307,
-        "prev": 1580040.919999999,
+        "prev": 1580051.159999999,
         "today": 0,
-        "cum": 1580040.919999999,
+        "cum": 1580051.159999999,
         "start": "2025-02-01"
       }
     },
@@ -94029,21 +94037,21 @@ let DAILY_REPORTS = {
     "personnel": [
       {
         "role": "직    원",
-        "prev": 5073,
+        "prev": 5097,
         "today": 0,
-        "cum": 5073
+        "cum": 5097
       },
       {
         "role": "하도급직원",
-        "prev": 190,
+        "prev": 192,
         "today": 0,
-        "cum": 190
+        "cum": 192
       },
       {
         "role": "작업반장",
-        "prev": 231,
+        "prev": 233,
         "today": 0,
-        "cum": 231
+        "cum": 233
       },
       {
         "role": "보통인부",
@@ -94083,9 +94091,9 @@ let DAILY_REPORTS = {
       },
       {
         "role": "신 호 수",
-        "prev": 549,
+        "prev": 558,
         "today": 0,
-        "cum": 549
+        "cum": 558
       },
       {
         "role": "조 적 공",
@@ -94095,9 +94103,9 @@ let DAILY_REPORTS = {
       },
       {
         "role": "법면보호공",
-        "prev": 40,
+        "prev": 45,
         "today": 0,
-        "cum": 40
+        "cum": 45
       },
       {
         "role": "상수도공",
@@ -94167,92 +94175,92 @@ let DAILY_REPORTS = {
       },
       {
         "role": "화약주임",
-        "prev": 80,
+        "prev": 81,
         "today": 0,
-        "cum": 80
+        "cum": 81
       },
       {
         "role": "장약공",
-        "prev": 105,
+        "prev": 108,
         "today": 0,
-        "cum": 105
+        "cum": 108
       }
     ],
     "personnel_total": {
-      "prev": 6612,
+      "prev": 6658,
       "today": 0,
-      "cum": 6612
+      "cum": 6658
     },
     "equipment_detail": [
       {
         "type": "D/Z",
         "spec": "D1",
-        "prev": 107,
+        "prev": 108,
         "today": 0,
-        "cum": 107
+        "cum": 108
       },
       {
         "type": "D/Z",
         "spec": "3K",
-        "prev": 41,
-        "today": 0,
-        "cum": 41
-      },
-      {
-        "type": "D/Z",
-        "spec": "5K",
-        "prev": 121,
-        "today": 0,
-        "cum": 121
-      },
-      {
-        "type": "D/Z",
-        "spec": "6H",
-        "prev": 58,
-        "today": 0,
-        "cum": 58
-      },
-      {
-        "type": "D/Z",
-        "spec": "10N",
         "prev": 42,
         "today": 0,
         "cum": 42
       },
       {
         "type": "D/Z",
-        "spec": "11N",
-        "prev": 25,
+        "spec": "5K",
+        "prev": 123,
         "today": 0,
-        "cum": 25
+        "cum": 123
+      },
+      {
+        "type": "D/Z",
+        "spec": "6H",
+        "prev": 59,
+        "today": 0,
+        "cum": 59
+      },
+      {
+        "type": "D/Z",
+        "spec": "10N",
+        "prev": 43,
+        "today": 0,
+        "cum": 43
+      },
+      {
+        "type": "D/Z",
+        "spec": "11N",
+        "prev": 26,
+        "today": 0,
+        "cum": 26
       },
       {
         "type": "D/Z",
         "spec": "11R",
-        "prev": 52,
+        "prev": 53,
         "today": 0,
-        "cum": 52
+        "cum": 53
       },
       {
         "type": "D/Z",
         "spec": "11T",
-        "prev": 119,
+        "prev": 120,
         "today": 0,
-        "cum": 119
+        "cum": 120
       },
       {
         "type": "B/H",
         "spec": "0.2",
-        "prev": 298,
-        "today": 2,
-        "cum": 300
+        "prev": 273,
+        "today": 0,
+        "cum": 273
       },
       {
         "type": "B/H",
         "spec": "0.6",
-        "prev": 262,
+        "prev": 264,
         "today": 0,
-        "cum": 262
+        "cum": 264
       },
       {
         "type": "B/H",
@@ -94264,51 +94272,51 @@ let DAILY_REPORTS = {
       {
         "type": "B/H",
         "spec": "1",
-        "prev": 375,
+        "prev": 379,
         "today": 0,
-        "cum": 375
+        "cum": 379
       },
       {
         "type": "B/H",
         "spec": "380(1.8)",
-        "prev": 111,
+        "prev": 112,
         "today": 0,
-        "cum": 111
+        "cum": 112
       },
       {
         "type": "B/H",
         "spec": "400(1.8)",
-        "prev": 44,
+        "prev": 45,
         "today": 0,
-        "cum": 44
+        "cum": 45
       },
       {
         "type": "B/H",
         "spec": "480(2.4)",
-        "prev": 184,
+        "prev": 189,
         "today": 0,
-        "cum": 184
+        "cum": 189
       },
       {
         "type": "B/H",
         "spec": "500(2.4)",
-        "prev": 275,
+        "prev": 277,
         "today": 0,
-        "cum": 275
+        "cum": 277
       },
       {
         "type": "D/T",
         "spec": "15t",
-        "prev": 722,
+        "prev": 731,
         "today": 0,
-        "cum": 722
+        "cum": 731
       },
       {
         "type": "D/T",
         "spec": "25t",
-        "prev": 892,
+        "prev": 910,
         "today": 0,
-        "cum": 892
+        "cum": 910
       },
       {
         "type": "암롤(22t)",
@@ -94320,16 +94328,16 @@ let DAILY_REPORTS = {
       {
         "type": "크로라드릴",
         "spec": "1식",
-        "prev": 195,
+        "prev": 198,
         "today": 0,
-        "cum": 195
+        "cum": 198
       },
       {
         "type": "살수차",
         "spec": "1식",
-        "prev": 188,
+        "prev": 189,
         "today": 0,
-        "cum": 188
+        "cum": 189
       },
       {
         "type": "오거",
@@ -94341,9 +94349,9 @@ let DAILY_REPORTS = {
       {
         "type": "카고크레인",
         "spec": "3.5T",
-        "prev": 9,
+        "prev": 10,
         "today": 0,
-        "cum": 9
+        "cum": 10
       },
       {
         "type": "고소작업차",
@@ -94362,36 +94370,36 @@ let DAILY_REPORTS = {
       {
         "type": "그레이더",
         "spec": "1식",
-        "prev": 51,
+        "prev": 52,
         "today": 0,
-        "cum": 51
+        "cum": 52
       },
       {
         "type": "진동로라",
         "spec": "1식",
-        "prev": 108,
-        "today": 1,
-        "cum": 109
+        "prev": 100,
+        "today": 0,
+        "cum": 100
       }
     ],
     "equipment": [
       {
         "type": "D/Z",
-        "prev": 565,
+        "prev": 574,
         "today": 0,
-        "cum": 565
+        "cum": 574
       },
       {
         "type": "B/H",
-        "prev": 1620,
-        "today": 2,
-        "cum": 1622
+        "prev": 1610,
+        "today": 0,
+        "cum": 1610
       },
       {
         "type": "D/T",
-        "prev": 1614,
+        "prev": 1641,
         "today": 0,
-        "cum": 1614
+        "cum": 1641
       },
       {
         "type": "암롤(22t)",
@@ -94401,15 +94409,15 @@ let DAILY_REPORTS = {
       },
       {
         "type": "크로라드릴",
-        "prev": 195,
+        "prev": 198,
         "today": 0,
-        "cum": 195
+        "cum": 198
       },
       {
         "type": "살수차",
-        "prev": 188,
+        "prev": 189,
         "today": 0,
-        "cum": 188
+        "cum": 189
       },
       {
         "type": "오거",
@@ -94419,9 +94427,9 @@ let DAILY_REPORTS = {
       },
       {
         "type": "카고크레인",
-        "prev": 9,
+        "prev": 10,
         "today": 0,
-        "cum": 9
+        "cum": 10
       },
       {
         "type": "고소작업차",
@@ -94437,25 +94445,25 @@ let DAILY_REPORTS = {
       },
       {
         "type": "그레이더",
-        "prev": 51,
+        "prev": 52,
         "today": 0,
-        "cum": 51
+        "cum": 52
       },
       {
         "type": "진동로라",
-        "prev": 108,
-        "today": 1,
-        "cum": 109
+        "prev": 100,
+        "today": 0,
+        "cum": 100
       }
     ],
     "equipment_total": {
-      "prev": 4473,
-      "today": 3,
-      "cum": 4476
+      "prev": 4497,
+      "today": 0,
+      "cum": 4497
     },
     "item_actuals": {
       "토공": {
-        "cum": 20241112869,
+        "cum": 20241279115,
         "total": 104325080885,
         "pct": 19.4
       },
@@ -94505,14 +94513,14 @@ let DAILY_REPORTS = {
         "pct": 0.0
       },
       "부대공": {
-        "cum": 283324674,
+        "cum": 283675674,
         "total": 3806661020,
-        "pct": 7.44
+        "pct": 7.45
       },
       "폐기물처리용역": {
-        "cum": 180108876,
+        "cum": 187254340,
         "total": 1113009593,
-        "pct": 16.18
+        "pct": 16.82
       }
     }
   },
@@ -94541,16 +94549,16 @@ let DAILY_REPORTS = {
       },
       "발파암깎기": {
         "design": 3794908,
-        "prev": 882694,
+        "prev": 882702,
         "today": 0,
-        "cum": 882694,
+        "cum": 882702,
         "start": "2025-04-05"
       },
       "흙쌓기(성토)": {
         "design": 7742307,
-        "prev": 1580040.919999999,
+        "prev": 1580051.159999999,
         "today": 0,
-        "cum": 1580040.919999999,
+        "cum": 1580051.159999999,
         "start": "2025-02-01"
       }
     },
@@ -94626,21 +94634,21 @@ let DAILY_REPORTS = {
     "personnel": [
       {
         "role": "직    원",
-        "prev": 5073,
+        "prev": 5097,
         "today": 0,
-        "cum": 5073
+        "cum": 5097
       },
       {
         "role": "하도급직원",
-        "prev": 190,
+        "prev": 192,
         "today": 0,
-        "cum": 190
+        "cum": 192
       },
       {
         "role": "작업반장",
-        "prev": 231,
+        "prev": 233,
         "today": 0,
-        "cum": 231
+        "cum": 233
       },
       {
         "role": "보통인부",
@@ -94680,9 +94688,9 @@ let DAILY_REPORTS = {
       },
       {
         "role": "신 호 수",
-        "prev": 549,
+        "prev": 558,
         "today": 0,
-        "cum": 549
+        "cum": 558
       },
       {
         "role": "조 적 공",
@@ -94692,9 +94700,9 @@ let DAILY_REPORTS = {
       },
       {
         "role": "법면보호공",
-        "prev": 40,
+        "prev": 45,
         "today": 0,
-        "cum": 40
+        "cum": 45
       },
       {
         "role": "상수도공",
@@ -94764,92 +94772,92 @@ let DAILY_REPORTS = {
       },
       {
         "role": "화약주임",
-        "prev": 80,
+        "prev": 81,
         "today": 0,
-        "cum": 80
+        "cum": 81
       },
       {
         "role": "장약공",
-        "prev": 105,
+        "prev": 108,
         "today": 0,
-        "cum": 105
+        "cum": 108
       }
     ],
     "personnel_total": {
-      "prev": 6612,
+      "prev": 6658,
       "today": 0,
-      "cum": 6612
+      "cum": 6658
     },
     "equipment_detail": [
       {
         "type": "D/Z",
         "spec": "D1",
-        "prev": 107,
+        "prev": 108,
         "today": 0,
-        "cum": 107
+        "cum": 108
       },
       {
         "type": "D/Z",
         "spec": "3K",
-        "prev": 41,
-        "today": 0,
-        "cum": 41
-      },
-      {
-        "type": "D/Z",
-        "spec": "5K",
-        "prev": 121,
-        "today": 0,
-        "cum": 121
-      },
-      {
-        "type": "D/Z",
-        "spec": "6H",
-        "prev": 58,
-        "today": 0,
-        "cum": 58
-      },
-      {
-        "type": "D/Z",
-        "spec": "10N",
         "prev": 42,
         "today": 0,
         "cum": 42
       },
       {
         "type": "D/Z",
-        "spec": "11N",
-        "prev": 25,
+        "spec": "5K",
+        "prev": 123,
         "today": 0,
-        "cum": 25
+        "cum": 123
+      },
+      {
+        "type": "D/Z",
+        "spec": "6H",
+        "prev": 59,
+        "today": 0,
+        "cum": 59
+      },
+      {
+        "type": "D/Z",
+        "spec": "10N",
+        "prev": 43,
+        "today": 0,
+        "cum": 43
+      },
+      {
+        "type": "D/Z",
+        "spec": "11N",
+        "prev": 26,
+        "today": 0,
+        "cum": 26
       },
       {
         "type": "D/Z",
         "spec": "11R",
-        "prev": 52,
+        "prev": 53,
         "today": 0,
-        "cum": 52
+        "cum": 53
       },
       {
         "type": "D/Z",
         "spec": "11T",
-        "prev": 119,
+        "prev": 120,
         "today": 0,
-        "cum": 119
+        "cum": 120
       },
       {
         "type": "B/H",
         "spec": "0.2",
-        "prev": 300,
-        "today": 2,
-        "cum": 302
+        "prev": 273,
+        "today": 0,
+        "cum": 273
       },
       {
         "type": "B/H",
         "spec": "0.6",
-        "prev": 262,
+        "prev": 264,
         "today": 0,
-        "cum": 262
+        "cum": 264
       },
       {
         "type": "B/H",
@@ -94861,51 +94869,51 @@ let DAILY_REPORTS = {
       {
         "type": "B/H",
         "spec": "1",
-        "prev": 375,
+        "prev": 379,
         "today": 0,
-        "cum": 375
+        "cum": 379
       },
       {
         "type": "B/H",
         "spec": "380(1.8)",
-        "prev": 111,
+        "prev": 112,
         "today": 0,
-        "cum": 111
+        "cum": 112
       },
       {
         "type": "B/H",
         "spec": "400(1.8)",
-        "prev": 44,
+        "prev": 45,
         "today": 0,
-        "cum": 44
+        "cum": 45
       },
       {
         "type": "B/H",
         "spec": "480(2.4)",
-        "prev": 184,
+        "prev": 189,
         "today": 0,
-        "cum": 184
+        "cum": 189
       },
       {
         "type": "B/H",
         "spec": "500(2.4)",
-        "prev": 275,
+        "prev": 277,
         "today": 0,
-        "cum": 275
+        "cum": 277
       },
       {
         "type": "D/T",
         "spec": "15t",
-        "prev": 722,
+        "prev": 731,
         "today": 0,
-        "cum": 722
+        "cum": 731
       },
       {
         "type": "D/T",
         "spec": "25t",
-        "prev": 892,
+        "prev": 910,
         "today": 0,
-        "cum": 892
+        "cum": 910
       },
       {
         "type": "암롤(22t)",
@@ -94917,16 +94925,16 @@ let DAILY_REPORTS = {
       {
         "type": "크로라드릴",
         "spec": "1식",
-        "prev": 195,
+        "prev": 198,
         "today": 0,
-        "cum": 195
+        "cum": 198
       },
       {
         "type": "살수차",
         "spec": "1식",
-        "prev": 188,
+        "prev": 189,
         "today": 0,
-        "cum": 188
+        "cum": 189
       },
       {
         "type": "오거",
@@ -94938,9 +94946,9 @@ let DAILY_REPORTS = {
       {
         "type": "카고크레인",
         "spec": "3.5T",
-        "prev": 9,
+        "prev": 10,
         "today": 0,
-        "cum": 9
+        "cum": 10
       },
       {
         "type": "고소작업차",
@@ -94959,36 +94967,36 @@ let DAILY_REPORTS = {
       {
         "type": "그레이더",
         "spec": "1식",
-        "prev": 51,
+        "prev": 52,
         "today": 0,
-        "cum": 51
+        "cum": 52
       },
       {
         "type": "진동로라",
         "spec": "1식",
-        "prev": 109,
-        "today": 1,
-        "cum": 110
+        "prev": 100,
+        "today": 0,
+        "cum": 100
       }
     ],
     "equipment": [
       {
         "type": "D/Z",
-        "prev": 565,
+        "prev": 574,
         "today": 0,
-        "cum": 565
+        "cum": 574
       },
       {
         "type": "B/H",
-        "prev": 1622,
-        "today": 2,
-        "cum": 1624
+        "prev": 1610,
+        "today": 0,
+        "cum": 1610
       },
       {
         "type": "D/T",
-        "prev": 1614,
+        "prev": 1641,
         "today": 0,
-        "cum": 1614
+        "cum": 1641
       },
       {
         "type": "암롤(22t)",
@@ -94998,15 +95006,15 @@ let DAILY_REPORTS = {
       },
       {
         "type": "크로라드릴",
-        "prev": 195,
+        "prev": 198,
         "today": 0,
-        "cum": 195
+        "cum": 198
       },
       {
         "type": "살수차",
-        "prev": 188,
+        "prev": 189,
         "today": 0,
-        "cum": 188
+        "cum": 189
       },
       {
         "type": "오거",
@@ -95016,9 +95024,9 @@ let DAILY_REPORTS = {
       },
       {
         "type": "카고크레인",
-        "prev": 9,
+        "prev": 10,
         "today": 0,
-        "cum": 9
+        "cum": 10
       },
       {
         "type": "고소작업차",
@@ -95034,25 +95042,25 @@ let DAILY_REPORTS = {
       },
       {
         "type": "그레이더",
-        "prev": 51,
+        "prev": 52,
         "today": 0,
-        "cum": 51
+        "cum": 52
       },
       {
         "type": "진동로라",
-        "prev": 109,
-        "today": 1,
-        "cum": 110
+        "prev": 100,
+        "today": 0,
+        "cum": 100
       }
     ],
     "equipment_total": {
-      "prev": 4476,
-      "today": 3,
-      "cum": 4479
+      "prev": 4497,
+      "today": 0,
+      "cum": 4497
     },
     "item_actuals": {
       "토공": {
-        "cum": 20241112869,
+        "cum": 20241279115,
         "total": 104325080885,
         "pct": 19.4
       },
@@ -95102,14 +95110,14 @@ let DAILY_REPORTS = {
         "pct": 0.0
       },
       "부대공": {
-        "cum": 283783889,
+        "cum": 284134889,
         "total": 3806661020,
-        "pct": 7.45
+        "pct": 7.46
       },
       "폐기물처리용역": {
-        "cum": 180108876,
+        "cum": 187254340,
         "total": 1113009593,
-        "pct": 16.18
+        "pct": 16.82
       }
     }
   },
@@ -95138,16 +95146,16 @@ let DAILY_REPORTS = {
       },
       "발파암깎기": {
         "design": 3794908,
-        "prev": 882694,
+        "prev": 882702,
         "today": 0,
-        "cum": 882694,
+        "cum": 882702,
         "start": "2025-04-05"
       },
       "흙쌓기(성토)": {
         "design": 7742307,
-        "prev": 1580040.919999999,
+        "prev": 1580051.159999999,
         "today": 0,
-        "cum": 1580040.919999999,
+        "cum": 1580051.159999999,
         "start": "2025-02-01"
       }
     },
@@ -95215,21 +95223,21 @@ let DAILY_REPORTS = {
     "personnel": [
       {
         "role": "직    원",
-        "prev": 5073,
+        "prev": 5097,
         "today": 0,
-        "cum": 5073
+        "cum": 5097
       },
       {
         "role": "하도급직원",
-        "prev": 190,
+        "prev": 192,
         "today": 0,
-        "cum": 190
+        "cum": 192
       },
       {
         "role": "작업반장",
-        "prev": 231,
+        "prev": 233,
         "today": 0,
-        "cum": 231
+        "cum": 233
       },
       {
         "role": "보통인부",
@@ -95269,9 +95277,9 @@ let DAILY_REPORTS = {
       },
       {
         "role": "신 호 수",
-        "prev": 549,
+        "prev": 558,
         "today": 0,
-        "cum": 549
+        "cum": 558
       },
       {
         "role": "조 적 공",
@@ -95281,9 +95289,9 @@ let DAILY_REPORTS = {
       },
       {
         "role": "법면보호공",
-        "prev": 40,
+        "prev": 45,
         "today": 0,
-        "cum": 40
+        "cum": 45
       },
       {
         "role": "상수도공",
@@ -95353,92 +95361,92 @@ let DAILY_REPORTS = {
       },
       {
         "role": "화약주임",
-        "prev": 80,
+        "prev": 81,
         "today": 0,
-        "cum": 80
+        "cum": 81
       },
       {
         "role": "장약공",
-        "prev": 105,
+        "prev": 108,
         "today": 0,
-        "cum": 105
+        "cum": 108
       }
     ],
     "personnel_total": {
-      "prev": 6612,
+      "prev": 6658,
       "today": 0,
-      "cum": 6612
+      "cum": 6658
     },
     "equipment_detail": [
       {
         "type": "D/Z",
         "spec": "D1",
-        "prev": 107,
+        "prev": 108,
         "today": 0,
-        "cum": 107
+        "cum": 108
       },
       {
         "type": "D/Z",
         "spec": "3K",
-        "prev": 41,
-        "today": 0,
-        "cum": 41
-      },
-      {
-        "type": "D/Z",
-        "spec": "5K",
-        "prev": 121,
-        "today": 0,
-        "cum": 121
-      },
-      {
-        "type": "D/Z",
-        "spec": "6H",
-        "prev": 58,
-        "today": 0,
-        "cum": 58
-      },
-      {
-        "type": "D/Z",
-        "spec": "10N",
         "prev": 42,
         "today": 0,
         "cum": 42
       },
       {
         "type": "D/Z",
-        "spec": "11N",
-        "prev": 25,
+        "spec": "5K",
+        "prev": 123,
         "today": 0,
-        "cum": 25
+        "cum": 123
+      },
+      {
+        "type": "D/Z",
+        "spec": "6H",
+        "prev": 59,
+        "today": 0,
+        "cum": 59
+      },
+      {
+        "type": "D/Z",
+        "spec": "10N",
+        "prev": 43,
+        "today": 0,
+        "cum": 43
+      },
+      {
+        "type": "D/Z",
+        "spec": "11N",
+        "prev": 26,
+        "today": 0,
+        "cum": 26
       },
       {
         "type": "D/Z",
         "spec": "11R",
-        "prev": 52,
+        "prev": 53,
         "today": 0,
-        "cum": 52
+        "cum": 53
       },
       {
         "type": "D/Z",
         "spec": "11T",
-        "prev": 119,
+        "prev": 120,
         "today": 0,
-        "cum": 119
+        "cum": 120
       },
       {
         "type": "B/H",
         "spec": "0.2",
-        "prev": 302,
-        "today": 2,
-        "cum": 304
+        "prev": 273,
+        "today": 0,
+        "cum": 273
       },
       {
         "type": "B/H",
         "spec": "0.6",
-        "prev": 262,
+        "prev": 264,
         "today": 0,
-        "cum": 262
+        "cum": 264
       },
       {
         "type": "B/H",
@@ -95450,51 +95458,51 @@ let DAILY_REPORTS = {
       {
         "type": "B/H",
         "spec": "1",
-        "prev": 375,
+        "prev": 379,
         "today": 0,
-        "cum": 375
+        "cum": 379
       },
       {
         "type": "B/H",
         "spec": "380(1.8)",
-        "prev": 111,
+        "prev": 112,
         "today": 0,
-        "cum": 111
+        "cum": 112
       },
       {
         "type": "B/H",
         "spec": "400(1.8)",
-        "prev": 44,
+        "prev": 45,
         "today": 0,
-        "cum": 44
+        "cum": 45
       },
       {
         "type": "B/H",
         "spec": "480(2.4)",
-        "prev": 184,
+        "prev": 189,
         "today": 0,
-        "cum": 184
+        "cum": 189
       },
       {
         "type": "B/H",
         "spec": "500(2.4)",
-        "prev": 275,
+        "prev": 277,
         "today": 0,
-        "cum": 275
+        "cum": 277
       },
       {
         "type": "D/T",
         "spec": "15t",
-        "prev": 722,
+        "prev": 731,
         "today": 0,
-        "cum": 722
+        "cum": 731
       },
       {
         "type": "D/T",
         "spec": "25t",
-        "prev": 892,
+        "prev": 910,
         "today": 0,
-        "cum": 892
+        "cum": 910
       },
       {
         "type": "암롤(22t)",
@@ -95506,16 +95514,16 @@ let DAILY_REPORTS = {
       {
         "type": "크로라드릴",
         "spec": "1식",
-        "prev": 195,
+        "prev": 198,
         "today": 0,
-        "cum": 195
+        "cum": 198
       },
       {
         "type": "살수차",
         "spec": "1식",
-        "prev": 188,
+        "prev": 189,
         "today": 0,
-        "cum": 188
+        "cum": 189
       },
       {
         "type": "오거",
@@ -95527,9 +95535,9 @@ let DAILY_REPORTS = {
       {
         "type": "카고크레인",
         "spec": "3.5T",
-        "prev": 9,
+        "prev": 10,
         "today": 0,
-        "cum": 9
+        "cum": 10
       },
       {
         "type": "고소작업차",
@@ -95548,36 +95556,36 @@ let DAILY_REPORTS = {
       {
         "type": "그레이더",
         "spec": "1식",
-        "prev": 51,
+        "prev": 52,
         "today": 0,
-        "cum": 51
+        "cum": 52
       },
       {
         "type": "진동로라",
         "spec": "1식",
-        "prev": 110,
-        "today": 1,
-        "cum": 111
+        "prev": 100,
+        "today": 0,
+        "cum": 100
       }
     ],
     "equipment": [
       {
         "type": "D/Z",
-        "prev": 565,
+        "prev": 574,
         "today": 0,
-        "cum": 565
+        "cum": 574
       },
       {
         "type": "B/H",
-        "prev": 1624,
-        "today": 2,
-        "cum": 1626
+        "prev": 1610,
+        "today": 0,
+        "cum": 1610
       },
       {
         "type": "D/T",
-        "prev": 1614,
+        "prev": 1641,
         "today": 0,
-        "cum": 1614
+        "cum": 1641
       },
       {
         "type": "암롤(22t)",
@@ -95587,15 +95595,15 @@ let DAILY_REPORTS = {
       },
       {
         "type": "크로라드릴",
-        "prev": 195,
+        "prev": 198,
         "today": 0,
-        "cum": 195
+        "cum": 198
       },
       {
         "type": "살수차",
-        "prev": 188,
+        "prev": 189,
         "today": 0,
-        "cum": 188
+        "cum": 189
       },
       {
         "type": "오거",
@@ -95605,9 +95613,9 @@ let DAILY_REPORTS = {
       },
       {
         "type": "카고크레인",
-        "prev": 9,
+        "prev": 10,
         "today": 0,
-        "cum": 9
+        "cum": 10
       },
       {
         "type": "고소작업차",
@@ -95623,25 +95631,25 @@ let DAILY_REPORTS = {
       },
       {
         "type": "그레이더",
-        "prev": 51,
+        "prev": 52,
         "today": 0,
-        "cum": 51
+        "cum": 52
       },
       {
         "type": "진동로라",
-        "prev": 110,
-        "today": 1,
-        "cum": 111
+        "prev": 100,
+        "today": 0,
+        "cum": 100
       }
     ],
     "equipment_total": {
-      "prev": 4479,
-      "today": 3,
-      "cum": 4482
+      "prev": 4497,
+      "today": 0,
+      "cum": 4497
     },
     "item_actuals": {
       "토공": {
-        "cum": 20241112869,
+        "cum": 20241279115,
         "total": 104325080885,
         "pct": 19.4
       },
@@ -95691,14 +95699,14 @@ let DAILY_REPORTS = {
         "pct": 0.0
       },
       "부대공": {
-        "cum": 284243104,
+        "cum": 284594104,
         "total": 3806661020,
-        "pct": 7.47
+        "pct": 7.48
       },
       "폐기물처리용역": {
-        "cum": 180108876,
+        "cum": 187254340,
         "total": 1113009593,
-        "pct": 16.18
+        "pct": 16.82
       }
     }
   },
@@ -95727,16 +95735,16 @@ let DAILY_REPORTS = {
       },
       "발파암깎기": {
         "design": 3794908,
-        "prev": 882694,
+        "prev": 882702,
         "today": 0,
-        "cum": 882694,
+        "cum": 882702,
         "start": "2025-04-05"
       },
       "흙쌓기(성토)": {
         "design": 7742307,
-        "prev": 1580040.919999999,
+        "prev": 1580051.159999999,
         "today": 0,
-        "cum": 1580040.919999999,
+        "cum": 1580051.159999999,
         "start": "2025-02-01"
       }
     },
@@ -95804,21 +95812,21 @@ let DAILY_REPORTS = {
     "personnel": [
       {
         "role": "직    원",
-        "prev": 5073,
+        "prev": 5097,
         "today": 0,
-        "cum": 5073
+        "cum": 5097
       },
       {
         "role": "하도급직원",
-        "prev": 190,
+        "prev": 192,
         "today": 0,
-        "cum": 190
+        "cum": 192
       },
       {
         "role": "작업반장",
-        "prev": 231,
+        "prev": 233,
         "today": 0,
-        "cum": 231
+        "cum": 233
       },
       {
         "role": "보통인부",
@@ -95858,9 +95866,9 @@ let DAILY_REPORTS = {
       },
       {
         "role": "신 호 수",
-        "prev": 549,
+        "prev": 558,
         "today": 0,
-        "cum": 549
+        "cum": 558
       },
       {
         "role": "조 적 공",
@@ -95870,9 +95878,9 @@ let DAILY_REPORTS = {
       },
       {
         "role": "법면보호공",
-        "prev": 40,
+        "prev": 45,
         "today": 0,
-        "cum": 40
+        "cum": 45
       },
       {
         "role": "상수도공",
@@ -95942,92 +95950,92 @@ let DAILY_REPORTS = {
       },
       {
         "role": "화약주임",
-        "prev": 80,
+        "prev": 81,
         "today": 0,
-        "cum": 80
+        "cum": 81
       },
       {
         "role": "장약공",
-        "prev": 105,
+        "prev": 108,
         "today": 0,
-        "cum": 105
+        "cum": 108
       }
     ],
     "personnel_total": {
-      "prev": 6612,
+      "prev": 6658,
       "today": 0,
-      "cum": 6612
+      "cum": 6658
     },
     "equipment_detail": [
       {
         "type": "D/Z",
         "spec": "D1",
-        "prev": 107,
+        "prev": 108,
         "today": 0,
-        "cum": 107
+        "cum": 108
       },
       {
         "type": "D/Z",
         "spec": "3K",
-        "prev": 41,
-        "today": 0,
-        "cum": 41
-      },
-      {
-        "type": "D/Z",
-        "spec": "5K",
-        "prev": 121,
-        "today": 0,
-        "cum": 121
-      },
-      {
-        "type": "D/Z",
-        "spec": "6H",
-        "prev": 58,
-        "today": 0,
-        "cum": 58
-      },
-      {
-        "type": "D/Z",
-        "spec": "10N",
         "prev": 42,
         "today": 0,
         "cum": 42
       },
       {
         "type": "D/Z",
-        "spec": "11N",
-        "prev": 25,
+        "spec": "5K",
+        "prev": 123,
         "today": 0,
-        "cum": 25
+        "cum": 123
+      },
+      {
+        "type": "D/Z",
+        "spec": "6H",
+        "prev": 59,
+        "today": 0,
+        "cum": 59
+      },
+      {
+        "type": "D/Z",
+        "spec": "10N",
+        "prev": 43,
+        "today": 0,
+        "cum": 43
+      },
+      {
+        "type": "D/Z",
+        "spec": "11N",
+        "prev": 26,
+        "today": 0,
+        "cum": 26
       },
       {
         "type": "D/Z",
         "spec": "11R",
-        "prev": 52,
+        "prev": 53,
         "today": 0,
-        "cum": 52
+        "cum": 53
       },
       {
         "type": "D/Z",
         "spec": "11T",
-        "prev": 119,
+        "prev": 120,
         "today": 0,
-        "cum": 119
+        "cum": 120
       },
       {
         "type": "B/H",
         "spec": "0.2",
-        "prev": 304,
-        "today": 3,
-        "cum": 307
+        "prev": 273,
+        "today": 0,
+        "cum": 273
       },
       {
         "type": "B/H",
         "spec": "0.6",
-        "prev": 262,
+        "prev": 264,
         "today": 0,
-        "cum": 262
+        "cum": 264
       },
       {
         "type": "B/H",
@@ -96039,51 +96047,51 @@ let DAILY_REPORTS = {
       {
         "type": "B/H",
         "spec": "1",
-        "prev": 375,
+        "prev": 379,
         "today": 0,
-        "cum": 375
+        "cum": 379
       },
       {
         "type": "B/H",
         "spec": "380(1.8)",
-        "prev": 111,
+        "prev": 112,
         "today": 0,
-        "cum": 111
+        "cum": 112
       },
       {
         "type": "B/H",
         "spec": "400(1.8)",
-        "prev": 44,
+        "prev": 45,
         "today": 0,
-        "cum": 44
+        "cum": 45
       },
       {
         "type": "B/H",
         "spec": "480(2.4)",
-        "prev": 184,
+        "prev": 189,
         "today": 0,
-        "cum": 184
+        "cum": 189
       },
       {
         "type": "B/H",
         "spec": "500(2.4)",
-        "prev": 275,
+        "prev": 277,
         "today": 0,
-        "cum": 275
+        "cum": 277
       },
       {
         "type": "D/T",
         "spec": "15t",
-        "prev": 722,
+        "prev": 731,
         "today": 0,
-        "cum": 722
+        "cum": 731
       },
       {
         "type": "D/T",
         "spec": "25t",
-        "prev": 892,
+        "prev": 910,
         "today": 0,
-        "cum": 892
+        "cum": 910
       },
       {
         "type": "암롤(22t)",
@@ -96095,16 +96103,16 @@ let DAILY_REPORTS = {
       {
         "type": "크로라드릴",
         "spec": "1식",
-        "prev": 195,
+        "prev": 198,
         "today": 0,
-        "cum": 195
+        "cum": 198
       },
       {
         "type": "살수차",
         "spec": "1식",
-        "prev": 188,
+        "prev": 189,
         "today": 0,
-        "cum": 188
+        "cum": 189
       },
       {
         "type": "오거",
@@ -96116,9 +96124,9 @@ let DAILY_REPORTS = {
       {
         "type": "카고크레인",
         "spec": "3.5T",
-        "prev": 9,
+        "prev": 10,
         "today": 0,
-        "cum": 9
+        "cum": 10
       },
       {
         "type": "고소작업차",
@@ -96137,36 +96145,36 @@ let DAILY_REPORTS = {
       {
         "type": "그레이더",
         "spec": "1식",
-        "prev": 51,
+        "prev": 52,
         "today": 0,
-        "cum": 51
+        "cum": 52
       },
       {
         "type": "진동로라",
         "spec": "1식",
-        "prev": 111,
-        "today": 1,
-        "cum": 112
+        "prev": 100,
+        "today": 0,
+        "cum": 100
       }
     ],
     "equipment": [
       {
         "type": "D/Z",
-        "prev": 565,
+        "prev": 574,
         "today": 0,
-        "cum": 565
+        "cum": 574
       },
       {
         "type": "B/H",
-        "prev": 1626,
-        "today": 3,
-        "cum": 1629
+        "prev": 1610,
+        "today": 0,
+        "cum": 1610
       },
       {
         "type": "D/T",
-        "prev": 1614,
+        "prev": 1641,
         "today": 0,
-        "cum": 1614
+        "cum": 1641
       },
       {
         "type": "암롤(22t)",
@@ -96176,15 +96184,15 @@ let DAILY_REPORTS = {
       },
       {
         "type": "크로라드릴",
-        "prev": 195,
+        "prev": 198,
         "today": 0,
-        "cum": 195
+        "cum": 198
       },
       {
         "type": "살수차",
-        "prev": 188,
+        "prev": 189,
         "today": 0,
-        "cum": 188
+        "cum": 189
       },
       {
         "type": "오거",
@@ -96194,9 +96202,9 @@ let DAILY_REPORTS = {
       },
       {
         "type": "카고크레인",
-        "prev": 9,
+        "prev": 10,
         "today": 0,
-        "cum": 9
+        "cum": 10
       },
       {
         "type": "고소작업차",
@@ -96212,25 +96220,25 @@ let DAILY_REPORTS = {
       },
       {
         "type": "그레이더",
-        "prev": 51,
+        "prev": 52,
         "today": 0,
-        "cum": 51
+        "cum": 52
       },
       {
         "type": "진동로라",
-        "prev": 111,
-        "today": 1,
-        "cum": 112
+        "prev": 100,
+        "today": 0,
+        "cum": 100
       }
     ],
     "equipment_total": {
-      "prev": 4482,
-      "today": 4,
-      "cum": 4486
+      "prev": 4497,
+      "today": 0,
+      "cum": 4497
     },
     "item_actuals": {
       "토공": {
-        "cum": 20241112869,
+        "cum": 20241279115,
         "total": 104325080885,
         "pct": 19.4
       },
@@ -96280,14 +96288,14 @@ let DAILY_REPORTS = {
         "pct": 0.0
       },
       "부대공": {
-        "cum": 284702319,
+        "cum": 285053319,
         "total": 3806661020,
-        "pct": 7.48
+        "pct": 7.49
       },
       "폐기물처리용역": {
-        "cum": 180108876,
+        "cum": 187254340,
         "total": 1113009593,
-        "pct": 16.18
+        "pct": 16.82
       }
     }
   },
@@ -96316,16 +96324,16 @@ let DAILY_REPORTS = {
       },
       "발파암깎기": {
         "design": 3794908,
-        "prev": 882694,
+        "prev": 882702,
         "today": 0,
-        "cum": 882694,
+        "cum": 882702,
         "start": "2025-04-05"
       },
       "흙쌓기(성토)": {
         "design": 7742307,
-        "prev": 1580040.919999999,
+        "prev": 1580051.159999999,
         "today": 0,
-        "cum": 1580040.919999999,
+        "cum": 1580051.159999999,
         "start": "2025-02-01"
       }
     },
@@ -96367,21 +96375,21 @@ let DAILY_REPORTS = {
     "personnel": [
       {
         "role": "직    원",
-        "prev": 5073,
+        "prev": 5097,
         "today": 0,
-        "cum": 5073
+        "cum": 5097
       },
       {
         "role": "하도급직원",
-        "prev": 190,
+        "prev": 192,
         "today": 0,
-        "cum": 190
+        "cum": 192
       },
       {
         "role": "작업반장",
-        "prev": 231,
+        "prev": 233,
         "today": 0,
-        "cum": 231
+        "cum": 233
       },
       {
         "role": "보통인부",
@@ -96421,9 +96429,9 @@ let DAILY_REPORTS = {
       },
       {
         "role": "신 호 수",
-        "prev": 549,
+        "prev": 558,
         "today": 0,
-        "cum": 549
+        "cum": 558
       },
       {
         "role": "조 적 공",
@@ -96433,9 +96441,9 @@ let DAILY_REPORTS = {
       },
       {
         "role": "법면보호공",
-        "prev": 40,
+        "prev": 45,
         "today": 0,
-        "cum": 40
+        "cum": 45
       },
       {
         "role": "상수도공",
@@ -96505,92 +96513,92 @@ let DAILY_REPORTS = {
       },
       {
         "role": "화약주임",
-        "prev": 80,
+        "prev": 81,
         "today": 0,
-        "cum": 80
+        "cum": 81
       },
       {
         "role": "장약공",
-        "prev": 105,
+        "prev": 108,
         "today": 0,
-        "cum": 105
+        "cum": 108
       }
     ],
     "personnel_total": {
-      "prev": 6612,
+      "prev": 6658,
       "today": 0,
-      "cum": 6612
+      "cum": 6658
     },
     "equipment_detail": [
       {
         "type": "D/Z",
         "spec": "D1",
-        "prev": 107,
+        "prev": 108,
         "today": 0,
-        "cum": 107
+        "cum": 108
       },
       {
         "type": "D/Z",
         "spec": "3K",
-        "prev": 41,
-        "today": 0,
-        "cum": 41
-      },
-      {
-        "type": "D/Z",
-        "spec": "5K",
-        "prev": 121,
-        "today": 0,
-        "cum": 121
-      },
-      {
-        "type": "D/Z",
-        "spec": "6H",
-        "prev": 58,
-        "today": 0,
-        "cum": 58
-      },
-      {
-        "type": "D/Z",
-        "spec": "10N",
         "prev": 42,
         "today": 0,
         "cum": 42
       },
       {
         "type": "D/Z",
-        "spec": "11N",
-        "prev": 25,
+        "spec": "5K",
+        "prev": 123,
         "today": 0,
-        "cum": 25
+        "cum": 123
+      },
+      {
+        "type": "D/Z",
+        "spec": "6H",
+        "prev": 59,
+        "today": 0,
+        "cum": 59
+      },
+      {
+        "type": "D/Z",
+        "spec": "10N",
+        "prev": 43,
+        "today": 0,
+        "cum": 43
+      },
+      {
+        "type": "D/Z",
+        "spec": "11N",
+        "prev": 26,
+        "today": 0,
+        "cum": 26
       },
       {
         "type": "D/Z",
         "spec": "11R",
-        "prev": 52,
+        "prev": 53,
         "today": 0,
-        "cum": 52
+        "cum": 53
       },
       {
         "type": "D/Z",
         "spec": "11T",
-        "prev": 119,
+        "prev": 120,
         "today": 0,
-        "cum": 119
+        "cum": 120
       },
       {
         "type": "B/H",
         "spec": "0.2",
-        "prev": 307,
-        "today": 3,
-        "cum": 310
+        "prev": 273,
+        "today": 0,
+        "cum": 273
       },
       {
         "type": "B/H",
         "spec": "0.6",
-        "prev": 262,
+        "prev": 264,
         "today": 0,
-        "cum": 262
+        "cum": 264
       },
       {
         "type": "B/H",
@@ -96602,51 +96610,51 @@ let DAILY_REPORTS = {
       {
         "type": "B/H",
         "spec": "1",
-        "prev": 375,
+        "prev": 379,
         "today": 0,
-        "cum": 375
+        "cum": 379
       },
       {
         "type": "B/H",
         "spec": "380(1.8)",
-        "prev": 111,
+        "prev": 112,
         "today": 0,
-        "cum": 111
+        "cum": 112
       },
       {
         "type": "B/H",
         "spec": "400(1.8)",
-        "prev": 44,
+        "prev": 45,
         "today": 0,
-        "cum": 44
+        "cum": 45
       },
       {
         "type": "B/H",
         "spec": "480(2.4)",
-        "prev": 184,
+        "prev": 189,
         "today": 0,
-        "cum": 184
+        "cum": 189
       },
       {
         "type": "B/H",
         "spec": "500(2.4)",
-        "prev": 275,
+        "prev": 277,
         "today": 0,
-        "cum": 275
+        "cum": 277
       },
       {
         "type": "D/T",
         "spec": "15t",
-        "prev": 722,
+        "prev": 731,
         "today": 0,
-        "cum": 722
+        "cum": 731
       },
       {
         "type": "D/T",
         "spec": "25t",
-        "prev": 892,
+        "prev": 910,
         "today": 0,
-        "cum": 892
+        "cum": 910
       },
       {
         "type": "암롤(22t)",
@@ -96658,16 +96666,16 @@ let DAILY_REPORTS = {
       {
         "type": "크로라드릴",
         "spec": "1식",
-        "prev": 195,
+        "prev": 198,
         "today": 0,
-        "cum": 195
+        "cum": 198
       },
       {
         "type": "살수차",
         "spec": "1식",
-        "prev": 188,
+        "prev": 189,
         "today": 0,
-        "cum": 188
+        "cum": 189
       },
       {
         "type": "오거",
@@ -96679,9 +96687,9 @@ let DAILY_REPORTS = {
       {
         "type": "카고크레인",
         "spec": "3.5T",
-        "prev": 9,
+        "prev": 10,
         "today": 0,
-        "cum": 9
+        "cum": 10
       },
       {
         "type": "고소작업차",
@@ -96700,36 +96708,36 @@ let DAILY_REPORTS = {
       {
         "type": "그레이더",
         "spec": "1식",
-        "prev": 51,
+        "prev": 52,
         "today": 0,
-        "cum": 51
+        "cum": 52
       },
       {
         "type": "진동로라",
         "spec": "1식",
-        "prev": 112,
-        "today": 1,
-        "cum": 113
+        "prev": 100,
+        "today": 0,
+        "cum": 100
       }
     ],
     "equipment": [
       {
         "type": "D/Z",
-        "prev": 565,
+        "prev": 574,
         "today": 0,
-        "cum": 565
+        "cum": 574
       },
       {
         "type": "B/H",
-        "prev": 1629,
-        "today": 3,
-        "cum": 1632
+        "prev": 1610,
+        "today": 0,
+        "cum": 1610
       },
       {
         "type": "D/T",
-        "prev": 1614,
+        "prev": 1641,
         "today": 0,
-        "cum": 1614
+        "cum": 1641
       },
       {
         "type": "암롤(22t)",
@@ -96739,15 +96747,15 @@ let DAILY_REPORTS = {
       },
       {
         "type": "크로라드릴",
-        "prev": 195,
+        "prev": 198,
         "today": 0,
-        "cum": 195
+        "cum": 198
       },
       {
         "type": "살수차",
-        "prev": 188,
+        "prev": 189,
         "today": 0,
-        "cum": 188
+        "cum": 189
       },
       {
         "type": "오거",
@@ -96757,9 +96765,9 @@ let DAILY_REPORTS = {
       },
       {
         "type": "카고크레인",
-        "prev": 9,
+        "prev": 10,
         "today": 0,
-        "cum": 9
+        "cum": 10
       },
       {
         "type": "고소작업차",
@@ -96775,25 +96783,25 @@ let DAILY_REPORTS = {
       },
       {
         "type": "그레이더",
-        "prev": 51,
+        "prev": 52,
         "today": 0,
-        "cum": 51
+        "cum": 52
       },
       {
         "type": "진동로라",
-        "prev": 112,
-        "today": 1,
-        "cum": 113
+        "prev": 100,
+        "today": 0,
+        "cum": 100
       }
     ],
     "equipment_total": {
-      "prev": 4486,
-      "today": 4,
-      "cum": 4490
+      "prev": 4497,
+      "today": 0,
+      "cum": 4497
     },
     "item_actuals": {
       "토공": {
-        "cum": 20241112869,
+        "cum": 20241279115,
         "total": 104325080885,
         "pct": 19.4
       },
@@ -96843,14 +96851,14 @@ let DAILY_REPORTS = {
         "pct": 0.0
       },
       "부대공": {
-        "cum": 285161534,
+        "cum": 285512534,
         "total": 3806661020,
-        "pct": 7.49
+        "pct": 7.5
       },
       "폐기물처리용역": {
-        "cum": 180108876,
+        "cum": 187254340,
         "total": 1113009593,
-        "pct": 16.18
+        "pct": 16.82
       }
     }
   },
@@ -96879,16 +96887,16 @@ let DAILY_REPORTS = {
       },
       "발파암깎기": {
         "design": 3794908,
-        "prev": 882694,
+        "prev": 882702,
         "today": 0,
-        "cum": 882694,
+        "cum": 882702,
         "start": "2025-04-05"
       },
       "흙쌓기(성토)": {
         "design": 7742307,
-        "prev": 1580040.919999999,
+        "prev": 1580051.159999999,
         "today": 0,
-        "cum": 1580040.919999999,
+        "cum": 1580051.159999999,
         "start": "2025-02-01"
       }
     },
@@ -96934,21 +96942,21 @@ let DAILY_REPORTS = {
     "personnel": [
       {
         "role": "직    원",
-        "prev": 5073,
+        "prev": 5097,
         "today": 0,
-        "cum": 5073
+        "cum": 5097
       },
       {
         "role": "하도급직원",
-        "prev": 190,
+        "prev": 192,
         "today": 0,
-        "cum": 190
+        "cum": 192
       },
       {
         "role": "작업반장",
-        "prev": 231,
+        "prev": 233,
         "today": 0,
-        "cum": 231
+        "cum": 233
       },
       {
         "role": "보통인부",
@@ -96988,9 +96996,9 @@ let DAILY_REPORTS = {
       },
       {
         "role": "신 호 수",
-        "prev": 549,
+        "prev": 558,
         "today": 0,
-        "cum": 549
+        "cum": 558
       },
       {
         "role": "조 적 공",
@@ -97000,9 +97008,9 @@ let DAILY_REPORTS = {
       },
       {
         "role": "법면보호공",
-        "prev": 40,
+        "prev": 45,
         "today": 0,
-        "cum": 40
+        "cum": 45
       },
       {
         "role": "상수도공",
@@ -97072,92 +97080,92 @@ let DAILY_REPORTS = {
       },
       {
         "role": "화약주임",
-        "prev": 80,
+        "prev": 81,
         "today": 0,
-        "cum": 80
+        "cum": 81
       },
       {
         "role": "장약공",
-        "prev": 105,
+        "prev": 108,
         "today": 0,
-        "cum": 105
+        "cum": 108
       }
     ],
     "personnel_total": {
-      "prev": 6612,
+      "prev": 6658,
       "today": 0,
-      "cum": 6612
+      "cum": 6658
     },
     "equipment_detail": [
       {
         "type": "D/Z",
         "spec": "D1",
-        "prev": 107,
+        "prev": 108,
         "today": 0,
-        "cum": 107
+        "cum": 108
       },
       {
         "type": "D/Z",
         "spec": "3K",
-        "prev": 41,
-        "today": 0,
-        "cum": 41
-      },
-      {
-        "type": "D/Z",
-        "spec": "5K",
-        "prev": 121,
-        "today": 0,
-        "cum": 121
-      },
-      {
-        "type": "D/Z",
-        "spec": "6H",
-        "prev": 58,
-        "today": 0,
-        "cum": 58
-      },
-      {
-        "type": "D/Z",
-        "spec": "10N",
         "prev": 42,
         "today": 0,
         "cum": 42
       },
       {
         "type": "D/Z",
-        "spec": "11N",
-        "prev": 25,
+        "spec": "5K",
+        "prev": 123,
         "today": 0,
-        "cum": 25
+        "cum": 123
+      },
+      {
+        "type": "D/Z",
+        "spec": "6H",
+        "prev": 59,
+        "today": 0,
+        "cum": 59
+      },
+      {
+        "type": "D/Z",
+        "spec": "10N",
+        "prev": 43,
+        "today": 0,
+        "cum": 43
+      },
+      {
+        "type": "D/Z",
+        "spec": "11N",
+        "prev": 26,
+        "today": 0,
+        "cum": 26
       },
       {
         "type": "D/Z",
         "spec": "11R",
-        "prev": 52,
+        "prev": 53,
         "today": 0,
-        "cum": 52
+        "cum": 53
       },
       {
         "type": "D/Z",
         "spec": "11T",
-        "prev": 119,
+        "prev": 120,
         "today": 0,
-        "cum": 119
+        "cum": 120
       },
       {
         "type": "B/H",
         "spec": "0.2",
-        "prev": 310,
+        "prev": 273,
         "today": 0,
-        "cum": 310
+        "cum": 273
       },
       {
         "type": "B/H",
         "spec": "0.6",
-        "prev": 262,
+        "prev": 264,
         "today": 0,
-        "cum": 262
+        "cum": 264
       },
       {
         "type": "B/H",
@@ -97169,51 +97177,51 @@ let DAILY_REPORTS = {
       {
         "type": "B/H",
         "spec": "1",
-        "prev": 375,
+        "prev": 379,
         "today": 0,
-        "cum": 375
+        "cum": 379
       },
       {
         "type": "B/H",
         "spec": "380(1.8)",
-        "prev": 111,
+        "prev": 112,
         "today": 0,
-        "cum": 111
+        "cum": 112
       },
       {
         "type": "B/H",
         "spec": "400(1.8)",
-        "prev": 44,
+        "prev": 45,
         "today": 0,
-        "cum": 44
+        "cum": 45
       },
       {
         "type": "B/H",
         "spec": "480(2.4)",
-        "prev": 184,
+        "prev": 189,
         "today": 0,
-        "cum": 184
+        "cum": 189
       },
       {
         "type": "B/H",
         "spec": "500(2.4)",
-        "prev": 275,
+        "prev": 277,
         "today": 0,
-        "cum": 275
+        "cum": 277
       },
       {
         "type": "D/T",
         "spec": "15t",
-        "prev": 722,
+        "prev": 731,
         "today": 0,
-        "cum": 722
+        "cum": 731
       },
       {
         "type": "D/T",
         "spec": "25t",
-        "prev": 892,
+        "prev": 910,
         "today": 0,
-        "cum": 892
+        "cum": 910
       },
       {
         "type": "암롤(22t)",
@@ -97225,16 +97233,16 @@ let DAILY_REPORTS = {
       {
         "type": "크로라드릴",
         "spec": "1식",
-        "prev": 195,
+        "prev": 198,
         "today": 0,
-        "cum": 195
+        "cum": 198
       },
       {
         "type": "살수차",
         "spec": "1식",
-        "prev": 188,
+        "prev": 189,
         "today": 0,
-        "cum": 188
+        "cum": 189
       },
       {
         "type": "오거",
@@ -97246,9 +97254,9 @@ let DAILY_REPORTS = {
       {
         "type": "카고크레인",
         "spec": "3.5T",
-        "prev": 9,
+        "prev": 10,
         "today": 0,
-        "cum": 9
+        "cum": 10
       },
       {
         "type": "고소작업차",
@@ -97267,36 +97275,36 @@ let DAILY_REPORTS = {
       {
         "type": "그레이더",
         "spec": "1식",
-        "prev": 51,
+        "prev": 52,
         "today": 0,
-        "cum": 51
+        "cum": 52
       },
       {
         "type": "진동로라",
         "spec": "1식",
-        "prev": 113,
+        "prev": 100,
         "today": 0,
-        "cum": 113
+        "cum": 100
       }
     ],
     "equipment": [
       {
         "type": "D/Z",
-        "prev": 565,
+        "prev": 574,
         "today": 0,
-        "cum": 565
+        "cum": 574
       },
       {
         "type": "B/H",
-        "prev": 1632,
+        "prev": 1610,
         "today": 0,
-        "cum": 1632
+        "cum": 1610
       },
       {
         "type": "D/T",
-        "prev": 1614,
+        "prev": 1641,
         "today": 0,
-        "cum": 1614
+        "cum": 1641
       },
       {
         "type": "암롤(22t)",
@@ -97306,15 +97314,15 @@ let DAILY_REPORTS = {
       },
       {
         "type": "크로라드릴",
-        "prev": 195,
+        "prev": 198,
         "today": 0,
-        "cum": 195
+        "cum": 198
       },
       {
         "type": "살수차",
-        "prev": 188,
+        "prev": 189,
         "today": 0,
-        "cum": 188
+        "cum": 189
       },
       {
         "type": "오거",
@@ -97324,9 +97332,9 @@ let DAILY_REPORTS = {
       },
       {
         "type": "카고크레인",
-        "prev": 9,
+        "prev": 10,
         "today": 0,
-        "cum": 9
+        "cum": 10
       },
       {
         "type": "고소작업차",
@@ -97342,25 +97350,25 @@ let DAILY_REPORTS = {
       },
       {
         "type": "그레이더",
-        "prev": 51,
+        "prev": 52,
         "today": 0,
-        "cum": 51
+        "cum": 52
       },
       {
         "type": "진동로라",
-        "prev": 113,
+        "prev": 100,
         "today": 0,
-        "cum": 113
+        "cum": 100
       }
     ],
     "equipment_total": {
-      "prev": 4490,
+      "prev": 4497,
       "today": 0,
-      "cum": 4490
+      "cum": 4497
     },
     "item_actuals": {
       "토공": {
-        "cum": 20241112869,
+        "cum": 20241279115,
         "total": 104325080885,
         "pct": 19.4
       },
@@ -97410,14 +97418,14 @@ let DAILY_REPORTS = {
         "pct": 0.0
       },
       "부대공": {
-        "cum": 285620749,
+        "cum": 285971749,
         "total": 3806661020,
-        "pct": 7.5
+        "pct": 7.51
       },
       "폐기물처리용역": {
-        "cum": 180108876,
+        "cum": 187254340,
         "total": 1113009593,
-        "pct": 16.18
+        "pct": 16.82
       }
     }
   },
@@ -97427,7 +97435,7 @@ let DAILY_REPORTS = {
     "progress": {
       "plan": 10.51,
       "actual": 13.55,
-      "diff": 128.9
+      "diff": 128.91
     },
     "earth": {
       "토사": {
@@ -97446,16 +97454,16 @@ let DAILY_REPORTS = {
       },
       "발파암깎기": {
         "design": 3794908,
-        "prev": 882694,
+        "prev": 882702,
         "today": 0,
-        "cum": 882694,
+        "cum": 882702,
         "start": "2025-04-05"
       },
       "흙쌓기(성토)": {
         "design": 7742307,
-        "prev": 1580040.919999999,
+        "prev": 1580051.159999999,
         "today": 0,
-        "cum": 1580040.919999999,
+        "cum": 1580051.159999999,
         "start": "2025-02-01"
       }
     },
@@ -97532,21 +97540,21 @@ let DAILY_REPORTS = {
     "personnel": [
       {
         "role": "직    원",
-        "prev": 5073,
+        "prev": 5097,
         "today": 0,
-        "cum": 5073
+        "cum": 5097
       },
       {
         "role": "하도급직원",
-        "prev": 190,
+        "prev": 192,
         "today": 0,
-        "cum": 190
+        "cum": 192
       },
       {
         "role": "작업반장",
-        "prev": 231,
+        "prev": 233,
         "today": 0,
-        "cum": 231
+        "cum": 233
       },
       {
         "role": "보통인부",
@@ -97586,9 +97594,9 @@ let DAILY_REPORTS = {
       },
       {
         "role": "신 호 수",
-        "prev": 549,
+        "prev": 558,
         "today": 0,
-        "cum": 549
+        "cum": 558
       },
       {
         "role": "조 적 공",
@@ -97598,9 +97606,9 @@ let DAILY_REPORTS = {
       },
       {
         "role": "법면보호공",
-        "prev": 40,
+        "prev": 45,
         "today": 0,
-        "cum": 40
+        "cum": 45
       },
       {
         "role": "상수도공",
@@ -97670,92 +97678,92 @@ let DAILY_REPORTS = {
       },
       {
         "role": "화약주임",
-        "prev": 80,
+        "prev": 81,
         "today": 0,
-        "cum": 80
+        "cum": 81
       },
       {
         "role": "장약공",
-        "prev": 105,
+        "prev": 108,
         "today": 0,
-        "cum": 105
+        "cum": 108
       }
     ],
     "personnel_total": {
-      "prev": 6612,
+      "prev": 6658,
       "today": 0,
-      "cum": 6612
+      "cum": 6658
     },
     "equipment_detail": [
       {
         "type": "D/Z",
         "spec": "D1",
-        "prev": 107,
+        "prev": 108,
         "today": 0,
-        "cum": 107
+        "cum": 108
       },
       {
         "type": "D/Z",
         "spec": "3K",
-        "prev": 41,
-        "today": 0,
-        "cum": 41
-      },
-      {
-        "type": "D/Z",
-        "spec": "5K",
-        "prev": 121,
-        "today": 0,
-        "cum": 121
-      },
-      {
-        "type": "D/Z",
-        "spec": "6H",
-        "prev": 58,
-        "today": 0,
-        "cum": 58
-      },
-      {
-        "type": "D/Z",
-        "spec": "10N",
         "prev": 42,
         "today": 0,
         "cum": 42
       },
       {
         "type": "D/Z",
-        "spec": "11N",
-        "prev": 25,
+        "spec": "5K",
+        "prev": 123,
         "today": 0,
-        "cum": 25
+        "cum": 123
+      },
+      {
+        "type": "D/Z",
+        "spec": "6H",
+        "prev": 59,
+        "today": 0,
+        "cum": 59
+      },
+      {
+        "type": "D/Z",
+        "spec": "10N",
+        "prev": 43,
+        "today": 0,
+        "cum": 43
+      },
+      {
+        "type": "D/Z",
+        "spec": "11N",
+        "prev": 26,
+        "today": 0,
+        "cum": 26
       },
       {
         "type": "D/Z",
         "spec": "11R",
-        "prev": 52,
+        "prev": 53,
         "today": 0,
-        "cum": 52
+        "cum": 53
       },
       {
         "type": "D/Z",
         "spec": "11T",
-        "prev": 119,
+        "prev": 120,
         "today": 0,
-        "cum": 119
+        "cum": 120
       },
       {
         "type": "B/H",
         "spec": "0.2",
-        "prev": 310,
-        "today": 2,
-        "cum": 312
+        "prev": 273,
+        "today": 0,
+        "cum": 273
       },
       {
         "type": "B/H",
         "spec": "0.6",
-        "prev": 262,
+        "prev": 264,
         "today": 0,
-        "cum": 262
+        "cum": 264
       },
       {
         "type": "B/H",
@@ -97767,51 +97775,51 @@ let DAILY_REPORTS = {
       {
         "type": "B/H",
         "spec": "1",
-        "prev": 375,
+        "prev": 379,
         "today": 0,
-        "cum": 375
+        "cum": 379
       },
       {
         "type": "B/H",
         "spec": "380(1.8)",
-        "prev": 111,
+        "prev": 112,
         "today": 0,
-        "cum": 111
+        "cum": 112
       },
       {
         "type": "B/H",
         "spec": "400(1.8)",
-        "prev": 44,
+        "prev": 45,
         "today": 0,
-        "cum": 44
+        "cum": 45
       },
       {
         "type": "B/H",
         "spec": "480(2.4)",
-        "prev": 184,
+        "prev": 189,
         "today": 0,
-        "cum": 184
+        "cum": 189
       },
       {
         "type": "B/H",
         "spec": "500(2.4)",
-        "prev": 275,
+        "prev": 277,
         "today": 0,
-        "cum": 275
+        "cum": 277
       },
       {
         "type": "D/T",
         "spec": "15t",
-        "prev": 722,
+        "prev": 731,
         "today": 0,
-        "cum": 722
+        "cum": 731
       },
       {
         "type": "D/T",
         "spec": "25t",
-        "prev": 892,
+        "prev": 910,
         "today": 0,
-        "cum": 892
+        "cum": 910
       },
       {
         "type": "암롤(22t)",
@@ -97823,16 +97831,16 @@ let DAILY_REPORTS = {
       {
         "type": "크로라드릴",
         "spec": "1식",
-        "prev": 195,
+        "prev": 198,
         "today": 0,
-        "cum": 195
+        "cum": 198
       },
       {
         "type": "살수차",
         "spec": "1식",
-        "prev": 188,
+        "prev": 189,
         "today": 0,
-        "cum": 188
+        "cum": 189
       },
       {
         "type": "오거",
@@ -97844,9 +97852,9 @@ let DAILY_REPORTS = {
       {
         "type": "카고크레인",
         "spec": "3.5T",
-        "prev": 9,
+        "prev": 10,
         "today": 0,
-        "cum": 9
+        "cum": 10
       },
       {
         "type": "고소작업차",
@@ -97865,36 +97873,36 @@ let DAILY_REPORTS = {
       {
         "type": "그레이더",
         "spec": "1식",
-        "prev": 51,
+        "prev": 52,
         "today": 0,
-        "cum": 51
+        "cum": 52
       },
       {
         "type": "진동로라",
         "spec": "1식",
-        "prev": 113,
-        "today": 1,
-        "cum": 114
+        "prev": 100,
+        "today": 0,
+        "cum": 100
       }
     ],
     "equipment": [
       {
         "type": "D/Z",
-        "prev": 565,
+        "prev": 574,
         "today": 0,
-        "cum": 565
+        "cum": 574
       },
       {
         "type": "B/H",
-        "prev": 1632,
-        "today": 2,
-        "cum": 1634
+        "prev": 1610,
+        "today": 0,
+        "cum": 1610
       },
       {
         "type": "D/T",
-        "prev": 1614,
+        "prev": 1641,
         "today": 0,
-        "cum": 1614
+        "cum": 1641
       },
       {
         "type": "암롤(22t)",
@@ -97904,15 +97912,15 @@ let DAILY_REPORTS = {
       },
       {
         "type": "크로라드릴",
-        "prev": 195,
+        "prev": 198,
         "today": 0,
-        "cum": 195
+        "cum": 198
       },
       {
         "type": "살수차",
-        "prev": 188,
+        "prev": 189,
         "today": 0,
-        "cum": 188
+        "cum": 189
       },
       {
         "type": "오거",
@@ -97922,9 +97930,9 @@ let DAILY_REPORTS = {
       },
       {
         "type": "카고크레인",
-        "prev": 9,
+        "prev": 10,
         "today": 0,
-        "cum": 9
+        "cum": 10
       },
       {
         "type": "고소작업차",
@@ -97940,25 +97948,25 @@ let DAILY_REPORTS = {
       },
       {
         "type": "그레이더",
-        "prev": 51,
+        "prev": 52,
         "today": 0,
-        "cum": 51
+        "cum": 52
       },
       {
         "type": "진동로라",
-        "prev": 113,
-        "today": 1,
-        "cum": 114
+        "prev": 100,
+        "today": 0,
+        "cum": 100
       }
     ],
     "equipment_total": {
-      "prev": 4490,
-      "today": 3,
-      "cum": 4493
+      "prev": 4497,
+      "today": 0,
+      "cum": 4497
     },
     "item_actuals": {
       "토공": {
-        "cum": 20241112869,
+        "cum": 20241279115,
         "total": 104325080885,
         "pct": 19.4
       },
@@ -98008,14 +98016,14 @@ let DAILY_REPORTS = {
         "pct": 0.0
       },
       "부대공": {
-        "cum": 286079964,
+        "cum": 286430964,
         "total": 3806661020,
         "pct": 7.52
       },
       "폐기물처리용역": {
-        "cum": 180108876,
+        "cum": 187254340,
         "total": 1113009593,
-        "pct": 16.18
+        "pct": 16.82
       }
     }
   },
@@ -98044,16 +98052,16 @@ let DAILY_REPORTS = {
       },
       "발파암깎기": {
         "design": 3794908,
-        "prev": 882694,
+        "prev": 882702,
         "today": 0,
-        "cum": 882694,
+        "cum": 882702,
         "start": "2025-04-05"
       },
       "흙쌓기(성토)": {
         "design": 7742307,
-        "prev": 1580040.919999999,
+        "prev": 1580051.159999999,
         "today": 0,
-        "cum": 1580040.919999999,
+        "cum": 1580051.159999999,
         "start": "2025-02-01"
       }
     },
@@ -98131,21 +98139,21 @@ let DAILY_REPORTS = {
     "personnel": [
       {
         "role": "직    원",
-        "prev": 5073,
+        "prev": 5097,
         "today": 0,
-        "cum": 5073
+        "cum": 5097
       },
       {
         "role": "하도급직원",
-        "prev": 190,
+        "prev": 192,
         "today": 0,
-        "cum": 190
+        "cum": 192
       },
       {
         "role": "작업반장",
-        "prev": 231,
+        "prev": 233,
         "today": 0,
-        "cum": 231
+        "cum": 233
       },
       {
         "role": "보통인부",
@@ -98185,9 +98193,9 @@ let DAILY_REPORTS = {
       },
       {
         "role": "신 호 수",
-        "prev": 549,
+        "prev": 558,
         "today": 0,
-        "cum": 549
+        "cum": 558
       },
       {
         "role": "조 적 공",
@@ -98197,9 +98205,9 @@ let DAILY_REPORTS = {
       },
       {
         "role": "법면보호공",
-        "prev": 40,
+        "prev": 45,
         "today": 0,
-        "cum": 40
+        "cum": 45
       },
       {
         "role": "상수도공",
@@ -98269,92 +98277,92 @@ let DAILY_REPORTS = {
       },
       {
         "role": "화약주임",
-        "prev": 80,
+        "prev": 81,
         "today": 0,
-        "cum": 80
+        "cum": 81
       },
       {
         "role": "장약공",
-        "prev": 105,
+        "prev": 108,
         "today": 0,
-        "cum": 105
+        "cum": 108
       }
     ],
     "personnel_total": {
-      "prev": 6612,
+      "prev": 6658,
       "today": 0,
-      "cum": 6612
+      "cum": 6658
     },
     "equipment_detail": [
       {
         "type": "D/Z",
         "spec": "D1",
-        "prev": 107,
+        "prev": 108,
         "today": 0,
-        "cum": 107
+        "cum": 108
       },
       {
         "type": "D/Z",
         "spec": "3K",
-        "prev": 41,
-        "today": 0,
-        "cum": 41
-      },
-      {
-        "type": "D/Z",
-        "spec": "5K",
-        "prev": 121,
-        "today": 0,
-        "cum": 121
-      },
-      {
-        "type": "D/Z",
-        "spec": "6H",
-        "prev": 58,
-        "today": 0,
-        "cum": 58
-      },
-      {
-        "type": "D/Z",
-        "spec": "10N",
         "prev": 42,
         "today": 0,
         "cum": 42
       },
       {
         "type": "D/Z",
-        "spec": "11N",
-        "prev": 25,
+        "spec": "5K",
+        "prev": 123,
         "today": 0,
-        "cum": 25
+        "cum": 123
+      },
+      {
+        "type": "D/Z",
+        "spec": "6H",
+        "prev": 59,
+        "today": 0,
+        "cum": 59
+      },
+      {
+        "type": "D/Z",
+        "spec": "10N",
+        "prev": 43,
+        "today": 0,
+        "cum": 43
+      },
+      {
+        "type": "D/Z",
+        "spec": "11N",
+        "prev": 26,
+        "today": 0,
+        "cum": 26
       },
       {
         "type": "D/Z",
         "spec": "11R",
-        "prev": 52,
+        "prev": 53,
         "today": 0,
-        "cum": 52
+        "cum": 53
       },
       {
         "type": "D/Z",
         "spec": "11T",
-        "prev": 119,
+        "prev": 120,
         "today": 0,
-        "cum": 119
+        "cum": 120
       },
       {
         "type": "B/H",
         "spec": "0.2",
-        "prev": 312,
-        "today": 1,
-        "cum": 313
+        "prev": 273,
+        "today": 0,
+        "cum": 273
       },
       {
         "type": "B/H",
         "spec": "0.6",
-        "prev": 262,
+        "prev": 264,
         "today": 0,
-        "cum": 262
+        "cum": 264
       },
       {
         "type": "B/H",
@@ -98366,51 +98374,51 @@ let DAILY_REPORTS = {
       {
         "type": "B/H",
         "spec": "1",
-        "prev": 375,
+        "prev": 379,
         "today": 0,
-        "cum": 375
+        "cum": 379
       },
       {
         "type": "B/H",
         "spec": "380(1.8)",
-        "prev": 111,
+        "prev": 112,
         "today": 0,
-        "cum": 111
+        "cum": 112
       },
       {
         "type": "B/H",
         "spec": "400(1.8)",
-        "prev": 44,
+        "prev": 45,
         "today": 0,
-        "cum": 44
+        "cum": 45
       },
       {
         "type": "B/H",
         "spec": "480(2.4)",
-        "prev": 184,
+        "prev": 189,
         "today": 0,
-        "cum": 184
+        "cum": 189
       },
       {
         "type": "B/H",
         "spec": "500(2.4)",
-        "prev": 275,
+        "prev": 277,
         "today": 0,
-        "cum": 275
+        "cum": 277
       },
       {
         "type": "D/T",
         "spec": "15t",
-        "prev": 722,
+        "prev": 731,
         "today": 0,
-        "cum": 722
+        "cum": 731
       },
       {
         "type": "D/T",
         "spec": "25t",
-        "prev": 892,
+        "prev": 910,
         "today": 0,
-        "cum": 892
+        "cum": 910
       },
       {
         "type": "암롤(22t)",
@@ -98422,16 +98430,16 @@ let DAILY_REPORTS = {
       {
         "type": "크로라드릴",
         "spec": "1식",
-        "prev": 195,
+        "prev": 198,
         "today": 0,
-        "cum": 195
+        "cum": 198
       },
       {
         "type": "살수차",
         "spec": "1식",
-        "prev": 188,
+        "prev": 189,
         "today": 0,
-        "cum": 188
+        "cum": 189
       },
       {
         "type": "오거",
@@ -98443,9 +98451,9 @@ let DAILY_REPORTS = {
       {
         "type": "카고크레인",
         "spec": "3.5T",
-        "prev": 9,
+        "prev": 10,
         "today": 0,
-        "cum": 9
+        "cum": 10
       },
       {
         "type": "고소작업차",
@@ -98464,36 +98472,36 @@ let DAILY_REPORTS = {
       {
         "type": "그레이더",
         "spec": "1식",
-        "prev": 51,
+        "prev": 52,
         "today": 0,
-        "cum": 51
+        "cum": 52
       },
       {
         "type": "진동로라",
         "spec": "1식",
-        "prev": 114,
-        "today": 1,
-        "cum": 115
+        "prev": 100,
+        "today": 0,
+        "cum": 100
       }
     ],
     "equipment": [
       {
         "type": "D/Z",
-        "prev": 565,
+        "prev": 574,
         "today": 0,
-        "cum": 565
+        "cum": 574
       },
       {
         "type": "B/H",
-        "prev": 1634,
-        "today": 1,
-        "cum": 1635
+        "prev": 1610,
+        "today": 0,
+        "cum": 1610
       },
       {
         "type": "D/T",
-        "prev": 1614,
+        "prev": 1641,
         "today": 0,
-        "cum": 1614
+        "cum": 1641
       },
       {
         "type": "암롤(22t)",
@@ -98503,15 +98511,15 @@ let DAILY_REPORTS = {
       },
       {
         "type": "크로라드릴",
-        "prev": 195,
+        "prev": 198,
         "today": 0,
-        "cum": 195
+        "cum": 198
       },
       {
         "type": "살수차",
-        "prev": 188,
+        "prev": 189,
         "today": 0,
-        "cum": 188
+        "cum": 189
       },
       {
         "type": "오거",
@@ -98521,9 +98529,9 @@ let DAILY_REPORTS = {
       },
       {
         "type": "카고크레인",
-        "prev": 9,
+        "prev": 10,
         "today": 0,
-        "cum": 9
+        "cum": 10
       },
       {
         "type": "고소작업차",
@@ -98539,25 +98547,25 @@ let DAILY_REPORTS = {
       },
       {
         "type": "그레이더",
-        "prev": 51,
+        "prev": 52,
         "today": 0,
-        "cum": 51
+        "cum": 52
       },
       {
         "type": "진동로라",
-        "prev": 114,
-        "today": 1,
-        "cum": 115
+        "prev": 100,
+        "today": 0,
+        "cum": 100
       }
     ],
     "equipment_total": {
-      "prev": 4493,
-      "today": 2,
-      "cum": 4495
+      "prev": 4497,
+      "today": 0,
+      "cum": 4497
     },
     "item_actuals": {
       "토공": {
-        "cum": 20241112869,
+        "cum": 20241279115,
         "total": 104325080885,
         "pct": 19.4
       },
@@ -98607,14 +98615,14 @@ let DAILY_REPORTS = {
         "pct": 0.0
       },
       "부대공": {
-        "cum": 286539179,
+        "cum": 286890179,
         "total": 3806661020,
-        "pct": 7.53
+        "pct": 7.54
       },
       "폐기물처리용역": {
-        "cum": 180108876,
+        "cum": 187254340,
         "total": 1113009593,
-        "pct": 16.18
+        "pct": 16.82
       }
     }
   },
@@ -98624,7 +98632,7 @@ let DAILY_REPORTS = {
     "progress": {
       "plan": 10.66,
       "actual": 13.55,
-      "diff": 127.18
+      "diff": 127.19
     },
     "earth": {
       "토사": {
@@ -98643,16 +98651,16 @@ let DAILY_REPORTS = {
       },
       "발파암깎기": {
         "design": 3794908,
-        "prev": 882694,
+        "prev": 882702,
         "today": 0,
-        "cum": 882694,
+        "cum": 882702,
         "start": "2025-04-05"
       },
       "흙쌓기(성토)": {
         "design": 7742307,
-        "prev": 1580040.919999999,
+        "prev": 1580051.159999999,
         "today": 0,
-        "cum": 1580040.919999999,
+        "cum": 1580051.159999999,
         "start": "2025-02-01"
       }
     },
@@ -98730,21 +98738,21 @@ let DAILY_REPORTS = {
     "personnel": [
       {
         "role": "직    원",
-        "prev": 5073,
+        "prev": 5097,
         "today": 0,
-        "cum": 5073
+        "cum": 5097
       },
       {
         "role": "하도급직원",
-        "prev": 190,
+        "prev": 192,
         "today": 0,
-        "cum": 190
+        "cum": 192
       },
       {
         "role": "작업반장",
-        "prev": 231,
+        "prev": 233,
         "today": 0,
-        "cum": 231
+        "cum": 233
       },
       {
         "role": "보통인부",
@@ -98784,9 +98792,9 @@ let DAILY_REPORTS = {
       },
       {
         "role": "신 호 수",
-        "prev": 549,
+        "prev": 558,
         "today": 0,
-        "cum": 549
+        "cum": 558
       },
       {
         "role": "조 적 공",
@@ -98796,9 +98804,9 @@ let DAILY_REPORTS = {
       },
       {
         "role": "법면보호공",
-        "prev": 40,
+        "prev": 45,
         "today": 0,
-        "cum": 40
+        "cum": 45
       },
       {
         "role": "상수도공",
@@ -98868,92 +98876,92 @@ let DAILY_REPORTS = {
       },
       {
         "role": "화약주임",
-        "prev": 80,
+        "prev": 81,
         "today": 0,
-        "cum": 80
+        "cum": 81
       },
       {
         "role": "장약공",
-        "prev": 105,
+        "prev": 108,
         "today": 0,
-        "cum": 105
+        "cum": 108
       }
     ],
     "personnel_total": {
-      "prev": 6612,
+      "prev": 6658,
       "today": 0,
-      "cum": 6612
+      "cum": 6658
     },
     "equipment_detail": [
       {
         "type": "D/Z",
         "spec": "D1",
-        "prev": 107,
+        "prev": 108,
         "today": 0,
-        "cum": 107
+        "cum": 108
       },
       {
         "type": "D/Z",
         "spec": "3K",
-        "prev": 41,
-        "today": 0,
-        "cum": 41
-      },
-      {
-        "type": "D/Z",
-        "spec": "5K",
-        "prev": 121,
-        "today": 0,
-        "cum": 121
-      },
-      {
-        "type": "D/Z",
-        "spec": "6H",
-        "prev": 58,
-        "today": 0,
-        "cum": 58
-      },
-      {
-        "type": "D/Z",
-        "spec": "10N",
         "prev": 42,
         "today": 0,
         "cum": 42
       },
       {
         "type": "D/Z",
-        "spec": "11N",
-        "prev": 25,
+        "spec": "5K",
+        "prev": 123,
         "today": 0,
-        "cum": 25
+        "cum": 123
+      },
+      {
+        "type": "D/Z",
+        "spec": "6H",
+        "prev": 59,
+        "today": 0,
+        "cum": 59
+      },
+      {
+        "type": "D/Z",
+        "spec": "10N",
+        "prev": 43,
+        "today": 0,
+        "cum": 43
+      },
+      {
+        "type": "D/Z",
+        "spec": "11N",
+        "prev": 26,
+        "today": 0,
+        "cum": 26
       },
       {
         "type": "D/Z",
         "spec": "11R",
-        "prev": 52,
+        "prev": 53,
         "today": 0,
-        "cum": 52
+        "cum": 53
       },
       {
         "type": "D/Z",
         "spec": "11T",
-        "prev": 119,
+        "prev": 120,
         "today": 0,
-        "cum": 119
+        "cum": 120
       },
       {
         "type": "B/H",
         "spec": "0.2",
-        "prev": 313,
-        "today": 1,
-        "cum": 314
+        "prev": 273,
+        "today": 0,
+        "cum": 273
       },
       {
         "type": "B/H",
         "spec": "0.6",
-        "prev": 262,
+        "prev": 264,
         "today": 0,
-        "cum": 262
+        "cum": 264
       },
       {
         "type": "B/H",
@@ -98965,51 +98973,51 @@ let DAILY_REPORTS = {
       {
         "type": "B/H",
         "spec": "1",
-        "prev": 375,
+        "prev": 379,
         "today": 0,
-        "cum": 375
+        "cum": 379
       },
       {
         "type": "B/H",
         "spec": "380(1.8)",
-        "prev": 111,
+        "prev": 112,
         "today": 0,
-        "cum": 111
+        "cum": 112
       },
       {
         "type": "B/H",
         "spec": "400(1.8)",
-        "prev": 44,
+        "prev": 45,
         "today": 0,
-        "cum": 44
+        "cum": 45
       },
       {
         "type": "B/H",
         "spec": "480(2.4)",
-        "prev": 184,
+        "prev": 189,
         "today": 0,
-        "cum": 184
+        "cum": 189
       },
       {
         "type": "B/H",
         "spec": "500(2.4)",
-        "prev": 275,
+        "prev": 277,
         "today": 0,
-        "cum": 275
+        "cum": 277
       },
       {
         "type": "D/T",
         "spec": "15t",
-        "prev": 722,
+        "prev": 731,
         "today": 0,
-        "cum": 722
+        "cum": 731
       },
       {
         "type": "D/T",
         "spec": "25t",
-        "prev": 892,
+        "prev": 910,
         "today": 0,
-        "cum": 892
+        "cum": 910
       },
       {
         "type": "암롤(22t)",
@@ -99021,16 +99029,16 @@ let DAILY_REPORTS = {
       {
         "type": "크로라드릴",
         "spec": "1식",
-        "prev": 195,
+        "prev": 198,
         "today": 0,
-        "cum": 195
+        "cum": 198
       },
       {
         "type": "살수차",
         "spec": "1식",
-        "prev": 188,
+        "prev": 189,
         "today": 0,
-        "cum": 188
+        "cum": 189
       },
       {
         "type": "오거",
@@ -99042,9 +99050,9 @@ let DAILY_REPORTS = {
       {
         "type": "카고크레인",
         "spec": "3.5T",
-        "prev": 9,
+        "prev": 10,
         "today": 0,
-        "cum": 9
+        "cum": 10
       },
       {
         "type": "고소작업차",
@@ -99063,36 +99071,36 @@ let DAILY_REPORTS = {
       {
         "type": "그레이더",
         "spec": "1식",
-        "prev": 51,
+        "prev": 52,
         "today": 0,
-        "cum": 51
+        "cum": 52
       },
       {
         "type": "진동로라",
         "spec": "1식",
-        "prev": 115,
-        "today": 1,
-        "cum": 116
+        "prev": 100,
+        "today": 0,
+        "cum": 100
       }
     ],
     "equipment": [
       {
         "type": "D/Z",
-        "prev": 565,
+        "prev": 574,
         "today": 0,
-        "cum": 565
+        "cum": 574
       },
       {
         "type": "B/H",
-        "prev": 1635,
-        "today": 1,
-        "cum": 1636
+        "prev": 1610,
+        "today": 0,
+        "cum": 1610
       },
       {
         "type": "D/T",
-        "prev": 1614,
+        "prev": 1641,
         "today": 0,
-        "cum": 1614
+        "cum": 1641
       },
       {
         "type": "암롤(22t)",
@@ -99102,15 +99110,15 @@ let DAILY_REPORTS = {
       },
       {
         "type": "크로라드릴",
-        "prev": 195,
+        "prev": 198,
         "today": 0,
-        "cum": 195
+        "cum": 198
       },
       {
         "type": "살수차",
-        "prev": 188,
+        "prev": 189,
         "today": 0,
-        "cum": 188
+        "cum": 189
       },
       {
         "type": "오거",
@@ -99120,9 +99128,9 @@ let DAILY_REPORTS = {
       },
       {
         "type": "카고크레인",
-        "prev": 9,
+        "prev": 10,
         "today": 0,
-        "cum": 9
+        "cum": 10
       },
       {
         "type": "고소작업차",
@@ -99138,25 +99146,25 @@ let DAILY_REPORTS = {
       },
       {
         "type": "그레이더",
-        "prev": 51,
+        "prev": 52,
         "today": 0,
-        "cum": 51
+        "cum": 52
       },
       {
         "type": "진동로라",
-        "prev": 115,
-        "today": 1,
-        "cum": 116
+        "prev": 100,
+        "today": 0,
+        "cum": 100
       }
     ],
     "equipment_total": {
-      "prev": 4495,
-      "today": 2,
+      "prev": 4497,
+      "today": 0,
       "cum": 4497
     },
     "item_actuals": {
       "토공": {
-        "cum": 20241112869,
+        "cum": 20241279115,
         "total": 104325080885,
         "pct": 19.4
       },
@@ -99206,14 +99214,14 @@ let DAILY_REPORTS = {
         "pct": 0.0
       },
       "부대공": {
-        "cum": 286998394,
+        "cum": 287349394,
         "total": 3806661020,
-        "pct": 7.54
+        "pct": 7.55
       },
       "폐기물처리용역": {
-        "cum": 180108876,
+        "cum": 187254340,
         "total": 1113009593,
-        "pct": 16.18
+        "pct": 16.82
       }
     }
   },
@@ -99223,7 +99231,7 @@ let DAILY_REPORTS = {
     "progress": {
       "plan": 10.73,
       "actual": 13.55,
-      "diff": 126.34
+      "diff": 126.35
     },
     "earth": {
       "토사": {
@@ -99242,16 +99250,16 @@ let DAILY_REPORTS = {
       },
       "발파암깎기": {
         "design": 3794908,
-        "prev": 882694,
+        "prev": 882702,
         "today": 0,
-        "cum": 882694,
+        "cum": 882702,
         "start": "2025-04-05"
       },
       "흙쌓기(성토)": {
         "design": 7742307,
-        "prev": 1580040.919999999,
+        "prev": 1580051.159999999,
         "today": 0,
-        "cum": 1580040.919999999,
+        "cum": 1580051.159999999,
         "start": "2025-02-01"
       }
     },
@@ -99327,21 +99335,21 @@ let DAILY_REPORTS = {
     "personnel": [
       {
         "role": "직    원",
-        "prev": 5073,
+        "prev": 5097,
         "today": 0,
-        "cum": 5073
+        "cum": 5097
       },
       {
         "role": "하도급직원",
-        "prev": 190,
+        "prev": 192,
         "today": 0,
-        "cum": 190
+        "cum": 192
       },
       {
         "role": "작업반장",
-        "prev": 231,
+        "prev": 233,
         "today": 0,
-        "cum": 231
+        "cum": 233
       },
       {
         "role": "보통인부",
@@ -99381,9 +99389,9 @@ let DAILY_REPORTS = {
       },
       {
         "role": "신 호 수",
-        "prev": 549,
+        "prev": 558,
         "today": 0,
-        "cum": 549
+        "cum": 558
       },
       {
         "role": "조 적 공",
@@ -99393,9 +99401,9 @@ let DAILY_REPORTS = {
       },
       {
         "role": "법면보호공",
-        "prev": 40,
+        "prev": 45,
         "today": 0,
-        "cum": 40
+        "cum": 45
       },
       {
         "role": "상수도공",
@@ -99465,92 +99473,92 @@ let DAILY_REPORTS = {
       },
       {
         "role": "화약주임",
-        "prev": 80,
+        "prev": 81,
         "today": 0,
-        "cum": 80
+        "cum": 81
       },
       {
         "role": "장약공",
-        "prev": 105,
+        "prev": 108,
         "today": 0,
-        "cum": 105
+        "cum": 108
       }
     ],
     "personnel_total": {
-      "prev": 6612,
+      "prev": 6658,
       "today": 0,
-      "cum": 6612
+      "cum": 6658
     },
     "equipment_detail": [
       {
         "type": "D/Z",
         "spec": "D1",
-        "prev": 107,
+        "prev": 108,
         "today": 0,
-        "cum": 107
+        "cum": 108
       },
       {
         "type": "D/Z",
         "spec": "3K",
-        "prev": 41,
-        "today": 0,
-        "cum": 41
-      },
-      {
-        "type": "D/Z",
-        "spec": "5K",
-        "prev": 121,
-        "today": 0,
-        "cum": 121
-      },
-      {
-        "type": "D/Z",
-        "spec": "6H",
-        "prev": 58,
-        "today": 0,
-        "cum": 58
-      },
-      {
-        "type": "D/Z",
-        "spec": "10N",
         "prev": 42,
         "today": 0,
         "cum": 42
       },
       {
         "type": "D/Z",
-        "spec": "11N",
-        "prev": 25,
+        "spec": "5K",
+        "prev": 123,
         "today": 0,
-        "cum": 25
+        "cum": 123
+      },
+      {
+        "type": "D/Z",
+        "spec": "6H",
+        "prev": 59,
+        "today": 0,
+        "cum": 59
+      },
+      {
+        "type": "D/Z",
+        "spec": "10N",
+        "prev": 43,
+        "today": 0,
+        "cum": 43
+      },
+      {
+        "type": "D/Z",
+        "spec": "11N",
+        "prev": 26,
+        "today": 0,
+        "cum": 26
       },
       {
         "type": "D/Z",
         "spec": "11R",
-        "prev": 52,
+        "prev": 53,
         "today": 0,
-        "cum": 52
+        "cum": 53
       },
       {
         "type": "D/Z",
         "spec": "11T",
-        "prev": 119,
+        "prev": 120,
         "today": 0,
-        "cum": 119
+        "cum": 120
       },
       {
         "type": "B/H",
         "spec": "0.2",
-        "prev": 314,
-        "today": 1,
-        "cum": 315
+        "prev": 273,
+        "today": 0,
+        "cum": 273
       },
       {
         "type": "B/H",
         "spec": "0.6",
-        "prev": 262,
+        "prev": 264,
         "today": 0,
-        "cum": 262
+        "cum": 264
       },
       {
         "type": "B/H",
@@ -99562,51 +99570,51 @@ let DAILY_REPORTS = {
       {
         "type": "B/H",
         "spec": "1",
-        "prev": 375,
+        "prev": 379,
         "today": 0,
-        "cum": 375
+        "cum": 379
       },
       {
         "type": "B/H",
         "spec": "380(1.8)",
-        "prev": 111,
+        "prev": 112,
         "today": 0,
-        "cum": 111
+        "cum": 112
       },
       {
         "type": "B/H",
         "spec": "400(1.8)",
-        "prev": 44,
+        "prev": 45,
         "today": 0,
-        "cum": 44
+        "cum": 45
       },
       {
         "type": "B/H",
         "spec": "480(2.4)",
-        "prev": 184,
+        "prev": 189,
         "today": 0,
-        "cum": 184
+        "cum": 189
       },
       {
         "type": "B/H",
         "spec": "500(2.4)",
-        "prev": 275,
+        "prev": 277,
         "today": 0,
-        "cum": 275
+        "cum": 277
       },
       {
         "type": "D/T",
         "spec": "15t",
-        "prev": 722,
+        "prev": 731,
         "today": 0,
-        "cum": 722
+        "cum": 731
       },
       {
         "type": "D/T",
         "spec": "25t",
-        "prev": 892,
+        "prev": 910,
         "today": 0,
-        "cum": 892
+        "cum": 910
       },
       {
         "type": "암롤(22t)",
@@ -99618,16 +99626,16 @@ let DAILY_REPORTS = {
       {
         "type": "크로라드릴",
         "spec": "1식",
-        "prev": 195,
+        "prev": 198,
         "today": 0,
-        "cum": 195
+        "cum": 198
       },
       {
         "type": "살수차",
         "spec": "1식",
-        "prev": 188,
+        "prev": 189,
         "today": 0,
-        "cum": 188
+        "cum": 189
       },
       {
         "type": "오거",
@@ -99639,9 +99647,9 @@ let DAILY_REPORTS = {
       {
         "type": "카고크레인",
         "spec": "3.5T",
-        "prev": 9,
+        "prev": 10,
         "today": 0,
-        "cum": 9
+        "cum": 10
       },
       {
         "type": "고소작업차",
@@ -99660,36 +99668,36 @@ let DAILY_REPORTS = {
       {
         "type": "그레이더",
         "spec": "1식",
-        "prev": 51,
+        "prev": 52,
         "today": 0,
-        "cum": 51
+        "cum": 52
       },
       {
         "type": "진동로라",
         "spec": "1식",
-        "prev": 116,
-        "today": 1,
-        "cum": 117
+        "prev": 100,
+        "today": 0,
+        "cum": 100
       }
     ],
     "equipment": [
       {
         "type": "D/Z",
-        "prev": 565,
+        "prev": 574,
         "today": 0,
-        "cum": 565
+        "cum": 574
       },
       {
         "type": "B/H",
-        "prev": 1636,
-        "today": 1,
-        "cum": 1637
+        "prev": 1610,
+        "today": 0,
+        "cum": 1610
       },
       {
         "type": "D/T",
-        "prev": 1614,
+        "prev": 1641,
         "today": 0,
-        "cum": 1614
+        "cum": 1641
       },
       {
         "type": "암롤(22t)",
@@ -99699,15 +99707,15 @@ let DAILY_REPORTS = {
       },
       {
         "type": "크로라드릴",
-        "prev": 195,
+        "prev": 198,
         "today": 0,
-        "cum": 195
+        "cum": 198
       },
       {
         "type": "살수차",
-        "prev": 188,
+        "prev": 189,
         "today": 0,
-        "cum": 188
+        "cum": 189
       },
       {
         "type": "오거",
@@ -99717,9 +99725,9 @@ let DAILY_REPORTS = {
       },
       {
         "type": "카고크레인",
-        "prev": 9,
+        "prev": 10,
         "today": 0,
-        "cum": 9
+        "cum": 10
       },
       {
         "type": "고소작업차",
@@ -99735,25 +99743,25 @@ let DAILY_REPORTS = {
       },
       {
         "type": "그레이더",
-        "prev": 51,
+        "prev": 52,
         "today": 0,
-        "cum": 51
+        "cum": 52
       },
       {
         "type": "진동로라",
-        "prev": 116,
-        "today": 1,
-        "cum": 117
+        "prev": 100,
+        "today": 0,
+        "cum": 100
       }
     ],
     "equipment_total": {
       "prev": 4497,
-      "today": 2,
-      "cum": 4499
+      "today": 0,
+      "cum": 4497
     },
     "item_actuals": {
       "토공": {
-        "cum": 20241112869,
+        "cum": 20241279115,
         "total": 104325080885,
         "pct": 19.4
       },
@@ -99803,14 +99811,14 @@ let DAILY_REPORTS = {
         "pct": 0.0
       },
       "부대공": {
-        "cum": 287457609,
+        "cum": 287808609,
         "total": 3806661020,
-        "pct": 7.55
+        "pct": 7.56
       },
       "폐기물처리용역": {
-        "cum": 180108876,
+        "cum": 187254340,
         "total": 1113009593,
-        "pct": 16.18
+        "pct": 16.82
       }
     }
   },
@@ -99820,7 +99828,7 @@ let DAILY_REPORTS = {
     "progress": {
       "plan": 10.8,
       "actual": 13.55,
-      "diff": 125.51
+      "diff": 125.52
     },
     "earth": {
       "토사": {
@@ -99839,16 +99847,16 @@ let DAILY_REPORTS = {
       },
       "발파암깎기": {
         "design": 3794908,
-        "prev": 882694,
+        "prev": 882702,
         "today": 0,
-        "cum": 882694,
+        "cum": 882702,
         "start": "2025-04-05"
       },
       "흙쌓기(성토)": {
         "design": 7742307,
-        "prev": 1580040.919999999,
+        "prev": 1580051.159999999,
         "today": 0,
-        "cum": 1580040.919999999,
+        "cum": 1580051.159999999,
         "start": "2025-02-01"
       }
     },
@@ -99919,21 +99927,21 @@ let DAILY_REPORTS = {
     "personnel": [
       {
         "role": "직    원",
-        "prev": 5073,
+        "prev": 5097,
         "today": 0,
-        "cum": 5073
+        "cum": 5097
       },
       {
         "role": "하도급직원",
-        "prev": 190,
+        "prev": 192,
         "today": 0,
-        "cum": 190
+        "cum": 192
       },
       {
         "role": "작업반장",
-        "prev": 231,
+        "prev": 233,
         "today": 0,
-        "cum": 231
+        "cum": 233
       },
       {
         "role": "보통인부",
@@ -99973,9 +99981,9 @@ let DAILY_REPORTS = {
       },
       {
         "role": "신 호 수",
-        "prev": 549,
+        "prev": 558,
         "today": 0,
-        "cum": 549
+        "cum": 558
       },
       {
         "role": "조 적 공",
@@ -99985,9 +99993,9 @@ let DAILY_REPORTS = {
       },
       {
         "role": "법면보호공",
-        "prev": 40,
+        "prev": 45,
         "today": 0,
-        "cum": 40
+        "cum": 45
       },
       {
         "role": "상수도공",
@@ -100057,92 +100065,92 @@ let DAILY_REPORTS = {
       },
       {
         "role": "화약주임",
-        "prev": 80,
+        "prev": 81,
         "today": 0,
-        "cum": 80
+        "cum": 81
       },
       {
         "role": "장약공",
-        "prev": 105,
+        "prev": 108,
         "today": 0,
-        "cum": 105
+        "cum": 108
       }
     ],
     "personnel_total": {
-      "prev": 6612,
+      "prev": 6658,
       "today": 0,
-      "cum": 6612
+      "cum": 6658
     },
     "equipment_detail": [
       {
         "type": "D/Z",
         "spec": "D1",
-        "prev": 107,
+        "prev": 108,
         "today": 0,
-        "cum": 107
+        "cum": 108
       },
       {
         "type": "D/Z",
         "spec": "3K",
-        "prev": 41,
-        "today": 0,
-        "cum": 41
-      },
-      {
-        "type": "D/Z",
-        "spec": "5K",
-        "prev": 121,
-        "today": 0,
-        "cum": 121
-      },
-      {
-        "type": "D/Z",
-        "spec": "6H",
-        "prev": 58,
-        "today": 0,
-        "cum": 58
-      },
-      {
-        "type": "D/Z",
-        "spec": "10N",
         "prev": 42,
         "today": 0,
         "cum": 42
       },
       {
         "type": "D/Z",
-        "spec": "11N",
-        "prev": 25,
+        "spec": "5K",
+        "prev": 123,
         "today": 0,
-        "cum": 25
+        "cum": 123
+      },
+      {
+        "type": "D/Z",
+        "spec": "6H",
+        "prev": 59,
+        "today": 0,
+        "cum": 59
+      },
+      {
+        "type": "D/Z",
+        "spec": "10N",
+        "prev": 43,
+        "today": 0,
+        "cum": 43
+      },
+      {
+        "type": "D/Z",
+        "spec": "11N",
+        "prev": 26,
+        "today": 0,
+        "cum": 26
       },
       {
         "type": "D/Z",
         "spec": "11R",
-        "prev": 52,
+        "prev": 53,
         "today": 0,
-        "cum": 52
+        "cum": 53
       },
       {
         "type": "D/Z",
         "spec": "11T",
-        "prev": 119,
+        "prev": 120,
         "today": 0,
-        "cum": 119
+        "cum": 120
       },
       {
         "type": "B/H",
         "spec": "0.2",
-        "prev": 315,
-        "today": 1,
-        "cum": 316
+        "prev": 273,
+        "today": 0,
+        "cum": 273
       },
       {
         "type": "B/H",
         "spec": "0.6",
-        "prev": 262,
+        "prev": 264,
         "today": 0,
-        "cum": 262
+        "cum": 264
       },
       {
         "type": "B/H",
@@ -100154,51 +100162,51 @@ let DAILY_REPORTS = {
       {
         "type": "B/H",
         "spec": "1",
-        "prev": 375,
+        "prev": 379,
         "today": 0,
-        "cum": 375
+        "cum": 379
       },
       {
         "type": "B/H",
         "spec": "380(1.8)",
-        "prev": 111,
+        "prev": 112,
         "today": 0,
-        "cum": 111
+        "cum": 112
       },
       {
         "type": "B/H",
         "spec": "400(1.8)",
-        "prev": 44,
+        "prev": 45,
         "today": 0,
-        "cum": 44
+        "cum": 45
       },
       {
         "type": "B/H",
         "spec": "480(2.4)",
-        "prev": 184,
+        "prev": 189,
         "today": 0,
-        "cum": 184
+        "cum": 189
       },
       {
         "type": "B/H",
         "spec": "500(2.4)",
-        "prev": 275,
+        "prev": 277,
         "today": 0,
-        "cum": 275
+        "cum": 277
       },
       {
         "type": "D/T",
         "spec": "15t",
-        "prev": 722,
+        "prev": 731,
         "today": 0,
-        "cum": 722
+        "cum": 731
       },
       {
         "type": "D/T",
         "spec": "25t",
-        "prev": 892,
+        "prev": 910,
         "today": 0,
-        "cum": 892
+        "cum": 910
       },
       {
         "type": "암롤(22t)",
@@ -100210,16 +100218,16 @@ let DAILY_REPORTS = {
       {
         "type": "크로라드릴",
         "spec": "1식",
-        "prev": 195,
+        "prev": 198,
         "today": 0,
-        "cum": 195
+        "cum": 198
       },
       {
         "type": "살수차",
         "spec": "1식",
-        "prev": 188,
+        "prev": 189,
         "today": 0,
-        "cum": 188
+        "cum": 189
       },
       {
         "type": "오거",
@@ -100231,9 +100239,9 @@ let DAILY_REPORTS = {
       {
         "type": "카고크레인",
         "spec": "3.5T",
-        "prev": 9,
+        "prev": 10,
         "today": 0,
-        "cum": 9
+        "cum": 10
       },
       {
         "type": "고소작업차",
@@ -100252,36 +100260,36 @@ let DAILY_REPORTS = {
       {
         "type": "그레이더",
         "spec": "1식",
-        "prev": 51,
+        "prev": 52,
         "today": 0,
-        "cum": 51
+        "cum": 52
       },
       {
         "type": "진동로라",
         "spec": "1식",
-        "prev": 117,
-        "today": 1,
-        "cum": 118
+        "prev": 100,
+        "today": 0,
+        "cum": 100
       }
     ],
     "equipment": [
       {
         "type": "D/Z",
-        "prev": 565,
+        "prev": 574,
         "today": 0,
-        "cum": 565
+        "cum": 574
       },
       {
         "type": "B/H",
-        "prev": 1637,
-        "today": 1,
-        "cum": 1638
+        "prev": 1610,
+        "today": 0,
+        "cum": 1610
       },
       {
         "type": "D/T",
-        "prev": 1614,
+        "prev": 1641,
         "today": 0,
-        "cum": 1614
+        "cum": 1641
       },
       {
         "type": "암롤(22t)",
@@ -100291,15 +100299,15 @@ let DAILY_REPORTS = {
       },
       {
         "type": "크로라드릴",
-        "prev": 195,
+        "prev": 198,
         "today": 0,
-        "cum": 195
+        "cum": 198
       },
       {
         "type": "살수차",
-        "prev": 188,
+        "prev": 189,
         "today": 0,
-        "cum": 188
+        "cum": 189
       },
       {
         "type": "오거",
@@ -100309,9 +100317,9 @@ let DAILY_REPORTS = {
       },
       {
         "type": "카고크레인",
-        "prev": 9,
+        "prev": 10,
         "today": 0,
-        "cum": 9
+        "cum": 10
       },
       {
         "type": "고소작업차",
@@ -100327,25 +100335,25 @@ let DAILY_REPORTS = {
       },
       {
         "type": "그레이더",
-        "prev": 51,
+        "prev": 52,
         "today": 0,
-        "cum": 51
+        "cum": 52
       },
       {
         "type": "진동로라",
-        "prev": 117,
-        "today": 1,
-        "cum": 118
+        "prev": 100,
+        "today": 0,
+        "cum": 100
       }
     ],
     "equipment_total": {
-      "prev": 4499,
-      "today": 2,
-      "cum": 4501
+      "prev": 4497,
+      "today": 0,
+      "cum": 4497
     },
     "item_actuals": {
       "토공": {
-        "cum": 20241112869,
+        "cum": 20241279115,
         "total": 104325080885,
         "pct": 19.4
       },
@@ -100395,14 +100403,14 @@ let DAILY_REPORTS = {
         "pct": 0.0
       },
       "부대공": {
-        "cum": 287916824,
+        "cum": 288267824,
         "total": 3806661020,
-        "pct": 7.56
+        "pct": 7.57
       },
       "폐기물처리용역": {
-        "cum": 180108876,
+        "cum": 187254340,
         "total": 1113009593,
-        "pct": 16.18
+        "pct": 16.82
       }
     }
   },
@@ -100412,7 +100420,7 @@ let DAILY_REPORTS = {
     "progress": {
       "plan": 10.87,
       "actual": 13.55,
-      "diff": 124.69
+      "diff": 124.7
     },
     "earth": {
       "토사": {
@@ -100431,16 +100439,16 @@ let DAILY_REPORTS = {
       },
       "발파암깎기": {
         "design": 3794908,
-        "prev": 882694,
+        "prev": 882702,
         "today": 0,
-        "cum": 882694,
+        "cum": 882702,
         "start": "2025-04-05"
       },
       "흙쌓기(성토)": {
         "design": 7742307,
-        "prev": 1580040.919999999,
+        "prev": 1580051.159999999,
         "today": 0,
-        "cum": 1580040.919999999,
+        "cum": 1580051.159999999,
         "start": "2025-02-01"
       }
     },
@@ -100479,21 +100487,21 @@ let DAILY_REPORTS = {
     "personnel": [
       {
         "role": "직    원",
-        "prev": 5073,
+        "prev": 5097,
         "today": 0,
-        "cum": 5073
+        "cum": 5097
       },
       {
         "role": "하도급직원",
-        "prev": 190,
+        "prev": 192,
         "today": 0,
-        "cum": 190
+        "cum": 192
       },
       {
         "role": "작업반장",
-        "prev": 231,
+        "prev": 233,
         "today": 0,
-        "cum": 231
+        "cum": 233
       },
       {
         "role": "보통인부",
@@ -100533,9 +100541,9 @@ let DAILY_REPORTS = {
       },
       {
         "role": "신 호 수",
-        "prev": 549,
+        "prev": 558,
         "today": 0,
-        "cum": 549
+        "cum": 558
       },
       {
         "role": "조 적 공",
@@ -100545,9 +100553,9 @@ let DAILY_REPORTS = {
       },
       {
         "role": "법면보호공",
-        "prev": 40,
+        "prev": 45,
         "today": 0,
-        "cum": 40
+        "cum": 45
       },
       {
         "role": "상수도공",
@@ -100617,92 +100625,92 @@ let DAILY_REPORTS = {
       },
       {
         "role": "화약주임",
-        "prev": 80,
+        "prev": 81,
         "today": 0,
-        "cum": 80
+        "cum": 81
       },
       {
         "role": "장약공",
-        "prev": 105,
+        "prev": 108,
         "today": 0,
-        "cum": 105
+        "cum": 108
       }
     ],
     "personnel_total": {
-      "prev": 6612,
+      "prev": 6658,
       "today": 0,
-      "cum": 6612
+      "cum": 6658
     },
     "equipment_detail": [
       {
         "type": "D/Z",
         "spec": "D1",
-        "prev": 107,
+        "prev": 108,
         "today": 0,
-        "cum": 107
+        "cum": 108
       },
       {
         "type": "D/Z",
         "spec": "3K",
-        "prev": 41,
-        "today": 0,
-        "cum": 41
-      },
-      {
-        "type": "D/Z",
-        "spec": "5K",
-        "prev": 121,
-        "today": 0,
-        "cum": 121
-      },
-      {
-        "type": "D/Z",
-        "spec": "6H",
-        "prev": 58,
-        "today": 0,
-        "cum": 58
-      },
-      {
-        "type": "D/Z",
-        "spec": "10N",
         "prev": 42,
         "today": 0,
         "cum": 42
       },
       {
         "type": "D/Z",
-        "spec": "11N",
-        "prev": 25,
+        "spec": "5K",
+        "prev": 123,
         "today": 0,
-        "cum": 25
+        "cum": 123
+      },
+      {
+        "type": "D/Z",
+        "spec": "6H",
+        "prev": 59,
+        "today": 0,
+        "cum": 59
+      },
+      {
+        "type": "D/Z",
+        "spec": "10N",
+        "prev": 43,
+        "today": 0,
+        "cum": 43
+      },
+      {
+        "type": "D/Z",
+        "spec": "11N",
+        "prev": 26,
+        "today": 0,
+        "cum": 26
       },
       {
         "type": "D/Z",
         "spec": "11R",
-        "prev": 52,
+        "prev": 53,
         "today": 0,
-        "cum": 52
+        "cum": 53
       },
       {
         "type": "D/Z",
         "spec": "11T",
-        "prev": 119,
+        "prev": 120,
         "today": 0,
-        "cum": 119
+        "cum": 120
       },
       {
         "type": "B/H",
         "spec": "0.2",
-        "prev": 316,
+        "prev": 273,
         "today": 0,
-        "cum": 316
+        "cum": 273
       },
       {
         "type": "B/H",
         "spec": "0.6",
-        "prev": 262,
+        "prev": 264,
         "today": 0,
-        "cum": 262
+        "cum": 264
       },
       {
         "type": "B/H",
@@ -100714,51 +100722,51 @@ let DAILY_REPORTS = {
       {
         "type": "B/H",
         "spec": "1",
-        "prev": 375,
+        "prev": 379,
         "today": 0,
-        "cum": 375
+        "cum": 379
       },
       {
         "type": "B/H",
         "spec": "380(1.8)",
-        "prev": 111,
+        "prev": 112,
         "today": 0,
-        "cum": 111
+        "cum": 112
       },
       {
         "type": "B/H",
         "spec": "400(1.8)",
-        "prev": 44,
+        "prev": 45,
         "today": 0,
-        "cum": 44
+        "cum": 45
       },
       {
         "type": "B/H",
         "spec": "480(2.4)",
-        "prev": 184,
+        "prev": 189,
         "today": 0,
-        "cum": 184
+        "cum": 189
       },
       {
         "type": "B/H",
         "spec": "500(2.4)",
-        "prev": 275,
+        "prev": 277,
         "today": 0,
-        "cum": 275
+        "cum": 277
       },
       {
         "type": "D/T",
         "spec": "15t",
-        "prev": 722,
+        "prev": 731,
         "today": 0,
-        "cum": 722
+        "cum": 731
       },
       {
         "type": "D/T",
         "spec": "25t",
-        "prev": 892,
+        "prev": 910,
         "today": 0,
-        "cum": 892
+        "cum": 910
       },
       {
         "type": "암롤(22t)",
@@ -100770,16 +100778,16 @@ let DAILY_REPORTS = {
       {
         "type": "크로라드릴",
         "spec": "1식",
-        "prev": 195,
+        "prev": 198,
         "today": 0,
-        "cum": 195
+        "cum": 198
       },
       {
         "type": "살수차",
         "spec": "1식",
-        "prev": 188,
+        "prev": 189,
         "today": 0,
-        "cum": 188
+        "cum": 189
       },
       {
         "type": "오거",
@@ -100791,9 +100799,9 @@ let DAILY_REPORTS = {
       {
         "type": "카고크레인",
         "spec": "3.5T",
-        "prev": 9,
+        "prev": 10,
         "today": 0,
-        "cum": 9
+        "cum": 10
       },
       {
         "type": "고소작업차",
@@ -100812,36 +100820,36 @@ let DAILY_REPORTS = {
       {
         "type": "그레이더",
         "spec": "1식",
-        "prev": 51,
+        "prev": 52,
         "today": 0,
-        "cum": 51
+        "cum": 52
       },
       {
         "type": "진동로라",
         "spec": "1식",
-        "prev": 118,
-        "today": 1,
-        "cum": 119
+        "prev": 100,
+        "today": 0,
+        "cum": 100
       }
     ],
     "equipment": [
       {
         "type": "D/Z",
-        "prev": 565,
+        "prev": 574,
         "today": 0,
-        "cum": 565
+        "cum": 574
       },
       {
         "type": "B/H",
-        "prev": 1638,
+        "prev": 1610,
         "today": 0,
-        "cum": 1638
+        "cum": 1610
       },
       {
         "type": "D/T",
-        "prev": 1614,
+        "prev": 1641,
         "today": 0,
-        "cum": 1614
+        "cum": 1641
       },
       {
         "type": "암롤(22t)",
@@ -100851,15 +100859,15 @@ let DAILY_REPORTS = {
       },
       {
         "type": "크로라드릴",
-        "prev": 195,
+        "prev": 198,
         "today": 0,
-        "cum": 195
+        "cum": 198
       },
       {
         "type": "살수차",
-        "prev": 188,
+        "prev": 189,
         "today": 0,
-        "cum": 188
+        "cum": 189
       },
       {
         "type": "오거",
@@ -100869,9 +100877,9 @@ let DAILY_REPORTS = {
       },
       {
         "type": "카고크레인",
-        "prev": 9,
+        "prev": 10,
         "today": 0,
-        "cum": 9
+        "cum": 10
       },
       {
         "type": "고소작업차",
@@ -100887,25 +100895,25 @@ let DAILY_REPORTS = {
       },
       {
         "type": "그레이더",
-        "prev": 51,
+        "prev": 52,
         "today": 0,
-        "cum": 51
+        "cum": 52
       },
       {
         "type": "진동로라",
-        "prev": 118,
-        "today": 1,
-        "cum": 119
+        "prev": 100,
+        "today": 0,
+        "cum": 100
       }
     ],
     "equipment_total": {
-      "prev": 4501,
-      "today": 1,
-      "cum": 4502
+      "prev": 4497,
+      "today": 0,
+      "cum": 4497
     },
     "item_actuals": {
       "토공": {
-        "cum": 20241112869,
+        "cum": 20241279115,
         "total": 104325080885,
         "pct": 19.4
       },
@@ -100955,14 +100963,14 @@ let DAILY_REPORTS = {
         "pct": 0.0
       },
       "부대공": {
-        "cum": 288376039,
+        "cum": 288727039,
         "total": 3806661020,
         "pct": 7.58
       },
       "폐기물처리용역": {
-        "cum": 180108876,
+        "cum": 187254340,
         "total": 1113009593,
-        "pct": 16.18
+        "pct": 16.82
       }
     }
   },
@@ -100972,7 +100980,7 @@ let DAILY_REPORTS = {
     "progress": {
       "plan": 10.94,
       "actual": 13.56,
-      "diff": 123.88
+      "diff": 123.89
     },
     "earth": {
       "토사": {
@@ -100991,16 +100999,16 @@ let DAILY_REPORTS = {
       },
       "발파암깎기": {
         "design": 3794908,
-        "prev": 882694,
+        "prev": 882702,
         "today": 0,
-        "cum": 882694,
+        "cum": 882702,
         "start": "2025-04-05"
       },
       "흙쌓기(성토)": {
         "design": 7742307,
-        "prev": 1580040.919999999,
+        "prev": 1580051.159999999,
         "today": 0,
-        "cum": 1580040.919999999,
+        "cum": 1580051.159999999,
         "start": "2025-02-01"
       }
     },
@@ -101045,21 +101053,21 @@ let DAILY_REPORTS = {
     "personnel": [
       {
         "role": "직    원",
-        "prev": 5073,
+        "prev": 5097,
         "today": 0,
-        "cum": 5073
+        "cum": 5097
       },
       {
         "role": "하도급직원",
-        "prev": 190,
+        "prev": 192,
         "today": 0,
-        "cum": 190
+        "cum": 192
       },
       {
         "role": "작업반장",
-        "prev": 231,
+        "prev": 233,
         "today": 0,
-        "cum": 231
+        "cum": 233
       },
       {
         "role": "보통인부",
@@ -101099,9 +101107,9 @@ let DAILY_REPORTS = {
       },
       {
         "role": "신 호 수",
-        "prev": 549,
+        "prev": 558,
         "today": 0,
-        "cum": 549
+        "cum": 558
       },
       {
         "role": "조 적 공",
@@ -101111,9 +101119,9 @@ let DAILY_REPORTS = {
       },
       {
         "role": "법면보호공",
-        "prev": 40,
+        "prev": 45,
         "today": 0,
-        "cum": 40
+        "cum": 45
       },
       {
         "role": "상수도공",
@@ -101183,92 +101191,92 @@ let DAILY_REPORTS = {
       },
       {
         "role": "화약주임",
-        "prev": 80,
+        "prev": 81,
         "today": 0,
-        "cum": 80
+        "cum": 81
       },
       {
         "role": "장약공",
-        "prev": 105,
+        "prev": 108,
         "today": 0,
-        "cum": 105
+        "cum": 108
       }
     ],
     "personnel_total": {
-      "prev": 6612,
+      "prev": 6658,
       "today": 0,
-      "cum": 6612
+      "cum": 6658
     },
     "equipment_detail": [
       {
         "type": "D/Z",
         "spec": "D1",
-        "prev": 107,
+        "prev": 108,
         "today": 0,
-        "cum": 107
+        "cum": 108
       },
       {
         "type": "D/Z",
         "spec": "3K",
-        "prev": 41,
-        "today": 0,
-        "cum": 41
-      },
-      {
-        "type": "D/Z",
-        "spec": "5K",
-        "prev": 121,
-        "today": 0,
-        "cum": 121
-      },
-      {
-        "type": "D/Z",
-        "spec": "6H",
-        "prev": 58,
-        "today": 0,
-        "cum": 58
-      },
-      {
-        "type": "D/Z",
-        "spec": "10N",
         "prev": 42,
         "today": 0,
         "cum": 42
       },
       {
         "type": "D/Z",
-        "spec": "11N",
-        "prev": 25,
+        "spec": "5K",
+        "prev": 123,
         "today": 0,
-        "cum": 25
+        "cum": 123
+      },
+      {
+        "type": "D/Z",
+        "spec": "6H",
+        "prev": 59,
+        "today": 0,
+        "cum": 59
+      },
+      {
+        "type": "D/Z",
+        "spec": "10N",
+        "prev": 43,
+        "today": 0,
+        "cum": 43
+      },
+      {
+        "type": "D/Z",
+        "spec": "11N",
+        "prev": 26,
+        "today": 0,
+        "cum": 26
       },
       {
         "type": "D/Z",
         "spec": "11R",
-        "prev": 52,
+        "prev": 53,
         "today": 0,
-        "cum": 52
+        "cum": 53
       },
       {
         "type": "D/Z",
         "spec": "11T",
-        "prev": 119,
+        "prev": 120,
         "today": 0,
-        "cum": 119
+        "cum": 120
       },
       {
         "type": "B/H",
         "spec": "0.2",
-        "prev": 316,
+        "prev": 273,
         "today": 0,
-        "cum": 316
+        "cum": 273
       },
       {
         "type": "B/H",
         "spec": "0.6",
-        "prev": 262,
+        "prev": 264,
         "today": 0,
-        "cum": 262
+        "cum": 264
       },
       {
         "type": "B/H",
@@ -101280,51 +101288,51 @@ let DAILY_REPORTS = {
       {
         "type": "B/H",
         "spec": "1",
-        "prev": 375,
+        "prev": 379,
         "today": 0,
-        "cum": 375
+        "cum": 379
       },
       {
         "type": "B/H",
         "spec": "380(1.8)",
-        "prev": 111,
+        "prev": 112,
         "today": 0,
-        "cum": 111
+        "cum": 112
       },
       {
         "type": "B/H",
         "spec": "400(1.8)",
-        "prev": 44,
+        "prev": 45,
         "today": 0,
-        "cum": 44
+        "cum": 45
       },
       {
         "type": "B/H",
         "spec": "480(2.4)",
-        "prev": 184,
+        "prev": 189,
         "today": 0,
-        "cum": 184
+        "cum": 189
       },
       {
         "type": "B/H",
         "spec": "500(2.4)",
-        "prev": 275,
+        "prev": 277,
         "today": 0,
-        "cum": 275
+        "cum": 277
       },
       {
         "type": "D/T",
         "spec": "15t",
-        "prev": 722,
+        "prev": 731,
         "today": 0,
-        "cum": 722
+        "cum": 731
       },
       {
         "type": "D/T",
         "spec": "25t",
-        "prev": 892,
+        "prev": 910,
         "today": 0,
-        "cum": 892
+        "cum": 910
       },
       {
         "type": "암롤(22t)",
@@ -101336,16 +101344,16 @@ let DAILY_REPORTS = {
       {
         "type": "크로라드릴",
         "spec": "1식",
-        "prev": 195,
+        "prev": 198,
         "today": 0,
-        "cum": 195
+        "cum": 198
       },
       {
         "type": "살수차",
         "spec": "1식",
-        "prev": 188,
+        "prev": 189,
         "today": 0,
-        "cum": 188
+        "cum": 189
       },
       {
         "type": "오거",
@@ -101357,9 +101365,9 @@ let DAILY_REPORTS = {
       {
         "type": "카고크레인",
         "spec": "3.5T",
-        "prev": 9,
+        "prev": 10,
         "today": 0,
-        "cum": 9
+        "cum": 10
       },
       {
         "type": "고소작업차",
@@ -101378,36 +101386,36 @@ let DAILY_REPORTS = {
       {
         "type": "그레이더",
         "spec": "1식",
-        "prev": 51,
+        "prev": 52,
         "today": 0,
-        "cum": 51
+        "cum": 52
       },
       {
         "type": "진동로라",
         "spec": "1식",
-        "prev": 119,
+        "prev": 100,
         "today": 0,
-        "cum": 119
+        "cum": 100
       }
     ],
     "equipment": [
       {
         "type": "D/Z",
-        "prev": 565,
+        "prev": 574,
         "today": 0,
-        "cum": 565
+        "cum": 574
       },
       {
         "type": "B/H",
-        "prev": 1638,
+        "prev": 1610,
         "today": 0,
-        "cum": 1638
+        "cum": 1610
       },
       {
         "type": "D/T",
-        "prev": 1614,
+        "prev": 1641,
         "today": 0,
-        "cum": 1614
+        "cum": 1641
       },
       {
         "type": "암롤(22t)",
@@ -101417,15 +101425,15 @@ let DAILY_REPORTS = {
       },
       {
         "type": "크로라드릴",
-        "prev": 195,
+        "prev": 198,
         "today": 0,
-        "cum": 195
+        "cum": 198
       },
       {
         "type": "살수차",
-        "prev": 188,
+        "prev": 189,
         "today": 0,
-        "cum": 188
+        "cum": 189
       },
       {
         "type": "오거",
@@ -101435,9 +101443,9 @@ let DAILY_REPORTS = {
       },
       {
         "type": "카고크레인",
-        "prev": 9,
+        "prev": 10,
         "today": 0,
-        "cum": 9
+        "cum": 10
       },
       {
         "type": "고소작업차",
@@ -101453,25 +101461,25 @@ let DAILY_REPORTS = {
       },
       {
         "type": "그레이더",
-        "prev": 51,
+        "prev": 52,
         "today": 0,
-        "cum": 51
+        "cum": 52
       },
       {
         "type": "진동로라",
-        "prev": 119,
+        "prev": 100,
         "today": 0,
-        "cum": 119
+        "cum": 100
       }
     ],
     "equipment_total": {
-      "prev": 4502,
+      "prev": 4497,
       "today": 0,
-      "cum": 4502
+      "cum": 4497
     },
     "item_actuals": {
       "토공": {
-        "cum": 20241112869,
+        "cum": 20241279115,
         "total": 104325080885,
         "pct": 19.4
       },
@@ -101521,14 +101529,14 @@ let DAILY_REPORTS = {
         "pct": 0.0
       },
       "부대공": {
-        "cum": 288835254,
+        "cum": 289186254,
         "total": 3806661020,
-        "pct": 7.59
+        "pct": 7.6
       },
       "폐기물처리용역": {
-        "cum": 180108876,
+        "cum": 187254340,
         "total": 1113009593,
-        "pct": 16.18
+        "pct": 16.82
       }
     }
   },
@@ -101557,16 +101565,16 @@ let DAILY_REPORTS = {
       },
       "발파암깎기": {
         "design": 3794908,
-        "prev": 882694,
+        "prev": 882702,
         "today": 0,
-        "cum": 882694,
+        "cum": 882702,
         "start": "2025-04-05"
       },
       "흙쌓기(성토)": {
         "design": 7742307,
-        "prev": 1580040.919999999,
+        "prev": 1580051.159999999,
         "today": 0,
-        "cum": 1580040.919999999,
+        "cum": 1580051.159999999,
         "start": "2025-02-01"
       }
     },
@@ -101638,21 +101646,21 @@ let DAILY_REPORTS = {
     "personnel": [
       {
         "role": "직    원",
-        "prev": 5073,
+        "prev": 5097,
         "today": 0,
-        "cum": 5073
+        "cum": 5097
       },
       {
         "role": "하도급직원",
-        "prev": 190,
+        "prev": 192,
         "today": 0,
-        "cum": 190
+        "cum": 192
       },
       {
         "role": "작업반장",
-        "prev": 231,
+        "prev": 233,
         "today": 0,
-        "cum": 231
+        "cum": 233
       },
       {
         "role": "보통인부",
@@ -101692,9 +101700,9 @@ let DAILY_REPORTS = {
       },
       {
         "role": "신 호 수",
-        "prev": 549,
+        "prev": 558,
         "today": 0,
-        "cum": 549
+        "cum": 558
       },
       {
         "role": "조 적 공",
@@ -101704,9 +101712,9 @@ let DAILY_REPORTS = {
       },
       {
         "role": "법면보호공",
-        "prev": 40,
+        "prev": 45,
         "today": 0,
-        "cum": 40
+        "cum": 45
       },
       {
         "role": "상수도공",
@@ -101776,92 +101784,92 @@ let DAILY_REPORTS = {
       },
       {
         "role": "화약주임",
-        "prev": 80,
+        "prev": 81,
         "today": 0,
-        "cum": 80
+        "cum": 81
       },
       {
         "role": "장약공",
-        "prev": 105,
+        "prev": 108,
         "today": 0,
-        "cum": 105
+        "cum": 108
       }
     ],
     "personnel_total": {
-      "prev": 6612,
+      "prev": 6658,
       "today": 0,
-      "cum": 6612
+      "cum": 6658
     },
     "equipment_detail": [
       {
         "type": "D/Z",
         "spec": "D1",
-        "prev": 107,
+        "prev": 108,
         "today": 0,
-        "cum": 107
+        "cum": 108
       },
       {
         "type": "D/Z",
         "spec": "3K",
-        "prev": 41,
-        "today": 0,
-        "cum": 41
-      },
-      {
-        "type": "D/Z",
-        "spec": "5K",
-        "prev": 121,
-        "today": 0,
-        "cum": 121
-      },
-      {
-        "type": "D/Z",
-        "spec": "6H",
-        "prev": 58,
-        "today": 0,
-        "cum": 58
-      },
-      {
-        "type": "D/Z",
-        "spec": "10N",
         "prev": 42,
         "today": 0,
         "cum": 42
       },
       {
         "type": "D/Z",
-        "spec": "11N",
-        "prev": 25,
+        "spec": "5K",
+        "prev": 123,
         "today": 0,
-        "cum": 25
+        "cum": 123
+      },
+      {
+        "type": "D/Z",
+        "spec": "6H",
+        "prev": 59,
+        "today": 0,
+        "cum": 59
+      },
+      {
+        "type": "D/Z",
+        "spec": "10N",
+        "prev": 43,
+        "today": 0,
+        "cum": 43
+      },
+      {
+        "type": "D/Z",
+        "spec": "11N",
+        "prev": 26,
+        "today": 0,
+        "cum": 26
       },
       {
         "type": "D/Z",
         "spec": "11R",
-        "prev": 52,
+        "prev": 53,
         "today": 0,
-        "cum": 52
+        "cum": 53
       },
       {
         "type": "D/Z",
         "spec": "11T",
-        "prev": 119,
+        "prev": 120,
         "today": 0,
-        "cum": 119
+        "cum": 120
       },
       {
         "type": "B/H",
         "spec": "0.2",
-        "prev": 316,
-        "today": 1,
-        "cum": 317
+        "prev": 273,
+        "today": 0,
+        "cum": 273
       },
       {
         "type": "B/H",
         "spec": "0.6",
-        "prev": 262,
+        "prev": 264,
         "today": 0,
-        "cum": 262
+        "cum": 264
       },
       {
         "type": "B/H",
@@ -101873,51 +101881,51 @@ let DAILY_REPORTS = {
       {
         "type": "B/H",
         "spec": "1",
-        "prev": 375,
+        "prev": 379,
         "today": 0,
-        "cum": 375
+        "cum": 379
       },
       {
         "type": "B/H",
         "spec": "380(1.8)",
-        "prev": 111,
+        "prev": 112,
         "today": 0,
-        "cum": 111
+        "cum": 112
       },
       {
         "type": "B/H",
         "spec": "400(1.8)",
-        "prev": 44,
+        "prev": 45,
         "today": 0,
-        "cum": 44
+        "cum": 45
       },
       {
         "type": "B/H",
         "spec": "480(2.4)",
-        "prev": 184,
+        "prev": 189,
         "today": 0,
-        "cum": 184
+        "cum": 189
       },
       {
         "type": "B/H",
         "spec": "500(2.4)",
-        "prev": 275,
+        "prev": 277,
         "today": 0,
-        "cum": 275
+        "cum": 277
       },
       {
         "type": "D/T",
         "spec": "15t",
-        "prev": 722,
+        "prev": 731,
         "today": 0,
-        "cum": 722
+        "cum": 731
       },
       {
         "type": "D/T",
         "spec": "25t",
-        "prev": 892,
+        "prev": 910,
         "today": 0,
-        "cum": 892
+        "cum": 910
       },
       {
         "type": "암롤(22t)",
@@ -101929,16 +101937,16 @@ let DAILY_REPORTS = {
       {
         "type": "크로라드릴",
         "spec": "1식",
-        "prev": 195,
+        "prev": 198,
         "today": 0,
-        "cum": 195
+        "cum": 198
       },
       {
         "type": "살수차",
         "spec": "1식",
-        "prev": 188,
+        "prev": 189,
         "today": 0,
-        "cum": 188
+        "cum": 189
       },
       {
         "type": "오거",
@@ -101950,9 +101958,9 @@ let DAILY_REPORTS = {
       {
         "type": "카고크레인",
         "spec": "3.5T",
-        "prev": 9,
+        "prev": 10,
         "today": 0,
-        "cum": 9
+        "cum": 10
       },
       {
         "type": "고소작업차",
@@ -101971,36 +101979,36 @@ let DAILY_REPORTS = {
       {
         "type": "그레이더",
         "spec": "1식",
-        "prev": 51,
+        "prev": 52,
         "today": 0,
-        "cum": 51
+        "cum": 52
       },
       {
         "type": "진동로라",
         "spec": "1식",
-        "prev": 119,
-        "today": 1,
-        "cum": 120
+        "prev": 100,
+        "today": 0,
+        "cum": 100
       }
     ],
     "equipment": [
       {
         "type": "D/Z",
-        "prev": 565,
+        "prev": 574,
         "today": 0,
-        "cum": 565
+        "cum": 574
       },
       {
         "type": "B/H",
-        "prev": 1638,
-        "today": 1,
-        "cum": 1639
+        "prev": 1610,
+        "today": 0,
+        "cum": 1610
       },
       {
         "type": "D/T",
-        "prev": 1614,
+        "prev": 1641,
         "today": 0,
-        "cum": 1614
+        "cum": 1641
       },
       {
         "type": "암롤(22t)",
@@ -102010,15 +102018,15 @@ let DAILY_REPORTS = {
       },
       {
         "type": "크로라드릴",
-        "prev": 195,
+        "prev": 198,
         "today": 0,
-        "cum": 195
+        "cum": 198
       },
       {
         "type": "살수차",
-        "prev": 188,
+        "prev": 189,
         "today": 0,
-        "cum": 188
+        "cum": 189
       },
       {
         "type": "오거",
@@ -102028,9 +102036,9 @@ let DAILY_REPORTS = {
       },
       {
         "type": "카고크레인",
-        "prev": 9,
+        "prev": 10,
         "today": 0,
-        "cum": 9
+        "cum": 10
       },
       {
         "type": "고소작업차",
@@ -102046,25 +102054,25 @@ let DAILY_REPORTS = {
       },
       {
         "type": "그레이더",
-        "prev": 51,
+        "prev": 52,
         "today": 0,
-        "cum": 51
+        "cum": 52
       },
       {
         "type": "진동로라",
-        "prev": 119,
-        "today": 1,
-        "cum": 120
+        "prev": 100,
+        "today": 0,
+        "cum": 100
       }
     ],
     "equipment_total": {
-      "prev": 4502,
-      "today": 2,
-      "cum": 4504
+      "prev": 4497,
+      "today": 0,
+      "cum": 4497
     },
     "item_actuals": {
       "토공": {
-        "cum": 20241112869,
+        "cum": 20241279115,
         "total": 104325080885,
         "pct": 19.4
       },
@@ -102114,14 +102122,14 @@ let DAILY_REPORTS = {
         "pct": 0.0
       },
       "부대공": {
-        "cum": 289294469,
+        "cum": 289645469,
         "total": 3806661020,
-        "pct": 7.6
+        "pct": 7.61
       },
       "폐기물처리용역": {
-        "cum": 180108876,
+        "cum": 187254340,
         "total": 1113009593,
-        "pct": 16.18
+        "pct": 16.82
       }
     }
   },
@@ -102131,7 +102139,7 @@ let DAILY_REPORTS = {
     "progress": {
       "plan": 11.08,
       "actual": 13.56,
-      "diff": 122.29
+      "diff": 122.3
     },
     "earth": {
       "토사": {
@@ -102150,16 +102158,16 @@ let DAILY_REPORTS = {
       },
       "발파암깎기": {
         "design": 3794908,
-        "prev": 882694,
+        "prev": 882702,
         "today": 0,
-        "cum": 882694,
+        "cum": 882702,
         "start": "2025-04-05"
       },
       "흙쌓기(성토)": {
         "design": 7742307,
-        "prev": 1580040.919999999,
+        "prev": 1580051.159999999,
         "today": 0,
-        "cum": 1580040.919999999,
+        "cum": 1580051.159999999,
         "start": "2025-02-01"
       }
     },
@@ -102180,21 +102188,21 @@ let DAILY_REPORTS = {
     "personnel": [
       {
         "role": "직    원",
-        "prev": 5073,
+        "prev": 5097,
         "today": 0,
-        "cum": 5073
+        "cum": 5097
       },
       {
         "role": "하도급직원",
-        "prev": 190,
+        "prev": 192,
         "today": 0,
-        "cum": 190
+        "cum": 192
       },
       {
         "role": "작업반장",
-        "prev": 231,
+        "prev": 233,
         "today": 0,
-        "cum": 231
+        "cum": 233
       },
       {
         "role": "보통인부",
@@ -102234,9 +102242,9 @@ let DAILY_REPORTS = {
       },
       {
         "role": "신 호 수",
-        "prev": 549,
+        "prev": 558,
         "today": 0,
-        "cum": 549
+        "cum": 558
       },
       {
         "role": "조 적 공",
@@ -102246,9 +102254,9 @@ let DAILY_REPORTS = {
       },
       {
         "role": "법면보호공",
-        "prev": 40,
+        "prev": 45,
         "today": 0,
-        "cum": 40
+        "cum": 45
       },
       {
         "role": "상수도공",
@@ -102318,92 +102326,92 @@ let DAILY_REPORTS = {
       },
       {
         "role": "화약주임",
-        "prev": 80,
+        "prev": 81,
         "today": 0,
-        "cum": 80
+        "cum": 81
       },
       {
         "role": "장약공",
-        "prev": 105,
+        "prev": 108,
         "today": 0,
-        "cum": 105
+        "cum": 108
       }
     ],
     "personnel_total": {
-      "prev": 6612,
+      "prev": 6658,
       "today": 0,
-      "cum": 6612
+      "cum": 6658
     },
     "equipment_detail": [
       {
         "type": "D/Z",
         "spec": "D1",
-        "prev": 107,
+        "prev": 108,
         "today": 0,
-        "cum": 107
+        "cum": 108
       },
       {
         "type": "D/Z",
         "spec": "3K",
-        "prev": 41,
-        "today": 0,
-        "cum": 41
-      },
-      {
-        "type": "D/Z",
-        "spec": "5K",
-        "prev": 121,
-        "today": 0,
-        "cum": 121
-      },
-      {
-        "type": "D/Z",
-        "spec": "6H",
-        "prev": 58,
-        "today": 0,
-        "cum": 58
-      },
-      {
-        "type": "D/Z",
-        "spec": "10N",
         "prev": 42,
         "today": 0,
         "cum": 42
       },
       {
         "type": "D/Z",
-        "spec": "11N",
-        "prev": 25,
+        "spec": "5K",
+        "prev": 123,
         "today": 0,
-        "cum": 25
+        "cum": 123
+      },
+      {
+        "type": "D/Z",
+        "spec": "6H",
+        "prev": 59,
+        "today": 0,
+        "cum": 59
+      },
+      {
+        "type": "D/Z",
+        "spec": "10N",
+        "prev": 43,
+        "today": 0,
+        "cum": 43
+      },
+      {
+        "type": "D/Z",
+        "spec": "11N",
+        "prev": 26,
+        "today": 0,
+        "cum": 26
       },
       {
         "type": "D/Z",
         "spec": "11R",
-        "prev": 52,
+        "prev": 53,
         "today": 0,
-        "cum": 52
+        "cum": 53
       },
       {
         "type": "D/Z",
         "spec": "11T",
-        "prev": 119,
+        "prev": 120,
         "today": 0,
-        "cum": 119
+        "cum": 120
       },
       {
         "type": "B/H",
         "spec": "0.2",
-        "prev": 317,
+        "prev": 273,
         "today": 0,
-        "cum": 317
+        "cum": 273
       },
       {
         "type": "B/H",
         "spec": "0.6",
-        "prev": 262,
+        "prev": 264,
         "today": 0,
-        "cum": 262
+        "cum": 264
       },
       {
         "type": "B/H",
@@ -102415,51 +102423,51 @@ let DAILY_REPORTS = {
       {
         "type": "B/H",
         "spec": "1",
-        "prev": 375,
+        "prev": 379,
         "today": 0,
-        "cum": 375
+        "cum": 379
       },
       {
         "type": "B/H",
         "spec": "380(1.8)",
-        "prev": 111,
+        "prev": 112,
         "today": 0,
-        "cum": 111
+        "cum": 112
       },
       {
         "type": "B/H",
         "spec": "400(1.8)",
-        "prev": 44,
+        "prev": 45,
         "today": 0,
-        "cum": 44
+        "cum": 45
       },
       {
         "type": "B/H",
         "spec": "480(2.4)",
-        "prev": 184,
+        "prev": 189,
         "today": 0,
-        "cum": 184
+        "cum": 189
       },
       {
         "type": "B/H",
         "spec": "500(2.4)",
-        "prev": 275,
+        "prev": 277,
         "today": 0,
-        "cum": 275
+        "cum": 277
       },
       {
         "type": "D/T",
         "spec": "15t",
-        "prev": 722,
+        "prev": 731,
         "today": 0,
-        "cum": 722
+        "cum": 731
       },
       {
         "type": "D/T",
         "spec": "25t",
-        "prev": 892,
+        "prev": 910,
         "today": 0,
-        "cum": 892
+        "cum": 910
       },
       {
         "type": "암롤(22t)",
@@ -102471,16 +102479,16 @@ let DAILY_REPORTS = {
       {
         "type": "크로라드릴",
         "spec": "1식",
-        "prev": 195,
+        "prev": 198,
         "today": 0,
-        "cum": 195
+        "cum": 198
       },
       {
         "type": "살수차",
         "spec": "1식",
-        "prev": 188,
+        "prev": 189,
         "today": 0,
-        "cum": 188
+        "cum": 189
       },
       {
         "type": "오거",
@@ -102492,9 +102500,9 @@ let DAILY_REPORTS = {
       {
         "type": "카고크레인",
         "spec": "3.5T",
-        "prev": 9,
+        "prev": 10,
         "today": 0,
-        "cum": 9
+        "cum": 10
       },
       {
         "type": "고소작업차",
@@ -102513,36 +102521,36 @@ let DAILY_REPORTS = {
       {
         "type": "그레이더",
         "spec": "1식",
-        "prev": 51,
+        "prev": 52,
         "today": 0,
-        "cum": 51
+        "cum": 52
       },
       {
         "type": "진동로라",
         "spec": "1식",
-        "prev": 120,
+        "prev": 100,
         "today": 0,
-        "cum": 120
+        "cum": 100
       }
     ],
     "equipment": [
       {
         "type": "D/Z",
-        "prev": 565,
+        "prev": 574,
         "today": 0,
-        "cum": 565
+        "cum": 574
       },
       {
         "type": "B/H",
-        "prev": 1639,
+        "prev": 1610,
         "today": 0,
-        "cum": 1639
+        "cum": 1610
       },
       {
         "type": "D/T",
-        "prev": 1614,
+        "prev": 1641,
         "today": 0,
-        "cum": 1614
+        "cum": 1641
       },
       {
         "type": "암롤(22t)",
@@ -102552,15 +102560,15 @@ let DAILY_REPORTS = {
       },
       {
         "type": "크로라드릴",
-        "prev": 195,
+        "prev": 198,
         "today": 0,
-        "cum": 195
+        "cum": 198
       },
       {
         "type": "살수차",
-        "prev": 188,
+        "prev": 189,
         "today": 0,
-        "cum": 188
+        "cum": 189
       },
       {
         "type": "오거",
@@ -102570,9 +102578,9 @@ let DAILY_REPORTS = {
       },
       {
         "type": "카고크레인",
-        "prev": 9,
+        "prev": 10,
         "today": 0,
-        "cum": 9
+        "cum": 10
       },
       {
         "type": "고소작업차",
@@ -102588,25 +102596,25 @@ let DAILY_REPORTS = {
       },
       {
         "type": "그레이더",
-        "prev": 51,
+        "prev": 52,
         "today": 0,
-        "cum": 51
+        "cum": 52
       },
       {
         "type": "진동로라",
-        "prev": 120,
+        "prev": 100,
         "today": 0,
-        "cum": 120
+        "cum": 100
       }
     ],
     "equipment_total": {
-      "prev": 4504,
+      "prev": 4497,
       "today": 0,
-      "cum": 4504
+      "cum": 4497
     },
     "item_actuals": {
       "토공": {
-        "cum": 20241112869,
+        "cum": 20241279115,
         "total": 104325080885,
         "pct": 19.4
       },
@@ -102656,14 +102664,14 @@ let DAILY_REPORTS = {
         "pct": 0.0
       },
       "부대공": {
-        "cum": 289294469,
+        "cum": 289645469,
         "total": 3806661020,
-        "pct": 7.6
+        "pct": 7.61
       },
       "폐기물처리용역": {
-        "cum": 180108876,
+        "cum": 187254340,
         "total": 1113009593,
-        "pct": 16.18
+        "pct": 16.82
       }
     }
   }
