@@ -15,7 +15,7 @@
  *   pinned     : true 면 항상 상단 고정
  *
  * 원본: C:\Users\jinhong\Desktop\jmp-platform\데이터관리\알림창\공지사항.xlsx
- * 생성 시각: 2026-12-04 10:08:02
+ * 생성 시각: 2026-12-05 10:08:17
  */
 let SITE_NOTICES = [
    {
